@@ -1,0 +1,5405 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.81121341920268,
+          31.27670994371279
+        ]
+      },
+      "properties": {
+        "Id": 1,
+        "neighborho": "\u05e8\u05de\u05d5\u05ea",
+        "street": "\u05d4\u05e8 \u05ea\u05d1\u05d5\u05e8",
+        "HouseNumbe": "6",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05e8\u05de\u05d5\u05ea \u05d4\u05e8 \u05d7\u05d1\u05e8\u05d5\u05df",
+        "OtherName": "",
+        "lon": 34.81121341920268,
+        "lat": 31.27670994371279
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.80741999211068,
+          31.277171055510156
+        ]
+      },
+      "properties": {
+        "Id": 4,
+        "neighborho": "\u05e8\u05de\u05d5\u05ea",
+        "street": "\u05d4\u05e8 \u05e8\u05de\u05d5\u05df",
+        "HouseNumbe": "74",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05e8\u05de\u05d5\u05ea \u05d0\u05d5\u05e8- \u05d1\u05e0\u05d5\u05d9",
+        "OtherName": "\u05e8\u05de\u05d5\u05ea \u05d0\u05d5\u05e8",
+        "lon": 34.80741999211068,
+        "lat": 31.277171055510156
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.80264382677888,
+          31.27567844921577
+        ]
+      },
+      "properties": {
+        "Id": 7,
+        "neighborho": "\u05e8\u05de\u05d5\u05ea",
+        "street": "\u05d2\u05d1\u05e8\u05d9\u05d0\u05dc",
+        "HouseNumbe": "10",
+        "name": "\u05d6\u05d5\u05d4\u05e8 \u05d4\u05e8\u05e7\u05d9\u05e2  \u05de\u05e7\u05dc\u05d8",
+        "OtherName": "",
+        "lon": 34.80264382677888,
+        "lat": 31.27567844921577
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.80530040418876,
+          31.27305948974591
+        ]
+      },
+      "properties": {
+        "Id": 101,
+        "neighborho": "\u05e8\u05de\u05d5\u05ea",
+        "street": "\u05d9\u05dc\u05d9\u05df",
+        "HouseNumbe": "36",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05e8\u05de\u05d5\u05ea \u05d0\u05dc- \u05d1\u05e0\u05d5\u05d9",
+        "OtherName": "",
+        "lon": 34.80530040418876,
+        "lat": 31.27305948974591
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.80503734193474,
+          31.2738548500129
+        ]
+      },
+      "properties": {
+        "Id": 102,
+        "neighborho": "\u05e8\u05de\u05d5\u05ea",
+        "street": "\u05d6\u05e8\u05d7\u05d9\u05df",
+        "HouseNumbe": "5",
+        "name": "\u05de\u05e8\u05db\u05d6 \u05ea\u05d5\u05e8\u05e0\u05d9 \u05e8\u05d5\u05d7\u05e0\u05d9 \"\u05d0\u05de\u05e8\u05d9 \u05d9\u05d5\u05e1\u05e3\"",
+        "OtherName": "",
+        "lon": 34.80503734193474,
+        "lat": 31.2738548500129
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.80080719773752,
+          31.27524314974634
+        ]
+      },
+      "properties": {
+        "Id": 103,
+        "neighborho": "\u05e8\u05de\u05d5\u05ea",
+        "street": "\u05d0\u05d1\u05d9\u05d2\u05d3",
+        "HouseNumbe": "5",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05e8\u05d9\u05e0\u05ea \u05de\u05e8\u05d9\u05dd- \u05e9\u05db' \u05e8\u05de\u05d5\u05ea",
+        "OtherName": "\u05e8\u05d9\u05e0\u05ea \u05de\u05e8\u05d9\u05dd",
+        "lon": 34.80080719773752,
+        "lat": 31.27524314974634
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.806432814224465,
+          31.2744116952396
+        ]
+      },
+      "properties": {
+        "Id": 104,
+        "neighborho": "\u05e8\u05de\u05d5\u05ea",
+        "street": "\u05d2\u05d9\u05e0\u05e6\u05d1\u05d5\u05e8\u05d2",
+        "HouseNumbe": "15",
+        "name": "\u05de\u05e7\u05dc\u05d8",
+        "OtherName": "\u05d0\u05e4\u05d9\u05e7\u05d9 \u05ea\u05d9\u05de\u05df",
+        "lon": 34.806432814224465,
+        "lat": 31.2744116952396
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.8073284543735,
+          31.273112248094325
+        ]
+      },
+      "properties": {
+        "Id": 105,
+        "neighborho": "\u05e8\u05de\u05d5\u05ea",
+        "street": "\u05d3\u05d4 \u05e9\u05dc\u05d9\u05d8",
+        "HouseNumbe": "40",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05ea\u05e4\u05d9\u05dc\u05ea \u05d7\u05e0\u05d4",
+        "OtherName": "\u05ea\u05e4\u05d9\u05dc\u05ea \u05d7\u05e0\u05d4",
+        "lon": 34.8073284543735,
+        "lat": 31.273112248094325
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.800115176778014,
+          31.27929646020297
+        ]
+      },
+      "properties": {
+        "Id": 106,
+        "neighborho": "\u05e8\u05de\u05d5\u05ea \u05d4\u05e8\u05db\u05e1",
+        "street": "\u05e4\u05e8\u05d9\u05d1\u05e1",
+        "HouseNumbe": "4",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \"\u05de\u05e8\u05d5\u05dd \u05d0\u05dc\"",
+        "OtherName": "\u05de\u05e8\u05d5\u05dd \u05d0\u05dc",
+        "lon": 34.800115176778014,
+        "lat": 31.27929646020297
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.80036710058455,
+          31.279457671028826
+        ]
+      },
+      "properties": {
+        "Id": 107,
+        "neighborho": "\u05e8\u05de\u05d5\u05ea \u05d4\u05e8\u05db\u05e1",
+        "street": "\u05e4\u05e8\u05d9\u05d1\u05e1",
+        "HouseNumbe": "4",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \"\u05e8\u05de\u05d5\u05ea \u05e9\u05dc\u05de\u05d4\"",
+        "OtherName": "\u05e8\u05de\u05d5\u05ea \u05e9\u05dc\u05de\u05d4",
+        "lon": 34.80036710058455,
+        "lat": 31.279457671028826
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.80472966980338,
+          31.284186721362126
+        ]
+      },
+      "properties": {
+        "Id": 210,
+        "neighborho": "\u05e8\u05de\u05d5\u05ea \u05d4\u05e8\u05db\u05e1",
+        "street": "\u05d4\u05e0\u05d2\u05d1\u05d9",
+        "HouseNumbe": "6",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05e7\u05d5\u05dc \u05e8\u05d9\u05e0\u05d4 \u05d5\u05d9\u05e9\u05d5\u05e2\u05d4",
+        "OtherName": "",
+        "lon": 34.80472966980338,
+        "lat": 31.284186721362126
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.816276916329834,
+          31.272704479418653
+        ]
+      },
+      "properties": {
+        "Id": 249,
+        "neighborho": "\u05e8\u05de\u05d5\u05ea",
+        "street": "\u05d6\u05de\u05d9\u05e8",
+        "HouseNumbe": "74",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05e9\u05e2\u05e8\u05d9 \u05d0\u05d3\u05d2\u05e8",
+        "OtherName": "\u05e8\u05de\u05d5\u05ea \u05d1\u05e0\u05d9\u05de\u05d9\u05df \u05d9",
+        "lon": 34.816276916329834,
+        "lat": 31.272704479418653
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.815918554963815,
+          31.274707649647606
+        ]
+      },
+      "properties": {
+        "Id": 250,
+        "neighborho": "\u05e8\u05de\u05d5\u05ea",
+        "street": "\u05d4\u05de\u05e8\u05d3",
+        "HouseNumbe": "77",
+        "name": "\u05de\u05e8\u05db\u05d6 \u05ea\u05d5\u05e8\u05e0\u05d9 \"\u05d1\u05e8\u05d9\u05ea \u05e9\u05dc\u05d5\u05dd\"-\u05e9\u05db' \u05e8\u05de\u05d5\u05ea",
+        "OtherName": "",
+        "lon": 34.815918554963815,
+        "lat": 31.274707649647606
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.824104506798086,
+          31.275670019255745
+        ]
+      },
+      "properties": {
+        "Id": 251,
+        "neighborho": "\u05e8\u05de\u05d5\u05ea",
+        "street": "\u05d0\u05de\u05d9\u05e8",
+        "HouseNumbe": "30",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05d0\u05d5\u05e8 \u05d9\u05d4\u05dc",
+        "OtherName": "",
+        "lon": 34.824104506798086,
+        "lat": 31.275670019255745
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.825111173252274,
+          31.27278668940573
+        ]
+      },
+      "properties": {
+        "Id": 252,
+        "neighborho": "\u05e8\u05de\u05d5\u05ea",
+        "street": "\u05e0\u05d8\u05e8",
+        "HouseNumbe": "4",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05d7\u05d9\u05d1\u05ea \u05e8\u05d7\u05dc",
+        "OtherName": "",
+        "lon": 34.825111173252274,
+        "lat": 31.27278668940573
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.81023007023973,
+          31.267300313790777
+        ]
+      },
+      "properties": {
+        "Id": 253,
+        "neighborho": "\u05e8\u05de\u05d5\u05ea",
+        "street": "\u05de\u05e8\u05e9",
+        "HouseNumbe": "18",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05e8\u05de\u05d5\u05ea \u05e9\u05dc\u05d5\u05dd",
+        "OtherName": "\u05e8\u05de\u05d5\u05ea \u05d4\u05e9\u05dc\u05d5\u05dd",
+        "lon": 34.81023007023973,
+        "lat": 31.267300313790777
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79716639710396,
+          31.283581817639796
+        ]
+      },
+      "properties": {
+        "Id": 254,
+        "neighborho": "\u05e8\u05de\u05d5\u05ea \u05d4\u05e8\u05db\u05e1",
+        "street": "\u05e9\u05d5\u05e9\u05e0\u05d4",
+        "HouseNumbe": "1",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea- \u05d0\u05d7 \u05d5\u05e8\u05e2",
+        "OtherName": "",
+        "lon": 34.79716639710396,
+        "lat": 31.283581817639796
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79458601090169,
+          31.249285635577543
+        ]
+      },
+      "properties": {
+        "Id": 63,
+        "neighborho": "\u05d0",
+        "street": "\u05e9\u05e4\u05d9\u05e8\u05d0",
+        "HouseNumbe": "9",
+        "name": "\u05d1\u05d9\u05ea \u05d7\u05d1\"\u05d3",
+        "OtherName": "\u05d1\u05d9\u05ea \u05d7\u05d1\"\u05d3 \u05d4\u05de\u05e8\u05db\u05d6",
+        "lon": 34.79458601090169,
+        "lat": 31.249285635577543
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79593042540803,
+          31.24883500853116
+        ]
+      },
+      "properties": {
+        "Id": 64,
+        "neighborho": "\u05d0",
+        "street": "\u05de\u05d5\u05e0\u05d8\u05d9\u05e4\u05d9\u05d5\u05e8",
+        "HouseNumbe": "7",
+        "name": "\u05de\u05e7\u05dc\u05d8",
+        "OtherName": "",
+        "lon": 34.79593042540803,
+        "lat": 31.24883500853116
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79460952098833,
+          31.248642880455627
+        ]
+      },
+      "properties": {
+        "Id": 65,
+        "neighborho": "\u05d0",
+        "street": "\u05e9\u05e4\u05d9\u05e8\u05d0",
+        "HouseNumbe": "6",
+        "name": "",
+        "OtherName": "",
+        "lon": 34.79460952098833,
+        "lat": 31.248642880455627
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79641967356542,
+          31.248694771727724
+        ]
+      },
+      "properties": {
+        "Id": 66,
+        "neighborho": "\u05d0",
+        "street": "\u05de\u05d5\u05e0\u05d8\u05d9\u05e4\u05d9\u05d5\u05e8",
+        "HouseNumbe": "5",
+        "name": "",
+        "OtherName": "\u05d4\u05db\u05d5\u05db\u05d1",
+        "lon": 34.79641967356542,
+        "lat": 31.248694771727724
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.795778219715054,
+          31.2486101299734
+        ]
+      },
+      "properties": {
+        "Id": 67,
+        "neighborho": "\u05d0",
+        "street": "\u05e9\u05d1\u05d6\u05d9",
+        "HouseNumbe": "5",
+        "name": "",
+        "OtherName": "\u05d4\u05d0\u05d1\u05d5\u05ea",
+        "lon": 34.795778219715054,
+        "lat": 31.2486101299734
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79595181859991,
+          31.24850607775979
+        ]
+      },
+      "properties": {
+        "Id": 68,
+        "neighborho": "\u05d0",
+        "street": "\u05e9\u05d1\u05d6\u05d9",
+        "HouseNumbe": "7",
+        "name": "",
+        "OtherName": "\u05ea\u05d9\u05de\u05e0\u05d9",
+        "lon": 34.79595181859991,
+        "lat": 31.24850607775979
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79702957758919,
+          31.24834944879583
+        ]
+      },
+      "properties": {
+        "Id": 69,
+        "neighborho": "\u05d0",
+        "street": "\u05e9\u05d1\u05d6\u05d9",
+        "HouseNumbe": "17",
+        "name": "\u05d9\u05e9\u05d9\u05d1\u05ea \u05e0\u05ea\u05d9\u05d1 \u05d4\u05e9\u05d1\u05d9\u05dd- \u05e9\u05db' \u05d0'",
+        "OtherName": "\u05e0\u05ea\u05d9\u05d1 \u05d4\u05e9\u05d1\u05d9\u05dd",
+        "lon": 34.79702957758919,
+        "lat": 31.24834944879583
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79613196327662,
+          31.248410380600205
+        ]
+      },
+      "properties": {
+        "Id": 70,
+        "neighborho": "\u05d0",
+        "street": "\u05e9\u05d1\u05d6\u05d9",
+        "HouseNumbe": "9",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05e2\u05d5\u05dc\u05d9 \u05dc\u05d5\u05d1",
+        "OtherName": "\u05e2\u05d5\u05dc\u05d9 \u05dc\u05d5\u05d1",
+        "lon": 34.79613196327662,
+        "lat": 31.248410380600205
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7962721594744,
+          31.24837103096916
+        ]
+      },
+      "properties": {
+        "Id": 71,
+        "neighborho": "\u05d0",
+        "street": "\u05e9\u05d1\u05d6\u05d9",
+        "HouseNumbe": "11",
+        "name": "",
+        "OtherName": "\u05e9\u05d1\u05d6\u05d9",
+        "lon": 34.7962721594744,
+        "lat": 31.24837103096916
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79643992160165,
+          31.24826870294094
+        ]
+      },
+      "properties": {
+        "Id": 72,
+        "neighborho": "\u05d0",
+        "street": "\u05e9\u05d1\u05d6\u05d9",
+        "HouseNumbe": "13",
+        "name": "",
+        "OtherName": "\u05e2\u05d5\u05dc\u05d9 \u05e4\u05e8\u05e1",
+        "lon": 34.79643992160165,
+        "lat": 31.24826870294094
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79398546921298,
+          31.246320477270295
+        ]
+      },
+      "properties": {
+        "Id": 91,
+        "neighborho": "\u05d0",
+        "street": "\u05d1\u05e8 \u05d0\u05d9\u05dc\u05df",
+        "HouseNumbe": "4",
+        "name": "",
+        "OtherName": "\u05d0\u05dc\u05d9\u05d4\u05d5 \u05d4\u05e0\u05d1\u05d9\u05d0",
+        "lon": 34.79398546921298,
+        "lat": 31.246320477270295
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79386922293499,
+          31.246050483348526
+        ]
+      },
+      "properties": {
+        "Id": 92,
+        "neighborho": "\u05d0",
+        "street": "\u05d1\u05e8 \u05d0\u05d9\u05dc\u05df",
+        "HouseNumbe": "6",
+        "name": "",
+        "OtherName": "\u05d1\u05e8 \u05d9\u05d5\u05e1\u05e3",
+        "lon": 34.79386922293499,
+        "lat": 31.246050483348526
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7928053275784,
+          31.247190926750577
+        ]
+      },
+      "properties": {
+        "Id": 93,
+        "neighborho": "\u05d0",
+        "street": "\u05de\u05e0\u05d3\u05dc\u05d9 \u05de\u05d5\u05db",
+        "HouseNumbe": "9",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \"\u05d1\u05d9\u05ea \u05d9\u05e9\u05e8\u05d0\u05dc\"",
+        "OtherName": "\u05d1\u05d9\u05ea \u05d9\u05e9\u05e8\u05d0\u05dc",
+        "lon": 34.7928053275784,
+        "lat": 31.247190926750577
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79002815281577,
+          31.246409838115433
+        ]
+      },
+      "properties": {
+        "Id": 94,
+        "neighborho": "\u05d0",
+        "street": "\u05e1\u05d5\u05e7\u05d5\u05dc\u05d5\u05d1",
+        "HouseNumbe": "15",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05d1\u05df \u05e6\u05d9\u05d5\u05df  (\u05de\u05e7\u05d5\u05d5\u05d4)",
+        "OtherName": "",
+        "lon": 34.79002815281577,
+        "lat": 31.246409838115433
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.789004594236005,
+          31.251615528855968
+        ]
+      },
+      "properties": {
+        "Id": 197,
+        "neighborho": "\u05d0",
+        "street": "\u05ea\u05dc \u05d7\u05d9",
+        "HouseNumbe": "16",
+        "name": "",
+        "OtherName": "",
+        "lon": 34.789004594236005,
+        "lat": 31.251615528855968
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.788395537280294,
+          31.250930144122627
+        ]
+      },
+      "properties": {
+        "Id": 198,
+        "neighborho": "\u05d0",
+        "street": "\u05d1\u05d6\u05dc",
+        "HouseNumbe": "51",
+        "name": "",
+        "OtherName": "\u05d1\u05d9\u05ea \u05d0\u05d1\u05e8\u05d4\u05dd",
+        "lon": 34.788395537280294,
+        "lat": 31.250930144122627
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.784822228821014,
+          31.247928594917788
+        ]
+      },
+      "properties": {
+        "Id": 203,
+        "neighborho": "\u05d0",
+        "street": "\u05d4\u05db\u05d5\u05ea\u05dc \u05d4\u05de\u05e2",
+        "HouseNumbe": "41",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05e9\u05d1\u05d8\u05d9 \u05d9\u05e9\u05e8\u05d0\u05dc",
+        "OtherName": "",
+        "lon": 34.784822228821014,
+        "lat": 31.247928594917788
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.787286871642735,
+          31.249299993318896
+        ]
+      },
+      "properties": {
+        "Id": 224,
+        "neighborho": "\u05d0",
+        "street": "\u05d1\u05d6\u05dc",
+        "HouseNumbe": "28",
+        "name": "\u05de\u05e7\u05dc\u05d8",
+        "OtherName": "",
+        "lon": 34.787286871642735,
+        "lat": 31.249299993318896
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.78751622008917,
+          31.247778530507695
+        ]
+      },
+      "properties": {
+        "Id": 225,
+        "neighborho": "\u05d0",
+        "street": "\u05d4\u05db\u05d5\u05ea\u05dc \u05d4\u05de\u05e2",
+        "HouseNumbe": "10",
+        "name": "\u05de\u05e7\u05dc\u05d8",
+        "OtherName": "\u05e9\u05e2\u05e8\u05d9 \u05d1\u05e0\u05d9\u05de\u05d9\u05df",
+        "lon": 34.78751622008917,
+        "lat": 31.247778530507695
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.785471533682355,
+          31.249865908040224
+        ]
+      },
+      "properties": {
+        "Id": 226,
+        "neighborho": "\u05d0",
+        "street": "\u05d5\u05e8\u05d1\u05d5\u05e8\u05d2",
+        "HouseNumbe": "7",
+        "name": "",
+        "OtherName": " \u05d9\u05e9\u05d5\u05e8\u05d5\u05df",
+        "lon": 34.785471533682355,
+        "lat": 31.249865908040224
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.78533678444637,
+          31.24948857926984
+        ]
+      },
+      "properties": {
+        "Id": 227,
+        "neighborho": "\u05d0",
+        "street": "\u05d5\u05e8\u05d1\u05d5\u05e8\u05d2",
+        "HouseNumbe": "7",
+        "name": "",
+        "OtherName": "\u05d1\u05d9\u05ea \u05ea\u05e4\u05d0\u05e8\u05ea \u05de\u05e9\u05d4",
+        "lon": 34.78533678444637,
+        "lat": 31.24948857926984
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79037951845575,
+          31.25154197832051
+        ]
+      },
+      "properties": {
+        "Id": 228,
+        "neighborho": "\u05d0",
+        "street": "\u05ea\u05dc \u05d7\u05d9",
+        "HouseNumbe": "6",
+        "name": "",
+        "OtherName": "\u05de\u05d0\u05d4 \u05d5\u05d0\u05d7\u05d3",
+        "lon": 34.79037951845575,
+        "lat": 31.25154197832051
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.791500128253105,
+          31.248867544330796
+        ]
+      },
+      "properties": {
+        "Id": 256,
+        "neighborho": "\u05d0",
+        "street": "\u05e7\u05e4\u05dc\u05df",
+        "HouseNumbe": "6",
+        "name": "",
+        "OtherName": "\u05e1\u05d8\u05e8\u05d5\u05de\u05d4",
+        "lon": 34.791500128253105,
+        "lat": 31.248867544330796
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.762042159224926,
+          31.24699450656084
+        ]
+      },
+      "properties": {
+        "Id": 51,
+        "neighborho": "\u05d8",
+        "street": "\u05d0\u05d2\u05e8\u05e0\u05d8",
+        "HouseNumbe": "2",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05e9\u05e2\u05e8\u05d9 \u05e0\u05d9\u05e1\u05d9\u05dd",
+        "OtherName": "",
+        "lon": 34.762042159224926,
+        "lat": 31.24699450656084
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.760597119198025,
+          31.25238482033708
+        ]
+      },
+      "properties": {
+        "Id": 53,
+        "neighborho": "\u05d8",
+        "street": "\u05d4\u05d2\u05d0\u05d5\u05e0\u05d9\u05dd",
+        "HouseNumbe": "17",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea- \u05d1\u05d9\u05ea \u05d9\u05d5\u05e1\u05e3",
+        "OtherName": "",
+        "lon": 34.760597119198025,
+        "lat": 31.25238482033708
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.765095672174176,
+          31.246589480281106
+        ]
+      },
+      "properties": {
+        "Id": 110,
+        "neighborho": "\u05d8",
+        "street": "\u05e9\u05d5\u05de\u05e8\u05d5\u05df",
+        "HouseNumbe": "58",
+        "name": "\u05d1\u05d9\u05ea \u05e9\u05dc\u05de\u05d4- \u05d1\u05e0\u05d5\u05d9",
+        "OtherName": "\u05d1\u05d9\u05ea \u05e9\u05dc\u05de\u05d4",
+        "lon": 34.765095672174176,
+        "lat": 31.246589480281106
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.76481414760646,
+          31.245844208446098
+        ]
+      },
+      "properties": {
+        "Id": 111,
+        "neighborho": "\u05d8",
+        "street": "\u05d2\u05d5\u05e8\u05df",
+        "HouseNumbe": "59",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea",
+        "OtherName": "",
+        "lon": 34.76481414760646,
+        "lat": 31.245844208446098
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.76740838422866,
+          31.251721902442732
+        ]
+      },
+      "properties": {
+        "Id": 112,
+        "neighborho": "\u05d8",
+        "street": "\u05e2\u05db\u05d5",
+        "HouseNumbe": "63",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05ea\u05e4\u05d0\u05e8\u05ea \u05d5\u05e7\u05d3\u05d5\u05e9\u05d4",
+        "OtherName": "\u05d1\u05d9\u05ea \u05d9\u05d0\u05d9\u05e8 \u05de\u05d6\u05d5\u05d6",
+        "lon": 34.76740838422866,
+        "lat": 31.251721902442732
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.77715350201845,
+          31.24659013389722
+        ]
+      },
+      "properties": {
+        "Id": 168,
+        "neighborho": "\u05d8",
+        "street": "\u05d9\u05e8\u05d5\u05e9\u05dc\u05d9\u05dd",
+        "HouseNumbe": "38",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05de\u05d5\u05dc\u05d3\u05ea",
+        "OtherName": "",
+        "lon": 34.77715350201845,
+        "lat": 31.24659013389722
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.77152227618133,
+          31.24777136357287
+        ]
+      },
+      "properties": {
+        "Id": 169,
+        "neighborho": "\u05d8",
+        "street": "\u05d9\u05e8\u05d5\u05e9\u05dc\u05d9\u05dd",
+        "HouseNumbe": "72",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05d0\u05e9\u05dc \u05d0\u05d1\u05e8\u05d4\u05dd - \u05d5\u05d2\u05df \u05d9\u05dc\u05d3\u05d9\u05dd",
+        "OtherName": "",
+        "lon": 34.77152227618133,
+        "lat": 31.24777136357287
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.77296108895572,
+          31.24680717715615
+        ]
+      },
+      "properties": {
+        "Id": 170,
+        "neighborho": "\u05d8",
+        "street": "\u05d9\u05e8\u05d5\u05e9\u05dc\u05d9\u05dd",
+        "HouseNumbe": "68",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05e2\u05d5\u05d6 \u05d5\u05ea\u05e2\u05e6\u05d5\u05de\u05ea",
+        "OtherName": "",
+        "lon": 34.77296108895572,
+        "lat": 31.24680717715615
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.77636125511081,
+          31.244705438787786
+        ]
+      },
+      "properties": {
+        "Id": 183,
+        "neighborho": "\u05d8",
+        "street": "\u05d9\u05e8\u05d5\u05e9\u05dc\u05d9\u05dd",
+        "HouseNumbe": "37",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05d0\u05e8\u05d9\u05d0\u05dc",
+        "OtherName": "\u05d0\u05e8\u05d9\u05d0\u05dc",
+        "lon": 34.77636125511081,
+        "lat": 31.244705438787786
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.78225770812244,
+          31.245522018387383
+        ]
+      },
+      "properties": {
+        "Id": 191,
+        "neighborho": "\u05d8",
+        "street": "\u05d9\u05e8\u05d5\u05e9\u05dc\u05d9\u05dd",
+        "HouseNumbe": "2",
+        "name": "",
+        "OtherName": "\u05e0\u05d0\u05d5\u05ea \u05e1\u05e4\u05d9\u05e8",
+        "lon": 34.78225770812244,
+        "lat": 31.245522018387383
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.77805630449065,
+          31.249609320368364
+        ]
+      },
+      "properties": {
+        "Id": 39,
+        "neighborho": "\u05d4",
+        "street": "\u05d7\u05e8\u05d3\u05d5\u05df",
+        "HouseNumbe": "19",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05e2\u05dc \u05e2\u05d3\u05ea\u05d9",
+        "OtherName": "\u05e2\u05dc \u05e2\u05d3\u05ea\u05d9 \u05d4\u05db\u05d9\u05e4\u05d4",
+        "lon": 34.77805630449065,
+        "lat": 31.249609320368364
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.77415308598634,
+          31.25431499646238
+        ]
+      },
+      "properties": {
+        "Id": 49,
+        "neighborho": "\u05d4",
+        "street": "\u05d8\u05d1\u05e0\u05e7\u05d9\u05df",
+        "HouseNumbe": "13",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05de\u05e2\u05d9\u05d9\u05df",
+        "OtherName": "\u05e0\u05d7\u05dc\u05ea \u05d9\u05d5\u05e1\u05e3 \u05d5\u05de\u05e8",
+        "lon": 34.77415308598634,
+        "lat": 31.25431499646238
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.77321823509305,
+          31.25214351026826
+        ]
+      },
+      "properties": {
+        "Id": 50,
+        "neighborho": "\u05d4",
+        "street": "\u05d4\u05d2\u05dc\u05d1\u05d5\u05e2",
+        "HouseNumbe": "1",
+        "name": "",
+        "OtherName": "",
+        "lon": 34.77321823509305,
+        "lat": 31.25214351026826
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.77748538908822,
+          31.255624207403496
+        ]
+      },
+      "properties": {
+        "Id": 192,
+        "neighborho": "\u05d4",
+        "street": "\u05e1\u05d8\u05e8\u05d5\u05de\u05d4",
+        "HouseNumbe": "41",
+        "name": "\u05de\u05e7\u05d5\u05d5\u05d4 \u05d8\u05d4\u05e8\u05d4",
+        "OtherName": "",
+        "lon": 34.77748538908822,
+        "lat": 31.255624207403496
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.779294368693755,
+          31.255208553644945
+        ]
+      },
+      "properties": {
+        "Id": 193,
+        "neighborho": "\u05d4",
+        "street": "\u05d4\u05e2\u05dc\u05d9\u05d4",
+        "HouseNumbe": "47",
+        "name": "",
+        "OtherName": "\u05ea\u05d5\u05e8\u05d4 \u05d5\u05d7\u05d9\u05d9\u05dd",
+        "lon": 34.779294368693755,
+        "lat": 31.255208553644945
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7781410940963,
+          31.25373966753566
+        ]
+      },
+      "properties": {
+        "Id": 194,
+        "neighborho": "\u05d4",
+        "street": "\u05e1\u05d8\u05e8\u05d5\u05de\u05d4",
+        "HouseNumbe": "23",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05de\u05d2\u05df \u05d7\u05e1\u05d9\u05d3\u05d9\u05dd",
+        "OtherName": "\u05de\u05d2\u05df \u05d7\u05e1\u05d9\u05d3\u05d9\u05dd",
+        "lon": 34.7781410940963,
+        "lat": 31.25373966753566
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.782213521486376,
+          31.25363443865747
+        ]
+      },
+      "properties": {
+        "Id": 195,
+        "neighborho": "\u05d4",
+        "street": "\u05d4\u05e2\u05dc\u05d9\u05d4",
+        "HouseNumbe": "22",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05d7\u05d9\u05d9\u05dd \u05e9\u05dc\u05d5\u05dd",
+        "OtherName": "",
+        "lon": 34.782213521486376,
+        "lat": 31.25363443865747
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.781267063144206,
+          31.25346523497583
+        ]
+      },
+      "properties": {
+        "Id": 196,
+        "neighborho": "\u05d4",
+        "street": "\u05e7\u05e4\u05e8\u05d9\u05e1\u05d9\u05df",
+        "HouseNumbe": "3",
+        "name": "\u05d1\u05d9\"\u05db \u05dc\u05e2\u05d3\u05d4 \u05d4\u05d0\u05e9\u05db\u05e0\u05d6\u05d9\u05ea",
+        "OtherName": "\u05d9\u05d2\u05dc \u05d9\u05e2\u05e7\u05d1 \u05d9\u05e9\u05de\u05d7",
+        "lon": 34.781267063144206,
+        "lat": 31.25346523497583
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.781734781035965,
+          31.252507331157318
+        ]
+      },
+      "properties": {
+        "Id": 199,
+        "neighborho": "\u05d4",
+        "street": "\u05e9\u05d0\u05e8 \u05d9\u05e9\u05d5\u05d1",
+        "HouseNumbe": "4",
+        "name": "",
+        "OtherName": "",
+        "lon": 34.781734781035965,
+        "lat": 31.252507331157318
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.78208159906505,
+          31.25246388174575
+        ]
+      },
+      "properties": {
+        "Id": 200,
+        "neighborho": "\u05d4",
+        "street": "\u05e9\u05d0\u05e8 \u05d9\u05e9\u05d5\u05d1",
+        "HouseNumbe": "5",
+        "name": "",
+        "OtherName": "",
+        "lon": 34.78208159906505,
+        "lat": 31.25246388174575
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.78296211268796,
+          31.25344372434194
+        ]
+      },
+      "properties": {
+        "Id": 204,
+        "neighborho": "\u05d4",
+        "street": "\u05d9\u05e6\u05d9\u05d0\u05ea \u05d0\u05e8\u05d5",
+        "HouseNumbe": "5",
+        "name": "",
+        "OtherName": "\u05e8' \u05e9\u05de\u05e2\u05d5\u05df \u05d1\u05e8 \u05d9\u05d5",
+        "lon": 34.78296211268796,
+        "lat": 31.25344372434194
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.786713214145955,
+          31.259969924206832
+        ]
+      },
+      "properties": {
+        "Id": 14,
+        "neighborho": "\u05d5",
+        "street": "\u05de\u05d1\u05e6\u05e2 \u05e0\u05d7\u05e9\u05d5",
+        "HouseNumbe": "46",
+        "name": "",
+        "OtherName": "\u05dc\u05d1 \u05de\u05dc\u05db\u05d9\u05dd",
+        "lon": 34.786713214145955,
+        "lat": 31.259969924206832
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.77417942178178,
+          31.260742496715217
+        ]
+      },
+      "properties": {
+        "Id": 34,
+        "neighborho": "\u05d5",
+        "street": "\u05de\u05d1\u05e6\u05e2 \u05e2\u05d5\u05d1\u05d3",
+        "HouseNumbe": "45",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05d0\u05d5\u05d4\u05dc \u05d9\u05e2\u05e7\u05d1",
+        "OtherName": "",
+        "lon": 34.77417942178178,
+        "lat": 31.260742496715217
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.77682500248346,
+          31.259614540526186
+        ]
+      },
+      "properties": {
+        "Id": 35,
+        "neighborho": "\u05d5",
+        "street": "\u05de\u05d1\u05e6\u05e2 \u05e2\u05d5\u05d1\u05d3",
+        "HouseNumbe": "31",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05dc\u05e2\u05d5\u05dc\u05d9 \u05d2\u05e8\u05d5\u05d6\u05d9\u05d4",
+        "OtherName": "",
+        "lon": 34.77682500248346,
+        "lat": 31.259614540526186
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.77666121380365,
+          31.259303655431502
+        ]
+      },
+      "properties": {
+        "Id": 36,
+        "neighborho": "\u05d5",
+        "street": "\u05de\u05d1\u05e6\u05e2 \u05e2\u05d5\u05d1\u05d3",
+        "HouseNumbe": "25",
+        "name": "",
+        "OtherName": "\u05d4\u05de\u05e8\u05db\u05d6\u05d9 \u05de\u05e6\u05d3\u05d4",
+        "lon": 34.77666121380365,
+        "lat": 31.259303655431502
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.77486626768711,
+          31.26921637876776
+        ]
+      },
+      "properties": {
+        "Id": 98,
+        "neighborho": "\u05d5",
+        "street": "\u05d7\u05e9\u05d9\u05df",
+        "HouseNumbe": "13",
+        "name": "",
+        "OtherName": "\u05d0\u05d5\u05e8\u05d5\u05ea \u05d4\u05d6\u05d5\u05d4\u05e8",
+        "lon": 34.77486626768711,
+        "lat": 31.26921637876776
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.77644610703443,
+          31.265837495192088
+        ]
+      },
+      "properties": {
+        "Id": 100,
+        "neighborho": "\u05d5",
+        "street": "\u05d7\"\u05df",
+        "HouseNumbe": "19",
+        "name": "\u05d1\u05d9\"\u05db \u05ea\u05d5\u05e8\u05d4 \u05d5\u05d7\u05e1\u05d3- \u05e9\u05db' \u05d5'",
+        "OtherName": "",
+        "lon": 34.77644610703443,
+        "lat": 31.265837495192088
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.77264669116847,
+          31.261553443464056
+        ]
+      },
+      "properties": {
+        "Id": 138,
+        "neighborho": "\u05d5",
+        "street": "\u05d1\u05d5\u05d2\u05dc\u05d4",
+        "HouseNumbe": "10",
+        "name": "",
+        "OtherName": "",
+        "lon": 34.77264669116847,
+        "lat": 31.261553443464056
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.773551510292826,
+          31.261614663146894
+        ]
+      },
+      "properties": {
+        "Id": 139,
+        "neighborho": "\u05d5",
+        "street": "\u05de\u05d1\u05e6\u05e2 \u05e2\u05d5\u05d1\u05d3",
+        "HouseNumbe": "53",
+        "name": "\u05d1\u05d9\u05ea \u05de\u05d3\u05e8\u05e9 \u05dc\u05e2\u05d5\u05dc\u05d9 \u05d0\u05ea\u05d9\u05d5\u05e4\u05d9\u05d4 \"\u05e8\u05d0\u05d5 \u05d1\u05e0\u05d9\u05dd\"",
+        "OtherName": "",
+        "lon": 34.773551510292826,
+        "lat": 31.261614663146894
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.77007038330946,
+          31.26578447671916
+        ]
+      },
+      "properties": {
+        "Id": 166,
+        "neighborho": "\u05d5",
+        "street": "\u05e9\u05d8\u05d9\u05d9\u05df",
+        "HouseNumbe": "24",
+        "name": "\u05de\u05e7\u05dc\u05d8",
+        "OtherName": "",
+        "lon": 34.77007038330946,
+        "lat": 31.26578447671916
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.78393285396068,
+          31.26249123923213
+        ]
+      },
+      "properties": {
+        "Id": 172,
+        "neighborho": "\u05d5",
+        "street": "\u05d9\u05d4\u05d5\u05d0\u05e9",
+        "HouseNumbe": "28",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea  \u05e0\u05ea\u05d9\u05d1\u05d5\u05ea \u05e9\u05dc\u05d5\u05dd- \u05e9\u05db '\u05d5'",
+        "OtherName": "\u05e0\u05ea\u05d9\u05d1\u05d5\u05ea \u05d4\u05e9\u05dc\u05d5\u05dd",
+        "lon": 34.78393285396068,
+        "lat": 31.26249123923213
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.77772432612678,
+          31.26036042514664
+        ]
+      },
+      "properties": {
+        "Id": 173,
+        "neighborho": "\u05d5",
+        "street": "\u05d0\u05d1\u05e0\u05e8",
+        "HouseNumbe": "6",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05e9\u05dc\u05d5\u05dd \u05d4\u05d2\u05dc\u05d9\u05dc",
+        "OtherName": "\u05e7\u05d5\u05d5\u05e7\u05d6\u05d9",
+        "lon": 34.77772432612678,
+        "lat": 31.26036042514664
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.777502531587096,
+          31.260379984218925
+        ]
+      },
+      "properties": {
+        "Id": 174,
+        "neighborho": "\u05d5",
+        "street": "\u05d0\u05d1\u05e0\u05e8",
+        "HouseNumbe": "6",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05dc\u05e2\u05d3\u05d4 \u05d4\u05e7\u05d5\u05d5\u05e7\u05d6\u05d9\u05ea",
+        "OtherName": "\u05e2\u05d5\u05dc\u05d9 \u05d2\u05e8\u05d5\u05d6\u05d9\u05d4",
+        "lon": 34.777502531587096,
+        "lat": 31.260379984218925
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.77774033618387,
+          31.268173947812123
+        ]
+      },
+      "properties": {
+        "Id": 175,
+        "neighborho": "\u05d5",
+        "street": "\u05d0\u05d2\"\u05df",
+        "HouseNumbe": "4",
+        "name": "",
+        "OtherName": "",
+        "lon": 34.77774033618387,
+        "lat": 31.268173947812123
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.77679341157898,
+          31.26677814131329
+        ]
+      },
+      "properties": {
+        "Id": 176,
+        "neighborho": "\u05d5",
+        "street": "\u05d7\"\u05df",
+        "HouseNumbe": "2",
+        "name": "\u05e9\u05e2\u05e8\u05d9 \u05e0\u05d9\u05e1\u05d9\u05dd",
+        "OtherName": "\u05e9\u05e2\u05e8\u05d9 \u05e0\u05d9\u05e1\u05d9\u05dd",
+        "lon": 34.77679341157898,
+        "lat": 31.26677814131329
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.77664287208021,
+          31.26629851598441
+        ]
+      },
+      "properties": {
+        "Id": 177,
+        "neighborho": "\u05d5",
+        "street": "\u05d7\"\u05df",
+        "HouseNumbe": "2",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05d0\u05d5\u05d4\u05dc \u05de\u05d5\u05e2\u05d3",
+        "OtherName": "",
+        "lon": 34.77664287208021,
+        "lat": 31.26629851598441
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.77992917489994,
+          31.265646865594903
+        ]
+      },
+      "properties": {
+        "Id": 178,
+        "neighborho": "\u05d5",
+        "street": "\u05d3\u05d5\u05e8\u05d9",
+        "HouseNumbe": "29",
+        "name": "",
+        "OtherName": "\u05d1\u05d9\u05ea \u05d0\u05dc\u05d9\u05d4\u05d5",
+        "lon": 34.77992917489994,
+        "lat": 31.265646865594903
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.78370569100489,
+          31.266342167693253
+        ]
+      },
+      "properties": {
+        "Id": 179,
+        "neighborho": "\u05d5",
+        "street": "\u05de\u05d1\u05e6\u05e2 \u05d1\u05e8\u05d5\u05e9",
+        "HouseNumbe": "4",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05ea\u05e4\u05d0\u05e8\u05ea \u05d9\u05e9\u05e8\u05d0\u05dc",
+        "OtherName": "\u05ea\u05e4\u05d0\u05e8\u05ea \u05d9\u05e9\u05e8\u05d0\u05dc",
+        "lon": 34.78370569100489,
+        "lat": 31.266342167693253
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.783998452809634,
+          31.266170514247893
+        ]
+      },
+      "properties": {
+        "Id": 180,
+        "neighborho": "\u05d5",
+        "street": "\u05de\u05e7\u05dc\u05e3",
+        "HouseNumbe": "7",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05de\u05d2\u05e8\u05e9\u05d9\u05dd",
+        "OtherName": "",
+        "lon": 34.783998452809634,
+        "lat": 31.266170514247893
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.778817292132864,
+          31.26756266532982
+        ]
+      },
+      "properties": {
+        "Id": 181,
+        "neighborho": "\u05d5",
+        "street": "\u05d8\u05d5\u05dc\u05d3\u05e0\u05d5",
+        "HouseNumbe": "3",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea, \u05de\u05e8\u05db\u05d6 \u05ea\u05d5\u05e8\u05e0\u05d9 \u05d1\u05d9\u05ea \u05d9\u05d5\u05e1\u05e3",
+        "OtherName": "",
+        "lon": 34.778817292132864,
+        "lat": 31.26756266532982
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7813929902823,
+          31.26742882703066
+        ]
+      },
+      "properties": {
+        "Id": 182,
+        "neighborho": "\u05d5",
+        "street": "\u05d4\u05e8\u05d1 \u05e4\u05e8\u05e0\u05e7",
+        "HouseNumbe": "9",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05d0\u05d9\u05e9 \u05ea\u05dd-\u05e9\u05db' \u05d5'",
+        "OtherName": "\u05ea\u05e4\u05d9\u05dc\u05ea \u05d0\u05d1\u05d5\u05ea",
+        "lon": 34.7813929902823,
+        "lat": 31.26742882703066
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.78420055400758,
+          31.268092437213518
+        ]
+      },
+      "properties": {
+        "Id": 222,
+        "neighborho": "\u05d5",
+        "street": "\u05d3\u05d5\u05e8\u05d9",
+        "HouseNumbe": "2",
+        "name": "",
+        "OtherName": "\u05d1\u05d9\u05ea \u05d9\u05d5\u05e0\u05d4 \u05d1\u05d9\u05ea \u05d0",
+        "lon": 34.78420055400758,
+        "lat": 31.268092437213518
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.76845729650052,
+          31.25363237077497
+        ]
+      },
+      "properties": {
+        "Id": 48,
+        "neighborho": "\u05d9\u05d0",
+        "street": "\u05d4\u05d7\u05d9\u05d3\"\u05d0",
+        "HouseNumbe": "55",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05e9\u05d1\u05d8 \u05d0\u05d7\u05d9\u05dd",
+        "OtherName": "\u05e9\u05d1\u05ea \u05d0\u05d7\u05d9\u05dd",
+        "lon": 34.76845729650052,
+        "lat": 31.25363237077497
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.76160270176661,
+          31.25516607817636
+        ]
+      },
+      "properties": {
+        "Id": 132,
+        "neighborho": "\u05d9\u05d0",
+        "street": "\u05d6\u05dc\u05de\u05df \u05d0\u05e8\u05df",
+        "HouseNumbe": "20",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05e2\u05de\u05d5\u05ea\u05ea \u05e8\u05e9\"\u05dc- \u05d1\u05e0\u05d5\u05d9",
+        "OtherName": "",
+        "lon": 34.76160270176661,
+        "lat": 31.25516607817636
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.77363590662866,
+          31.25915831131484
+        ]
+      },
+      "properties": {
+        "Id": 133,
+        "neighborho": "\u05d9\u05d0",
+        "street": "\u05d4\u05e8\u05d0\"\u05e9",
+        "HouseNumbe": "9",
+        "name": "\u05e9\u05de\u05e9",
+        "OtherName": "",
+        "lon": 34.77363590662866,
+        "lat": 31.25915831131484
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.77069731826898,
+          31.258541269182604
+        ]
+      },
+      "properties": {
+        "Id": 134,
+        "neighborho": "\u05d9\u05d0",
+        "street": "\u05e8\u05de\"\u05d0",
+        "HouseNumbe": "133",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea  \u05d7\u05e1\u05d3 \u05dc\u05d9\u05e2\u05e7\u05d1",
+        "OtherName": "\u05d7\u05e1\u05d3 \u05dc\u05d9\u05e2\u05e7\u05d1",
+        "lon": 34.77069731826898,
+        "lat": 31.258541269182604
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.77286045282426,
+          31.259063405947025
+        ]
+      },
+      "properties": {
+        "Id": 135,
+        "neighborho": "\u05d9\u05d0",
+        "street": "\u05d4\u05e8\u05d0\"\u05e9",
+        "HouseNumbe": "8",
+        "name": "",
+        "OtherName": "\u05d1\u05d9\u05ea \u05d0\u05d1\u05d5\u05ea",
+        "lon": 34.77286045282426,
+        "lat": 31.259063405947025
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.76926919083597,
+          31.257293358764446
+        ]
+      },
+      "properties": {
+        "Id": 136,
+        "neighborho": "\u05d9\u05d0",
+        "street": "\u05d4\u05e9\u05dc\"\u05d4",
+        "HouseNumbe": "16",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05d7\u05d1\"\u05d3",
+        "OtherName": "",
+        "lon": 34.76926919083597,
+        "lat": 31.257293358764446
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.77027191317076,
+          31.25523270620896
+        ]
+      },
+      "properties": {
+        "Id": 137,
+        "neighborho": "\u05d9\u05d0",
+        "street": "\u05e2\u05d5\u05d6\u05d9\u05d0\u05dc",
+        "HouseNumbe": "26",
+        "name": "",
+        "OtherName": "\u05d1\u05d9\u05ea \u05d0\u05d4\u05e8\u05d5\u05df",
+        "lon": 34.77027191317076,
+        "lat": 31.25523270620896
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.76424848485823,
+          31.257734563070134
+        ]
+      },
+      "properties": {
+        "Id": 140,
+        "neighborho": "\u05d9\u05d0",
+        "street": "\u05d9\u05e2\u05e8\u05d9",
+        "HouseNumbe": "52",
+        "name": "",
+        "OtherName": "\u05ea\u05d4\u05d9\u05dc\u05d4 \u05dc\u05d3\u05d5\u05d3",
+        "lon": 34.76424848485823,
+        "lat": 31.257734563070134
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.76954114397998,
+          31.262900668208335
+        ]
+      },
+      "properties": {
+        "Id": 141,
+        "neighborho": "\u05d9\u05d0",
+        "street": "\u05de\u05d5\u05d9\u05d0\u05dc",
+        "HouseNumbe": "4",
+        "name": "\u05d9\u05e9\u05d9\u05d1\u05d4 \u05d1\u05d0\u05e8\u05d5\u05ea \u05d9\u05e6\u05d7\u05e7",
+        "OtherName": "",
+        "lon": 34.76954114397998,
+        "lat": 31.262900668208335
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.764243108000215,
+          31.25901845176226
+        ]
+      },
+      "properties": {
+        "Id": 142,
+        "neighborho": "\u05d9\u05d0",
+        "street": "\u05e6\u05d9\u05d6\u05dc\u05d9\u05e0\u05d2",
+        "HouseNumbe": "1",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \"\u05de\u05e8\u05d3\u05db\u05d9 \u05d4\u05d9\u05d4\u05d5\u05d3\u05d9\"- \u05e9\u05db' \u05d9\u05d0'",
+        "OtherName": "",
+        "lon": 34.764243108000215,
+        "lat": 31.25901845176226
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.77088410283422,
+          31.26028284925896
+        ]
+      },
+      "properties": {
+        "Id": 143,
+        "neighborho": "\u05d9\u05d0",
+        "street": "\u05d7\u05d6\u05e0\u05d9",
+        "HouseNumbe": "2",
+        "name": "",
+        "OtherName": "\u05d1\u05d9\u05ea \u05de\u05e8\u05d3\u05db\u05d9",
+        "lon": 34.77088410283422,
+        "lat": 31.26028284925896
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.76721734262528,
+          31.260392877617278
+        ]
+      },
+      "properties": {
+        "Id": 144,
+        "neighborho": "\u05d9\u05d0",
+        "street": "\u05d4\u05e8\u05e6\u05d5\u05d2",
+        "HouseNumbe": "38",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05d0\u05d5\u05e8\u05d7 \u05d7\u05d9\u05d9\u05dd",
+        "OtherName": "\u05d0\u05d5\u05e8\u05d7 \u05d7\u05d9\u05d9\u05dd",
+        "lon": 34.76721734262528,
+        "lat": 31.260392877617278
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.767492706851925,
+          31.259048065193912
+        ]
+      },
+      "properties": {
+        "Id": 145,
+        "neighborho": "\u05d9\u05d0",
+        "street": "\u05e0\u05de\u05d9\u05e8",
+        "HouseNumbe": "3",
+        "name": "\u05d1\u05d9\u05db \u05de\u05d5\u05e2\u05e6\u05ea \u05d4\u05db\u05d4\u05e0\u05d9\u05dd \u05e9\u05dc \u05d9\u05d4\u05d5\u05d3\u05d9 \u05d0\u05ea\u05d9\u05d5\u05e4\u05d9\u05d4",
+        "OtherName": "",
+        "lon": 34.767492706851925,
+        "lat": 31.259048065193912
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7677544002071,
+          31.262555101518984
+        ]
+      },
+      "properties": {
+        "Id": 146,
+        "neighborho": "\u05d9\u05d0",
+        "street": "\u05e8\u05d5\u05e7\u05d7",
+        "HouseNumbe": "30",
+        "name": "",
+        "OtherName": "\u05e9\u05d1\u05d8\u05d9 \u05d9\u05e9\u05e8\u05d0\u05dc",
+        "lon": 34.7677544002071,
+        "lat": 31.262555101518984
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.760784119427065,
+          31.256278756439734
+        ]
+      },
+      "properties": {
+        "Id": 147,
+        "neighborho": "\u05d9\u05d0",
+        "street": "\u05e9\u05d9\u05d8\u05e8\u05d9\u05ea",
+        "HouseNumbe": "63",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05db\u05e1\u05d0 \u05de\u05e6\u05dc\u05d9\u05d7",
+        "OtherName": "\u05db\u05e1\u05d0 \u05de\u05e6\u05dc\u05d9\u05d7",
+        "lon": 34.760784119427065,
+        "lat": 31.256278756439734
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.76482718112379,
+          31.254538302009152
+        ]
+      },
+      "properties": {
+        "Id": 148,
+        "neighborho": "\u05d9\u05d0",
+        "street": "\u05e4\u05e0\u05e7\u05e1",
+        "HouseNumbe": "3",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05e9\u05d1\u05d8\u05d9 \u05d9\u05e9\u05e8\u05d0\u05dc + \u05de\u05e7\u05d5\u05d5\u05d4",
+        "OtherName": "",
+        "lon": 34.76482718112379,
+        "lat": 31.254538302009152
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.82040462543948,
+          31.224953567028102
+        ]
+      },
+      "properties": {
+        "Id": 257,
+        "neighborho": "\u05e2\u05de\u05e7 \u05e9\u05e8\u05d4",
+        "street": "\u05d9\u05e8\u05d3\u05df",
+        "HouseNumbe": "37",
+        "name": "",
+        "OtherName": "\u05d7\u05d5\u05e6\u05d5\u05ea \u05dc\u05d4\u05d1 \u05d1\u05ea\u05d5",
+        "lon": 34.82040462543948,
+        "lat": 31.224953567028102
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.80114561298545,
+          31.247531424641185
+        ]
+      },
+      "properties": {
+        "Id": 95,
+        "neighborho": "\u05de\u05e8\u05db\u05d6 \u05d0\u05d6\u05e8\u05d7\u05d9",
+        "street": "\u05e1\u05d5\u05dc\u05d3",
+        "HouseNumbe": "4",
+        "name": "",
+        "OtherName": "\u05de\u05dc\u05d5\u05df \u05dc\u05d0\u05d5\u05e0\u05e8\u05d3\u05d5",
+        "lon": 34.80114561298545,
+        "lat": 31.247531424641185
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7997027081476,
+          31.245349077425185
+        ]
+      },
+      "properties": {
+        "Id": 96,
+        "neighborho": "\u05de\u05e8\u05db\u05d6 \u05d0\u05d6\u05e8\u05d7\u05d9",
+        "street": "\u05d4\u05ea\u05e7\u05d5\u05d4",
+        "HouseNumbe": "4",
+        "name": "",
+        "OtherName": "\u05e7\u05e8\u05d9\u05ea \u05d4\u05de\u05de\u05e9\u05dc\u05d4",
+        "lon": 34.7997027081476,
+        "lat": 31.245349077425185
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.801612744519254,
+          31.246824163443375
+        ]
+      },
+      "properties": {
+        "Id": 97,
+        "neighborho": "\u05de\u05e8\u05db\u05d6 \u05d0\u05d6\u05e8\u05d7\u05d9",
+        "street": "\u05e7\u05e8\u05d5\u05d9\u05e6\u05e8",
+        "HouseNumbe": "4",
+        "name": "",
+        "OtherName": "\u05d1\u05d9\u05ea \u05d4\u05d9\u05d0\u05e1 \u05d0\u05d5\u05e0\u05d9",
+        "lon": 34.801612744519254,
+        "lat": 31.246824163443375
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.78054717476047,
+          31.257786563442412
+        ]
+      },
+      "properties": {
+        "Id": 16,
+        "neighborho": "\u05d1",
+        "street": "\u05de\u05e6\u05d3\u05d4",
+        "HouseNumbe": "95",
+        "name": "",
+        "OtherName": "\u05db\u05e0\u05e1\u05ea \u05d9\u05e9\u05e8\u05d0\u05dc -\u05d1\u05d9",
+        "lon": 34.78054717476047,
+        "lat": 31.257786563442412
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.781528997925705,
+          31.257392939949625
+        ]
+      },
+      "properties": {
+        "Id": 17,
+        "neighborho": "\u05d1",
+        "street": "\u05d1\u05e0\u05d9 \u05d0\u05d5\u05e8",
+        "HouseNumbe": "43",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05d1\u05d9\u05ea \u05d1\u05e0\u05d9\u05de\u05d9\u05df",
+        "OtherName": "\u05d1\u05d9\u05ea \u05d1\u05e0\u05d9\u05de\u05d9\u05df",
+        "lon": 34.781528997925705,
+        "lat": 31.257392939949625
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.789754773893684,
+          31.257096676304098
+        ]
+      },
+      "properties": {
+        "Id": 122,
+        "neighborho": "\u05d1",
+        "street": "\u05e1\u05e2\u05d3\u05d9\u05d4 \u05d2\u05d0\u05d5",
+        "HouseNumbe": "12",
+        "name": "",
+        "OtherName": "\u05e0\u05e6\u05d7 \u05d9\u05e9\u05e8\u05d0\u05dc",
+        "lon": 34.789754773893684,
+        "lat": 31.257096676304098
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79001653295127,
+          31.253963198118246
+        ]
+      },
+      "properties": {
+        "Id": 123,
+        "neighborho": "\u05d1",
+        "street": "\u05d4\u05d5\u05d1\u05e8\u05de\u05df",
+        "HouseNumbe": "24",
+        "name": "\u05de\u05e7\u05dc\u05d8",
+        "OtherName": "",
+        "lon": 34.79001653295127,
+        "lat": 31.253963198118246
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.790420652743336,
+          31.2540716193011
+        ]
+      },
+      "properties": {
+        "Id": 124,
+        "neighborho": "\u05d1",
+        "street": "\u05d4\u05d5\u05d1\u05e8\u05de\u05df",
+        "HouseNumbe": "24",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05d5\u05de\u05e7\u05d5\u05d5\u05d4 \u05e7\u05d5\u05dc \u05d9\u05d4\u05d5\u05d3\u05d4",
+        "OtherName": "",
+        "lon": 34.790420652743336,
+        "lat": 31.2540716193011
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79013460265185,
+          31.254147275765828
+        ]
+      },
+      "properties": {
+        "Id": 125,
+        "neighborho": "\u05d1",
+        "street": "\u05d4\u05d5\u05d1\u05e8\u05de\u05df",
+        "HouseNumbe": "24",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05ea\u05d5\u05e8\u05d4 \u05d5\u05d7\u05d9\u05d9\u05dd",
+        "OtherName": "\u05ea\u05d5\u05e8\u05d4 \u05d5\u05d7\u05d9\u05d9\u05dd",
+        "lon": 34.79013460265185,
+        "lat": 31.254147275765828
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.78924223791154,
+          31.253474658367026
+        ]
+      },
+      "properties": {
+        "Id": 126,
+        "neighborho": "\u05d1",
+        "street": "\u05e9\u05d8\u05e8\u05d5\u05e7",
+        "HouseNumbe": "5",
+        "name": "",
+        "OtherName": "\u05d0\u05d4\u05dc \u05d9\u05e2\u05e7\u05d1",
+        "lon": 34.78924223791154,
+        "lat": 31.253474658367026
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.785487123054665,
+          31.25805719875475
+        ]
+      },
+      "properties": {
+        "Id": 201,
+        "neighborho": "\u05d1",
+        "street": "\u05d1\u05e0\u05d9 \u05d0\u05d5\u05e8",
+        "HouseNumbe": "19",
+        "name": "\u05d1\u05d9\u05d4\"\u05db \u05d4\u05d9\u05db\u05dc \u05e7\u05d3\u05d5\u05e9\u05d9 \u05d9\u05e9\u05e8\u05d0\u05dc",
+        "OtherName": "\u05d4\u05d9\u05db\u05dc \u05e7\u05d3\u05d5\u05e9\u05d9 \u05d9\u05e9",
+        "lon": 34.785487123054665,
+        "lat": 31.25805719875475
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.788181098530686,
+          31.25800578863407
+        ]
+      },
+      "properties": {
+        "Id": 202,
+        "neighborho": "\u05d1",
+        "street": "\u05d1\u05e0\u05d9 \u05d0\u05d5\u05e8",
+        "HouseNumbe": "1",
+        "name": "\u05d9\u05e1\u05d5\u05d3\u05d5\u05ea",
+        "OtherName": "\u05d9\u05e1\u05d5\u05d3\u05d5\u05ea \u05de\u05d0\u05d9\u05e8",
+        "lon": 34.788181098530686,
+        "lat": 31.25800578863407
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.795832585461554,
+          31.25746796693766
+        ]
+      },
+      "properties": {
+        "Id": 211,
+        "neighborho": "\u05d1",
+        "street": "\u05d0\u05d1\u05df \u05d2\u05d1\u05d9\u05e8\u05d5",
+        "HouseNumbe": "11",
+        "name": "",
+        "OtherName": "\u05e1\u05d9\u05e0\u05d9",
+        "lon": 34.795832585461554,
+        "lat": 31.25746796693766
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.793417695249886,
+          31.256121000124494
+        ]
+      },
+      "properties": {
+        "Id": 212,
+        "neighborho": "\u05d1",
+        "street": "\u05d0\u05e1\u05e3 \u05d4\u05e8\u05d5\u05e4\u05d0",
+        "HouseNumbe": "9",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05d1\u05d9\u05ea \u05d0\u05dc",
+        "OtherName": "\u05d1\u05d9\u05ea \u05d0\u05dc",
+        "lon": 34.793417695249886,
+        "lat": 31.256121000124494
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.791327307781145,
+          31.256423748437587
+        ]
+      },
+      "properties": {
+        "Id": 213,
+        "neighborho": "\u05d1",
+        "street": "\u05e8\u05de\u05d7\"\u05dc",
+        "HouseNumbe": "8",
+        "name": "\u05de\u05e7\u05dc\u05d8",
+        "OtherName": "",
+        "lon": 34.791327307781145,
+        "lat": 31.256423748437587
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79383863507533,
+          31.256504122067884
+        ]
+      },
+      "properties": {
+        "Id": 214,
+        "neighborho": "\u05d1",
+        "street": "\u05d3\u05d5\u05d1\u05e0\u05d5\u05d1",
+        "HouseNumbe": "9",
+        "name": "\u05de\u05e7\u05dc\u05d8",
+        "OtherName": "",
+        "lon": 34.79383863507533,
+        "lat": 31.256504122067884
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7945480756939,
+          31.256558079516335
+        ]
+      },
+      "properties": {
+        "Id": 215,
+        "neighborho": "\u05d1",
+        "street": "\u05d8\u05e9\u05e8\u05e0\u05d7\u05d5\u05d1\u05e1\u05e7",
+        "HouseNumbe": "7",
+        "name": "",
+        "OtherName": "\u05d9\u05e9\u05e8\u05d0\u05dc \u05d4\u05e6\u05e2\u05d9\u05e8",
+        "lon": 34.7945480756939,
+        "lat": 31.256558079516335
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79486288691001,
+          31.257073544178777
+        ]
+      },
+      "properties": {
+        "Id": 216,
+        "neighborho": "\u05d1",
+        "street": "\u05d2\u05e8\u05e5",
+        "HouseNumbe": "7",
+        "name": "",
+        "OtherName": "\u05db\u05d5\u05dc\u05dc \u05d1\u05d9\u05ea \u05d9\u05e6\u05d7\u05e7",
+        "lon": 34.79486288691001,
+        "lat": 31.257073544178777
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.80953802215127,
+          31.249260640901454
+        ]
+      },
+      "properties": {
+        "Id": 54,
+        "neighborho": "\u05d2",
+        "street": "\u05d6'\u05d1\u05d5\u05d8\u05d9\u05e0\u05e1\u05e7",
+        "HouseNumbe": "28",
+        "name": "",
+        "OtherName": "\u05e6\u05e2\u05d9\u05e8\u05d9 \u05d7\u05d6\u05d5\u05df \u05e2\u05d5",
+        "lon": 34.80953802215127,
+        "lat": 31.249260640901454
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.80711016776748,
+          31.247698032258526
+        ]
+      },
+      "properties": {
+        "Id": 55,
+        "neighborho": "\u05d2",
+        "street": "\u05d6'\u05d1\u05d5\u05d8\u05d9\u05e0\u05e1\u05e7",
+        "HouseNumbe": "2",
+        "name": "\u05de\u05e7\u05dc\u05d8",
+        "OtherName": "",
+        "lon": 34.80711016776748,
+        "lat": 31.247698032258526
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.80993906157255,
+          31.2524135320747
+        ]
+      },
+      "properties": {
+        "Id": 56,
+        "neighborho": "\u05d2",
+        "street": "\u05d7\u05d9\u05d1\u05ea \u05e6\u05d9\u05d5\u05df",
+        "HouseNumbe": "14",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05d0\u05d4\u05d1\u05ea \u05d9\u05e9\u05e8\u05d0\u05dc",
+        "OtherName": "\u05d0\u05d4\u05d1\u05ea \u05d9\u05e9\u05e8\u05d0\u05dc",
+        "lon": 34.80993906157255,
+        "lat": 31.2524135320747
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.8115842884332,
+          31.253996531478577
+        ]
+      },
+      "properties": {
+        "Id": 57,
+        "neighborho": "\u05d2",
+        "street": "\u05d4\u05e0\u05d3\u05d9\u05d1",
+        "HouseNumbe": "13",
+        "name": "\u05d1\u05d9\u05ea \u05e9\u05de\u05d5\u05d0\u05dc",
+        "OtherName": "\u05d1\u05d9\u05ea \u05e9\u05de\u05d5\u05d0\u05dc",
+        "lon": 34.8115842884332,
+        "lat": 31.253996531478577
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.811429930779504,
+          31.253059298586642
+        ]
+      },
+      "properties": {
+        "Id": 58,
+        "neighborho": "\u05d2",
+        "street": "\u05d7\u05d9\u05d1\u05ea \u05e6\u05d9\u05d5\u05df",
+        "HouseNumbe": "38",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05e9\u05d1\u05ea \u05d0\u05d7\u05d9\u05dd",
+        "OtherName": "\u05e9\u05d1\u05ea \u05d0\u05d7\u05d9\u05dd",
+        "lon": 34.811429930779504,
+        "lat": 31.253059298586642
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.81139429762155,
+          31.252850145149605
+        ]
+      },
+      "properties": {
+        "Id": 59,
+        "neighborho": "\u05d2",
+        "street": "\u05d7\u05d9\u05d1\u05ea \u05e6\u05d9\u05d5\u05df",
+        "HouseNumbe": "36",
+        "name": "\u05de\u05e7\u05dc\u05d8",
+        "OtherName": "",
+        "lon": 34.81139429762155,
+        "lat": 31.252850145149605
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.81082132799328,
+          31.254561149790714
+        ]
+      },
+      "properties": {
+        "Id": 60,
+        "neighborho": "\u05d2",
+        "street": "\u05e7\u05dc\u05d9\u05e9\u05e8",
+        "HouseNumbe": "38",
+        "name": "",
+        "OtherName": "\u05d1\u05d9\u05ea \u05d9\u05e2\u05e7\u05d1",
+        "lon": 34.81082132799328,
+        "lat": 31.254561149790714
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.81074015627487,
+          31.25430321074099
+        ]
+      },
+      "properties": {
+        "Id": 61,
+        "neighborho": "\u05d2",
+        "street": "\u05e7\u05dc\u05d9\u05e9\u05e8",
+        "HouseNumbe": "42",
+        "name": "",
+        "OtherName": "\u05d0\u05d4\u05dc \u05d0\u05d1\u05e8\u05d4\u05dd",
+        "lon": 34.81074015627487,
+        "lat": 31.25430321074099
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.80707526026152,
+          31.25549351353489
+        ]
+      },
+      "properties": {
+        "Id": 73,
+        "neighborho": "\u05d2",
+        "street": "\u05d2\u05d5\u05e9 \u05e2\u05e6\u05d9\u05d5\u05df",
+        "HouseNumbe": "33",
+        "name": "",
+        "OtherName": "",
+        "lon": 34.80707526026152,
+        "lat": 31.25549351353489
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.807952669600255,
+          31.255505981099738
+        ]
+      },
+      "properties": {
+        "Id": 74,
+        "neighborho": "\u05d2",
+        "street": "\u05d2\u05d5\u05e9 \u05e2\u05e6\u05d9\u05d5\u05df",
+        "HouseNumbe": "22",
+        "name": "\u05de\u05e7\u05dc\u05d8",
+        "OtherName": "\u05d4\u05d2\u05e9\u05e8 \u05dc\u05d2\u05dd",
+        "lon": 34.807952669600255,
+        "lat": 31.255505981099738
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.80678278668677,
+          31.255179834966846
+        ]
+      },
+      "properties": {
+        "Id": 75,
+        "neighborho": "\u05d2",
+        "street": "\u05d5\u05d9\u05e0\u05d2\u05d9\u05d9\u05d8",
+        "HouseNumbe": "31",
+        "name": "",
+        "OtherName": "\u05de\u05d2\u05df \u05d3\u05d5\u05d3 \u05dc\u05e2\u05d5\u05dc\u05d9",
+        "lon": 34.80678278668677,
+        "lat": 31.255179834966846
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.809456514988355,
+          31.25360239398321
+        ]
+      },
+      "properties": {
+        "Id": 76,
+        "neighborho": "\u05d2",
+        "street": "\u05d4\u05e9\u05dc\u05d5\u05dd",
+        "HouseNumbe": "83",
+        "name": "\u05de\u05e7\u05dc\u05d8 - \u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05d0\u05d4\u05d1\u05ea \u05d7\u05e1\u05d3",
+        "OtherName": "\u05d0\u05d4\u05d1\u05ea \u05d7\u05e1\u05d3",
+        "lon": 34.809456514988355,
+        "lat": 31.25360239398321
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.80770579916742,
+          31.253359562534072
+        ]
+      },
+      "properties": {
+        "Id": 77,
+        "neighborho": "\u05d2",
+        "street": "\u05d2\u05d5\u05e9 \u05e2\u05e6\u05d9\u05d5\u05df",
+        "HouseNumbe": "13",
+        "name": "",
+        "OtherName": "\u05d7\u05d6\u05d5\u05df \u05e2\u05d5\u05d1\u05d3\u05d9\u05d4 \u05d1",
+        "lon": 34.80770579916742,
+        "lat": 31.253359562534072
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.808198227607114,
+          31.258446262471868
+        ]
+      },
+      "properties": {
+        "Id": 78,
+        "neighborho": "\u05d2",
+        "street": "\u05d2\u05d5\u05e9 \u05e2\u05e6\u05d9\u05d5\u05df",
+        "HouseNumbe": "44",
+        "name": "",
+        "OtherName": "\u05ea\u05d5\u05e8\u05ea \u05de\u05e9\u05d4",
+        "lon": 34.808198227607114,
+        "lat": 31.258446262471868
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.806574829814245,
+          31.256264004275117
+        ]
+      },
+      "properties": {
+        "Id": 79,
+        "neighborho": "\u05d2",
+        "street": "\u05d5\u05d9\u05e0\u05d2\u05d9\u05d9\u05d8",
+        "HouseNumbe": "34",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea",
+        "OtherName": "\u05e9\u05e2\u05e8 \u05e9\u05de\u05d9\u05d9\u05dd",
+        "lon": 34.806574829814245,
+        "lat": 31.256264004275117
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.80260685720349,
+          31.25209635189651
+        ]
+      },
+      "properties": {
+        "Id": 80,
+        "neighborho": "\u05d2",
+        "street": "\u05d4\u05e9\u05dc\u05d5\u05dd",
+        "HouseNumbe": "20",
+        "name": "",
+        "OtherName": "",
+        "lon": 34.80260685720349,
+        "lat": 31.25209635189651
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.8040329319213,
+          31.25145866001086
+        ]
+      },
+      "properties": {
+        "Id": 81,
+        "neighborho": "\u05d2",
+        "street": "\u05d4\u05dc\u05e4\u05e8\u05d9\u05df",
+        "HouseNumbe": "4",
+        "name": "",
+        "OtherName": "\u05d1\u05d9\u05ea \u05d0\u05dc",
+        "lon": 34.8040329319213,
+        "lat": 31.25145866001086
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.805070860281695,
+          31.25013098002521
+        ]
+      },
+      "properties": {
+        "Id": 82,
+        "neighborho": "\u05d2",
+        "street": "\u05d4\u05db\"\u05d2",
+        "HouseNumbe": "18",
+        "name": "\u05de\u05e7\u05dc\u05d8",
+        "OtherName": "",
+        "lon": 34.805070860281695,
+        "lat": 31.25013098002521
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.804732590857135,
+          31.250523528456167
+        ]
+      },
+      "properties": {
+        "Id": 83,
+        "neighborho": "\u05d2",
+        "street": "\u05d1\u05e1\u05e7\u05d9\u05df",
+        "HouseNumbe": "8",
+        "name": "",
+        "OtherName": "",
+        "lon": 34.804732590857135,
+        "lat": 31.250523528456167
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.80322180687451,
+          31.250382532339355
+        ]
+      },
+      "properties": {
+        "Id": 84,
+        "neighborho": "\u05d2",
+        "street": "\u05d4\u05db\"\u05d2",
+        "HouseNumbe": "4",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \"\u05d1\u05d9\u05ea \u05d0\u05dc\"",
+        "OtherName": "\u05d1\u05d9\u05ea \u05d0\u05dc",
+        "lon": 34.80322180687451,
+        "lat": 31.250382532339355
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.80238097885351,
+          31.249615309269824
+        ]
+      },
+      "properties": {
+        "Id": 85,
+        "neighborho": "\u05d2",
+        "street": "\u05d9\u05d3 \u05d5\u05e9\u05dd",
+        "HouseNumbe": "29",
+        "name": "",
+        "OtherName": "\u05e8\u05d1\u05d9 \u05d9\u05d4\u05d5\u05e9\u05e2 \u05dc\u05dc\u05d5",
+        "lon": 34.80238097885351,
+        "lat": 31.249615309269824
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.804077083452526,
+          31.25448412476151
+        ]
+      },
+      "properties": {
+        "Id": 86,
+        "neighborho": "\u05d2",
+        "street": "\u05d5\u05d9\u05e0\u05d2\u05d9\u05d9\u05d8",
+        "HouseNumbe": "41",
+        "name": "",
+        "OtherName": "\u05dc\u05d6\u05db\u05e8 \u05d7\u05dc\u05dc\u05d9 \u05e6\u05d4\u05dc",
+        "lon": 34.804077083452526,
+        "lat": 31.25448412476151
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.80269600110442,
+          31.254391590358654
+        ]
+      },
+      "properties": {
+        "Id": 87,
+        "neighborho": "\u05d2",
+        "street": "\u05d2\u05d5\u05dc\u05d5\u05de\u05d1",
+        "HouseNumbe": "20",
+        "name": "",
+        "OtherName": "\u05d1\u05d9\u05ea \u05d7\u05d9",
+        "lon": 34.80269600110442,
+        "lat": 31.254391590358654
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.80366012118256,
+          31.25417534555774
+        ]
+      },
+      "properties": {
+        "Id": 88,
+        "neighborho": "\u05d2",
+        "street": "\u05d7\u05d5\u05de\u05d4 \u05d5\u05de\u05d2\u05d3",
+        "HouseNumbe": "13",
+        "name": "",
+        "OtherName": "\u05e2\u05e5 \u05d7\u05d9\u05d9\u05dd",
+        "lon": 34.80366012118256,
+        "lat": 31.25417534555774
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.80727875825162,
+          31.252471026496632
+        ]
+      },
+      "properties": {
+        "Id": 89,
+        "neighborho": "\u05d2",
+        "street": "\u05d0\u05e8\u05dc\u05d5\u05d6\u05d5\u05e8\u05d5\u05d1",
+        "HouseNumbe": "3",
+        "name": "",
+        "OtherName": "\u05d5\u05d9\u05e7\u05d4\u05dc \u05de\u05e9\u05d4",
+        "lon": 34.80727875825162,
+        "lat": 31.252471026496632
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.80316491608665,
+          31.255367136108354
+        ]
+      },
+      "properties": {
+        "Id": 90,
+        "neighborho": "\u05d2",
+        "street": "\u05d2\u05d5\u05dc\u05d5\u05de\u05d1",
+        "HouseNumbe": "41",
+        "name": "",
+        "OtherName": "",
+        "lon": 34.80316491608665,
+        "lat": 31.255367136108354
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.80980365859771,
+          31.25913605742963
+        ]
+      },
+      "properties": {
+        "Id": 150,
+        "neighborho": "\u05d2",
+        "street": "\u05e0\u05d9\u05dc\"\u05d9",
+        "HouseNumbe": "3",
+        "name": "",
+        "OtherName": "",
+        "lon": 34.80980365859771,
+        "lat": 31.25913605742963
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.810501486233015,
+          31.25777542010907
+        ]
+      },
+      "properties": {
+        "Id": 152,
+        "neighborho": "\u05d2",
+        "street": "\u05e8\u05d6\u05d9\u05d0\u05dc",
+        "HouseNumbe": "4",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \"\u05d0\u05d5\u05e8 \u05e9\u05dc\u05d5\u05dd\"",
+        "OtherName": "\u05d0\u05d5\u05e8 \u05e9\u05dc\u05d5\u05dd",
+        "lon": 34.810501486233015,
+        "lat": 31.25777542010907
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.810286135068516,
+          31.257094631060674
+        ]
+      },
+      "properties": {
+        "Id": 153,
+        "neighborho": "\u05d2",
+        "street": "\u05d7\u05e0\u05d4 \u05e1\u05e0\u05e9",
+        "HouseNumbe": "12",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05d6\u05db\u05d5\u05e8 \u05dc\u05d0\u05d1\u05e8\u05d4\u05dd",
+        "OtherName": "",
+        "lon": 34.810286135068516,
+        "lat": 31.257094631060674
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79981117838466,
+          31.258539199663044
+        ]
+      },
+      "properties": {
+        "Id": 217,
+        "neighborho": "\u05d2",
+        "street": "\u05d3\u05d5\u05d3 \u05d1\u05df \u05d2\u05d5\u05e8",
+        "HouseNumbe": "2",
+        "name": "",
+        "OtherName": "\u05d1\u05d9\u05ea \u05d7\u05d5\u05dc\u05d9\u05dd \u05e1\u05d5\u05e8",
+        "lon": 34.79981117838466,
+        "lat": 31.258539199663044
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.80076508246847,
+          31.254966675129996
+        ]
+      },
+      "properties": {
+        "Id": 223,
+        "neighborho": "\u05d2",
+        "street": "\u05d5\u05d9\u05e0\u05d2\u05d9\u05d9\u05d8",
+        "HouseNumbe": "65",
+        "name": "",
+        "OtherName": "\u05de\u05e7\u05d9\u05e3 \u05d1",
+        "lon": 34.80076508246847,
+        "lat": 31.254966675129996
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.75892374875567,
+          31.26668652976209
+        ]
+      },
+      "properties": {
+        "Id": 5,
+        "neighborho": "\u05e0\u05d5\u05d5\u05d4 \u05de\u05e0\u05d7\u05dd",
+        "street": "\u05dc\u05d9\u05e9\u05e0\u05e1\u05e7\u05d9",
+        "HouseNumbe": "11",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05d9\u05e7\u05d9\u05e8\u05d9 \u05d1\u05d0\u05e8-\u05e9\u05d1\u05e2",
+        "OtherName": "",
+        "lon": 34.75892374875567,
+        "lat": 31.26668652976209
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.76439489440204,
+          31.268106156305777
+        ]
+      },
+      "properties": {
+        "Id": 40,
+        "neighborho": "\u05e0\u05d5\u05d5\u05d4 \u05de\u05e0\u05d7\u05dd",
+        "street": "\u05d0\u05e1\u05ea\u05e8 \u05d4\u05de\u05dc\u05db",
+        "HouseNumbe": "1",
+        "name": "\u05de\u05e7\u05dc\u05d8",
+        "OtherName": "",
+        "lon": 34.76439489440204,
+        "lat": 31.268106156305777
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.76480440341321,
+          31.26931325988247
+        ]
+      },
+      "properties": {
+        "Id": 41,
+        "neighborho": "\u05e0\u05d5\u05d5\u05d4 \u05de\u05e0\u05d7\u05dd",
+        "street": "\u05e0\u05e2\u05de\u05d9",
+        "HouseNumbe": "2",
+        "name": "\u05de\u05e7\u05dc\u05d8",
+        "OtherName": "\u05e8\u05d9\u05e0\u05ea \u05e8\u05d7\u05dc",
+        "lon": 34.76480440341321,
+        "lat": 31.26931325988247
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.767340162874476,
+          31.27073648733504
+        ]
+      },
+      "properties": {
+        "Id": 52,
+        "neighborho": "\u05e0\u05d5\u05d5\u05d4 \u05de\u05e0\u05d7\u05dd",
+        "street": "\u05d0\u05e0\u05d3\u05d4 \u05e2\u05de\u05d9\u05e8",
+        "HouseNumbe": "15",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05d7\u05e1\u05d9\u05d3\u05d9 \u05e8\u05d1\u05d9 \u05d3\u05d5\u05d3 \u05d5\u05de\u05e9\u05d4",
+        "OtherName": "",
+        "lon": 34.767340162874476,
+        "lat": 31.27073648733504
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.76181839843871,
+          31.266367410729224
+        ]
+      },
+      "properties": {
+        "Id": 108,
+        "neighborho": "\u05e0\u05d5\u05d5\u05d4 \u05de\u05e0\u05d7\u05dd",
+        "street": "\u05d0\u05d4\u05e8\u05d5\u05e0\u05e1\u05d5\u05df",
+        "HouseNumbe": "10",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05d1\u05d9\u05ea \u05d0\u05dc \u05dc\u05e2\u05d5\u05dc\u05d9 \u05d4\u05d5\u05d3\u05d5",
+        "OtherName": "\u05d1\u05d9\u05ea \u05d0\u05dc \u05e2\u05d5\u05dc\u05d9 \u05d4\u05d5",
+        "lon": 34.76181839843871,
+        "lat": 31.266367410729224
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.76181839843871,
+          31.266367410729224
+        ]
+      },
+      "properties": {
+        "Id": 108,
+        "neighborho": "\u05e0\u05d5\u05d5\u05d4 \u05de\u05e0\u05d7\u05dd",
+        "street": "\u05d0\u05d4\u05e8\u05d5\u05e0\u05e1\u05d5\u05df",
+        "HouseNumbe": "10",
+        "name": "\u05de\u05e7\u05d5\u05d5\u05d4- \u05e4\u05e0\u05d5\u05d9",
+        "OtherName": "\u05d1\u05d9\u05ea \u05d0\u05dc \u05e2\u05d5\u05dc\u05d9 \u05d4\u05d5",
+        "lon": 34.76181839843871,
+        "lat": 31.266367410729224
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.764311491589325,
+          31.264439561491564
+        ]
+      },
+      "properties": {
+        "Id": 109,
+        "neighborho": "\u05e0\u05d5\u05d5\u05d4 \u05de\u05e0\u05d7\u05dd",
+        "street": "\u05d0\u05dc\u05e8\u05d5\u05d0\u05d9",
+        "HouseNumbe": "1",
+        "name": "\u05de\u05e7\u05dc\u05d8",
+        "OtherName": "\u05d9\u05d5\u05e1\u05e3 \u05d7\u05d9\u05d9\u05dd",
+        "lon": 34.764311491589325,
+        "lat": 31.264439561491564
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.75906664525626,
+          31.260683100016777
+        ]
+      },
+      "properties": {
+        "Id": 131,
+        "neighborho": "\u05e0\u05d5\u05d5\u05d4 \u05de\u05e0\u05d7\u05dd",
+        "street": "\u05e9\u05d9\u05d1\u05d0",
+        "HouseNumbe": "4",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea  \u05d7\u05d5\u05e0\u05d9 \u05d4\u05de\u05e2\u05d2\u05dc - \u05d1\u05e0\u05d5\u05d9",
+        "OtherName": "\u05d7\u05d5\u05e0\u05d9 \u05d4\u05de\u05e2\u05d2\u05dc",
+        "lon": 34.75906664525626,
+        "lat": 31.260683100016777
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.770889259082125,
+          31.269811518513603
+        ]
+      },
+      "properties": {
+        "Id": 167,
+        "neighborho": "\u05e0\u05d5\u05d5\u05d4 \u05de\u05e0\u05d7\u05dd",
+        "street": "\u05d0\u05d1\u05d9\u05d3\u05d5\u05d1",
+        "HouseNumbe": "9",
+        "name": "\u05de\u05e7\u05dc\u05d8",
+        "OtherName": "\u05d7\u05e1\u05d3\u05d9 \u05d3\u05d5\u05d3 \u05d5\u05de\u05e9\u05d4",
+        "lon": 34.770889259082125,
+        "lat": 31.269811518513603
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.767479029070365,
+          31.271164538802722
+        ]
+      },
+      "properties": {
+        "Id": 209,
+        "neighborho": "\u05e0\u05d5\u05d5\u05d4 \u05de\u05e0\u05d7\u05dd",
+        "street": "\u05e8\u05d5\u05d3\u05e0\u05e1\u05e7\u05d9",
+        "HouseNumbe": "128",
+        "name": "\u05de\u05e7\u05dc\u05d8",
+        "OtherName": "",
+        "lon": 34.767479029070365,
+        "lat": 31.271164538802722
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.78841395949156,
+          31.270215128835467
+        ]
+      },
+      "properties": {
+        "Id": 6,
+        "neighborho": "\u05d3",
+        "street": "\u05e1\u05e0\u05d4\u05d3\u05e8\u05d9\u05df",
+        "HouseNumbe": "130",
+        "name": "\u05e2\u05de\u05d5\u05d3\u05d9\u05dd",
+        "OtherName": "\u05e9\u05e2\u05e8\u05d9 \u05e8\u05d7\u05de\u05d9\u05dd",
+        "lon": 34.78841395949156,
+        "lat": 31.270215128835467
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.795741238730315,
+          31.272108497707976
+        ]
+      },
+      "properties": {
+        "Id": 8,
+        "neighborho": "\u05d3",
+        "street": "\u05d0\u05d1\u05d8\u05dc\u05d9\u05d5\u05df",
+        "HouseNumbe": "28",
+        "name": "",
+        "OtherName": "",
+        "lon": 34.795741238730315,
+        "lat": 31.272108497707976
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79603590948363,
+          31.272020837900463
+        ]
+      },
+      "properties": {
+        "Id": 9,
+        "neighborho": "\u05d3",
+        "street": "\u05d0\u05d1\u05d8\u05dc\u05d9\u05d5\u05df",
+        "HouseNumbe": "28",
+        "name": "",
+        "OtherName": "\u05ea\u05e7\u05d5\u05de\u05ea \u05d9\u05e9\u05e8\u05d0\u05dc",
+        "lon": 34.79603590948363,
+        "lat": 31.272020837900463
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79432728620396,
+          31.2717826198203
+        ]
+      },
+      "properties": {
+        "Id": 10,
+        "neighborho": "\u05d3",
+        "street": "\u05d2\u05d1\u05d0\u05d9",
+        "HouseNumbe": "14",
+        "name": "",
+        "OtherName": "\u05e2\u05d5\u05dc\u05d9 \u05d1\u05d5\u05db\u05e8\u05d4",
+        "lon": 34.79432728620396,
+        "lat": 31.2717826198203
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79574850460482,
+          31.271843059542768
+        ]
+      },
+      "properties": {
+        "Id": 11,
+        "neighborho": "\u05d3",
+        "street": "\u05d2\u05d1\u05d0\u05d9",
+        "HouseNumbe": "1",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05d1\u05e8\u05d9\u05ea \u05e9\u05dc\u05d5\u05dd",
+        "OtherName": "\u05d1\u05e8\u05d9\u05ea \u05e9\u05dc\u05d5\u05dd",
+        "lon": 34.79574850460482,
+        "lat": 31.271843059542768
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79467543821888,
+          31.271533511168254
+        ]
+      },
+      "properties": {
+        "Id": 12,
+        "neighborho": "\u05d3",
+        "street": "\u05d2\u05d1\u05d0\u05d9",
+        "HouseNumbe": "15",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05d0\u05d4\u05dc \u05de\u05e9\u05d4",
+        "OtherName": "\u05d0\u05d4\u05dc \u05de\u05e9\u05d4 \u05d5\u05de\u05e6\u05dc\u05d9",
+        "lon": 34.79467543821888,
+        "lat": 31.271533511168254
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79332288771994,
+          31.271033839354033
+        ]
+      },
+      "properties": {
+        "Id": 13,
+        "neighborho": "\u05d3",
+        "street": "\u05d2\u05d1\u05d0\u05d9",
+        "HouseNumbe": "33",
+        "name": "",
+        "OtherName": "\u05d7\u05dc\u05dc\u05d9 \u05e6\u05d4\"\u05dc",
+        "lon": 34.79332288771994,
+        "lat": 31.271033839354033
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79551736270583,
+          31.269471539664977
+        ]
+      },
+      "properties": {
+        "Id": 15,
+        "neighborho": "\u05d3",
+        "street": "\u05d4\u05de\u05db\u05ea\u05e9\u05d9\u05dd",
+        "HouseNumbe": "40",
+        "name": "",
+        "OtherName": "\u05ea\u05e4\u05d0\u05e8\u05ea \u05d9\u05e9\u05e8\u05d0\u05dc",
+        "lon": 34.79551736270583,
+        "lat": 31.269471539664977
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79652795692093,
+          31.26863088793404
+        ]
+      },
+      "properties": {
+        "Id": 18,
+        "neighborho": "\u05d3",
+        "street": "\u05e1\u05d5\u05db\u05d5\u05ea",
+        "HouseNumbe": "8",
+        "name": "",
+        "OtherName": "\u05d0\u05d5\u05e8 \u05de\u05d0\u05d9\u05e8 \u05d7\u05d9",
+        "lon": 34.79652795692093,
+        "lat": 31.26863088793404
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.793605205420164,
+          31.26845026252052
+        ]
+      },
+      "properties": {
+        "Id": 19,
+        "neighborho": "\u05d3",
+        "street": "\u05d0\u05d1\u05e8\u05d4\u05dd \u05d0\u05d1\u05d9",
+        "HouseNumbe": "48",
+        "name": "",
+        "OtherName": "\u05e9\u05e2\u05e8\u05d9 \u05e8\u05d7\u05de\u05d9\u05dd",
+        "lon": 34.793605205420164,
+        "lat": 31.26845026252052
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79675764451572,
+          31.268556065224963
+        ]
+      },
+      "properties": {
+        "Id": 20,
+        "neighborho": "\u05d3",
+        "street": "\u05db\u05d9\u05db\u05e8 \u05e8\u05d7\u05d1\u05d9",
+        "HouseNumbe": "2",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \"\u05de\u05e8\u05d3\u05db\u05d9 \u05d4\u05e6\u05d3\u05d9\u05e7\"",
+        "OtherName": "\u05de\u05e8\u05d3\u05db\u05d9 \u05d4\u05e6\u05d3\u05d9\u05e7",
+        "lon": 34.79675764451572,
+        "lat": 31.268556065224963
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79674189644236,
+          31.26831528671002
+        ]
+      },
+      "properties": {
+        "Id": 21,
+        "neighborho": "\u05d3",
+        "street": "\u05db\u05d9\u05db\u05e8 \u05e8\u05d7\u05d1\u05d9",
+        "HouseNumbe": "2",
+        "name": "\u05de\u05e7\u05dc\u05d8",
+        "OtherName": "\u05e2\u05d6\u05e8\u05d0 \u05d4\u05e1\u05d5\u05e4\u05e8",
+        "lon": 34.79674189644236,
+        "lat": 31.26831528671002
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79462209520674,
+          31.26823154803775
+        ]
+      },
+      "properties": {
+        "Id": 22,
+        "neighborho": "\u05d3",
+        "street": "\u05d4\u05de\u05db\u05ea\u05e9\u05d9\u05dd",
+        "HouseNumbe": "1",
+        "name": "\u05d3\u05dc\u05d9\u05d4- \u05d2\u05df \u05d9\u05dc\u05d3\u05d9\u05dd \u05dc\u05e9\u05e2\u05d1\u05e8",
+        "OtherName": "\u05d0\u05d5\u05e8 \u05d0\u05d1\u05e0\u05e8",
+        "lon": 34.79462209520674,
+        "lat": 31.26823154803775
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.794122382240836,
+          31.267451978222528
+        ]
+      },
+      "properties": {
+        "Id": 23,
+        "neighborho": "\u05d3",
+        "street": "\u05e4\u05d0\u05e8\u05df",
+        "HouseNumbe": "7",
+        "name": "",
+        "OtherName": "\u05d4\u05e8\u05d1 \u05d3\u05d5\u05d3 \u05db\u05d4\u05df \u05d4\u05e1",
+        "lon": 34.794122382240836,
+        "lat": 31.267451978222528
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.794325076811575,
+          31.267203299625436
+        ]
+      },
+      "properties": {
+        "Id": 24,
+        "neighborho": "\u05d3",
+        "street": "\u05e4\u05d0\u05e8\u05df",
+        "HouseNumbe": "10",
+        "name": "",
+        "OtherName": "\u05de\u05d2\u05df \u05d3\u05d5\u05d3",
+        "lon": 34.794325076811575,
+        "lat": 31.267203299625436
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.795510831849136,
+          31.26712590906546
+        ]
+      },
+      "properties": {
+        "Id": 25,
+        "neighborho": "\u05d3",
+        "street": "\u05d9\u05d5\u05d8\u05d1\u05ea\u05d4",
+        "HouseNumbe": "3",
+        "name": "",
+        "OtherName": "",
+        "lon": 34.795510831849136,
+        "lat": 31.26712590906546
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79374760988153,
+          31.26710122917735
+        ]
+      },
+      "properties": {
+        "Id": 26,
+        "neighborho": "\u05d3",
+        "street": "\u05d0\u05d1\u05e8\u05d4\u05dd \u05d0\u05d1\u05d9",
+        "HouseNumbe": "40",
+        "name": "",
+        "OtherName": "",
+        "lon": 34.79374760988153,
+        "lat": 31.26710122917735
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.794200376823895,
+          31.26693176275636
+        ]
+      },
+      "properties": {
+        "Id": 27,
+        "neighborho": "\u05d3",
+        "street": "\u05e4\u05d0\u05e8\u05df",
+        "HouseNumbe": "10",
+        "name": "",
+        "OtherName": "\u05d0\u05d4\u05d1\u05ea \u05d9\u05e9\u05e8\u05d0\u05dc",
+        "lon": 34.794200376823895,
+        "lat": 31.26693176275636
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.796592259675876,
+          31.266364359420216
+        ]
+      },
+      "properties": {
+        "Id": 28,
+        "neighborho": "\u05d3",
+        "street": "\u05d4\u05e0\u05d1\u05d8\u05d9\u05dd",
+        "HouseNumbe": "8",
+        "name": "",
+        "OtherName": "\u05d4\u05d3\u05d9\u05d2\u05ea",
+        "lon": 34.796592259675876,
+        "lat": 31.266364359420216
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.795144061878126,
+          31.266323579853715
+        ]
+      },
+      "properties": {
+        "Id": 29,
+        "neighborho": "\u05d3",
+        "street": "\u05d4\u05d5\u05e8\u05e7\u05e0\u05d5\u05e1",
+        "HouseNumbe": "39",
+        "name": "",
+        "OtherName": "\u05d1\u05d9\u05ea \u05d9\u05d5\u05e1\u05e3",
+        "lon": 34.795144061878126,
+        "lat": 31.266323579853715
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.796105357073785,
+          31.265280202011056
+        ]
+      },
+      "properties": {
+        "Id": 30,
+        "neighborho": "\u05d3",
+        "street": "\u05d4\u05e0\u05d1\u05d8\u05d9\u05dd",
+        "HouseNumbe": "2",
+        "name": "",
+        "OtherName": "\u05de\u05e0\u05d7\u05ea \u05d9\u05e2\u05e7\u05d1",
+        "lon": 34.796105357073785,
+        "lat": 31.265280202011056
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79389698694874,
+          31.26533503988164
+        ]
+      },
+      "properties": {
+        "Id": 31,
+        "neighborho": "\u05d3",
+        "street": "\u05d0\u05d1\u05e8\u05d4\u05dd \u05d0\u05d1\u05d9",
+        "HouseNumbe": "28",
+        "name": "",
+        "OtherName": "",
+        "lon": 34.79389698694874,
+        "lat": 31.26533503988164
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79443743755805,
+          31.2653209293135
+        ]
+      },
+      "properties": {
+        "Id": 32,
+        "neighborho": "\u05d3",
+        "street": "\u05d4\u05d5\u05e8\u05e7\u05e0\u05d5\u05e1",
+        "HouseNumbe": "17",
+        "name": "",
+        "OtherName": "\u05d1\u05e8\u05db\u05ea \u05db\u05d5\u05d4\u05e0\u05d9\u05dd",
+        "lon": 34.79443743755805,
+        "lat": 31.2653209293135
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79455357783969,
+          31.265327417325327
+        ]
+      },
+      "properties": {
+        "Id": 33,
+        "neighborho": "\u05d3",
+        "street": "\u05d4\u05d5\u05e8\u05e7\u05e0\u05d5\u05e1",
+        "HouseNumbe": "21",
+        "name": "",
+        "OtherName": "\u05e2\"\u05e9 \u05e8\u05d1\u05d9 \u05d7\u05d9 \u05d8\u05d9\u05d9",
+        "lon": 34.79455357783969,
+        "lat": 31.265327417325327
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79854959814311,
+          31.268829346375142
+        ]
+      },
+      "properties": {
+        "Id": 37,
+        "neighborho": "\u05d3",
+        "street": "\u05e8\u05d9\u05e0\u05d2\u05e0\u05d1\u05dc\u05d5\u05dd",
+        "HouseNumbe": "53",
+        "name": "",
+        "OtherName": "\u05de\u05d7\u05d6\u05d9\u05e7\u05d9 \u05d4\u05d3\u05ea",
+        "lon": 34.79854959814311,
+        "lat": 31.268829346375142
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79872791822369,
+          31.268102718952658
+        ]
+      },
+      "properties": {
+        "Id": 38,
+        "neighborho": "\u05d3",
+        "street": "\u05e8\u05d2\u05e8",
+        "HouseNumbe": "140",
+        "name": "\u05d4\u05d9\u05db\u05dc\u05d9 \u05e9\u05dc\u05de\u05d4",
+        "OtherName": "\u05d4\u05d9\u05db\u05dc \u05e9\u05dc\u05de\u05d4",
+        "lon": 34.79872791822369,
+        "lat": 31.268102718952658
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.790744029372526,
+          31.270989724577028
+        ]
+      },
+      "properties": {
+        "Id": 42,
+        "neighborho": "\u05d3",
+        "street": "\u05e1\u05e0\u05d4\u05d3\u05e8\u05d9\u05df",
+        "HouseNumbe": "80",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05d1\u05d9\u05ea \u05d9\u05e6\u05d7\u05e7- \u05e9\u05db\u05d5\u05e0\u05d4 \u05d3'",
+        "OtherName": "\u05e9\u05e2\u05e8\u05d9 \u05e9\u05dc\u05d5\u05dd",
+        "lon": 34.790744029372526,
+        "lat": 31.270989724577028
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79270024316784,
+          31.27070374149656
+        ]
+      },
+      "properties": {
+        "Id": 43,
+        "neighborho": "\u05d3",
+        "street": "\u05e9\u05e4\u05e8\u05d9\u05e0\u05e6\u05e7",
+        "HouseNumbe": "13",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05d3' \u05e6\u05e4\u05d5\u05df",
+        "OtherName": "\u05d6\u05db\u05d5\u05e8 \u05dc\u05d0\u05d1\u05e8\u05d4\u05dd",
+        "lon": 34.79270024316784,
+        "lat": 31.27070374149656
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79287254424204,
+          31.269142099974655
+        ]
+      },
+      "properties": {
+        "Id": 44,
+        "neighborho": "\u05d3",
+        "street": "\u05d4\u05e7\u05e0\u05d0\u05d9\u05dd",
+        "HouseNumbe": "32",
+        "name": "\u05de\u05e7\u05dc\u05d8",
+        "OtherName": "",
+        "lon": 34.79287254424204,
+        "lat": 31.269142099974655
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.789204162411245,
+          31.268622834985912
+        ]
+      },
+      "properties": {
+        "Id": 45,
+        "neighborho": "\u05d3",
+        "street": "\u05e8\u05e9\"\u05d9",
+        "HouseNumbe": "118",
+        "name": "",
+        "OtherName": "\u05e2\u05d5\u05e1\u05e7\u05d9 \u05ea\u05d5\u05e8\u05d4",
+        "lon": 34.789204162411245,
+        "lat": 31.268622834985912
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.78883719176779,
+          31.268603155404076
+        ]
+      },
+      "properties": {
+        "Id": 46,
+        "neighborho": "\u05d3",
+        "street": "\u05e8\u05e9\"\u05d9",
+        "HouseNumbe": "11",
+        "name": "",
+        "OtherName": "\u05d0\u05d4\u05d1\u05ea \u05e9\u05dc\u05d5\u05dd",
+        "lon": 34.78883719176779,
+        "lat": 31.268603155404076
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79182572254716,
+          31.267659092053865
+        ]
+      },
+      "properties": {
+        "Id": 47,
+        "neighborho": "\u05d3",
+        "street": "\u05d4\u05d0\u05d9\u05e1\u05d9\u05d9\u05dd",
+        "HouseNumbe": "20",
+        "name": "",
+        "OtherName": "\u05de\u05dc\u05d0\u05da \u05e8\u05e4\u05d0\u05dc",
+        "lon": 34.79182572254716,
+        "lat": 31.267659092053865
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79255974439777,
+          31.266653522676947
+        ]
+      },
+      "properties": {
+        "Id": 113,
+        "neighborho": "\u05d3",
+        "street": "\u05d0\u05dc\u05d9\u05d4\u05d5 \u05d4\u05e0\u05d1",
+        "HouseNumbe": "21",
+        "name": "\u05e6\u05d9\u05e4\u05d5\u05e8\u05df",
+        "OtherName": "",
+        "lon": 34.79255974439777,
+        "lat": 31.266653522676947
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79222177204962,
+          31.266540020696997
+        ]
+      },
+      "properties": {
+        "Id": 114,
+        "neighborho": "\u05d3",
+        "street": "\u05d0\u05dc\u05d9\u05d4\u05d5 \u05d4\u05e0\u05d1",
+        "HouseNumbe": "19",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05e8\u05d1\u05d9 \u05d0\u05dc\u05d9\u05e2\u05d6\u05e8- \u05e9\u05db' \u05d3'",
+        "OtherName": "\u05e8\u05d1\u05d9 \u05d0\u05dc\u05e2\u05d6\u05e8",
+        "lon": 34.79222177204962,
+        "lat": 31.266540020696997
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79181196378833,
+          31.26450608356905
+        ]
+      },
+      "properties": {
+        "Id": 115,
+        "neighborho": "\u05d3",
+        "street": "\u05d3\u05d5\u05d3 \u05d4\u05de\u05dc\u05da",
+        "HouseNumbe": "8",
+        "name": "",
+        "OtherName": "",
+        "lon": 34.79181196378833,
+        "lat": 31.26450608356905
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.790454988065584,
+          31.262368791630266
+        ]
+      },
+      "properties": {
+        "Id": 116,
+        "neighborho": "\u05d3",
+        "street": "\u05d0\u05dc\u05e2\u05d6\u05e8 \u05d1\u05df \u05d9",
+        "HouseNumbe": "31",
+        "name": "\u05de\u05e7\u05dc\u05d8",
+        "OtherName": "",
+        "lon": 34.790454988065584,
+        "lat": 31.262368791630266
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79059204719086,
+          31.2618591761987
+        ]
+      },
+      "properties": {
+        "Id": 117,
+        "neighborho": "\u05d3",
+        "street": "\u05e8\u05d1\u05d9 \u05e2\u05e7\u05d9\u05d1\u05d0",
+        "HouseNumbe": "74",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea",
+        "OtherName": "",
+        "lon": 34.79059204719086,
+        "lat": 31.2618591761987
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.791463770713136,
+          31.261337886580026
+        ]
+      },
+      "properties": {
+        "Id": 118,
+        "neighborho": "\u05d3",
+        "street": "\u05d1\u05e8 \u05d2\u05d9\u05d5\u05e8\u05d0",
+        "HouseNumbe": "18",
+        "name": "",
+        "OtherName": "",
+        "lon": 34.791463770713136,
+        "lat": 31.261337886580026
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79301807549717,
+          31.260830626594338
+        ]
+      },
+      "properties": {
+        "Id": 119,
+        "neighborho": "\u05d3",
+        "street": "\u05d1\u05e8 \u05d2\u05d9\u05d5\u05e8\u05d0",
+        "HouseNumbe": "9",
+        "name": "\u05d7\u05e8\u05e6\u05d9\u05ea",
+        "OtherName": "\u05d0\u05dc\u05d9 \u05db\u05d4\u05df",
+        "lon": 34.79301807549717,
+        "lat": 31.260830626594338
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79328763491807,
+          31.259794700678437
+        ]
+      },
+      "properties": {
+        "Id": 120,
+        "neighborho": "\u05d3",
+        "street": "\u05e8\u05d1\u05d9 \u05d8\u05e8\u05e4\u05d5\u05df",
+        "HouseNumbe": "6",
+        "name": "",
+        "OtherName": "\u05e9\u05d1\u05d8 \u05d0\u05d7\u05d9\u05dd",
+        "lon": 34.79328763491807,
+        "lat": 31.259794700678437
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.792923171510274,
+          31.259317249204905
+        ]
+      },
+      "properties": {
+        "Id": 121,
+        "neighborho": "\u05d3",
+        "street": "\u05e8\u05d1\u05d9 \u05e2\u05e7\u05d9\u05d1\u05d0",
+        "HouseNumbe": "20",
+        "name": "",
+        "OtherName": "\u05de\u05e2\u05d9\u05d9\u05e0\u05d5\u05ea",
+        "lon": 34.792923171510274,
+        "lat": 31.259317249204905
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79258651682347,
+          31.259019073254827
+        ]
+      },
+      "properties": {
+        "Id": 127,
+        "neighborho": "\u05d3",
+        "street": "\u05e8\u05d1\u05d9 \u05e2\u05e7\u05d9\u05d1\u05d0",
+        "HouseNumbe": "13",
+        "name": "",
+        "OtherName": "\u05de\u05e9\u05d4 \u05e9\u05dc\u05d5\u05dd",
+        "lon": 34.79258651682347,
+        "lat": 31.259019073254827
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.78526425891364,
+          31.270592635019923
+        ]
+      },
+      "properties": {
+        "Id": 128,
+        "neighborho": "\u05d3",
+        "street": "\u05d0\u05d1\u05df \u05e2\u05d6\u05e8\u05d0",
+        "HouseNumbe": "32",
+        "name": "",
+        "OtherName": "\u05de\u05e2\u05d9\u05d9\u05df \u05d7\u05d9\u05d9\u05dd - \u05d2",
+        "lon": 34.78526425891364,
+        "lat": 31.270592635019923
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.78529726273143,
+          31.26952498504416
+        ]
+      },
+      "properties": {
+        "Id": 129,
+        "neighborho": "\u05d3",
+        "street": "\u05d4\u05ea\u05dc\u05de\u05d5\u05d3",
+        "HouseNumbe": "62",
+        "name": "",
+        "OtherName": "\u05d0\u05d7\u05d3\u05d5\u05ea \u05d9\u05e9\u05e8\u05d0\u05dc",
+        "lon": 34.78529726273143,
+        "lat": 31.26952498504416
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.78582003838188,
+          31.2686559920204
+        ]
+      },
+      "properties": {
+        "Id": 130,
+        "neighborho": "\u05d3",
+        "street": "\u05e1\u05e0\u05d4\u05d3\u05e8\u05d9\u05df",
+        "HouseNumbe": "164",
+        "name": "",
+        "OtherName": "\u05d9\u05d3 \u05dc\u05d0\u05d7\u05d9\u05dd",
+        "lon": 34.78582003838188,
+        "lat": 31.2686559920204
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.801145252018024,
+          31.266580733808667
+        ]
+      },
+      "properties": {
+        "Id": 154,
+        "neighborho": "\u05d3",
+        "street": "\u05d1\u05df \u05de\u05ea\u05ea\u05d9\u05d4\u05d5",
+        "HouseNumbe": "2",
+        "name": "",
+        "OtherName": "\u05d1\u05d9\u05ea \u05d0\u05dc\u05d9\u05d4\u05d5",
+        "lon": 34.801145252018024,
+        "lat": 31.266580733808667
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.802927438924655,
+          31.26579471753704
+        ]
+      },
+      "properties": {
+        "Id": 155,
+        "neighborho": "\u05d3",
+        "street": "\u05e9\u05de\u05d7\u05d4 \u05d0\u05e1\u05e3",
+        "HouseNumbe": "33",
+        "name": "",
+        "OtherName": "\u05d0\u05d1\u05d9\u05e8 \u05d9\u05e2\u05e7\u05d1",
+        "lon": 34.802927438924655,
+        "lat": 31.26579471753704
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79504627354987,
+          31.264617195033765
+        ]
+      },
+      "properties": {
+        "Id": 156,
+        "neighborho": "\u05d3",
+        "street": "\u05e8\u05d5\u05e1\u05d9",
+        "HouseNumbe": "5",
+        "name": "\u05de\u05e7\u05dc\u05d8",
+        "OtherName": "",
+        "lon": 34.79504627354987,
+        "lat": 31.264617195033765
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79524757927034,
+          31.26466654419242
+        ]
+      },
+      "properties": {
+        "Id": 157,
+        "neighborho": "\u05d3",
+        "street": "\u05d4\u05d5\u05e8\u05e7\u05e0\u05d5\u05e1",
+        "HouseNumbe": "16",
+        "name": "",
+        "OtherName": "",
+        "lon": 34.79524757927034,
+        "lat": 31.26466654419242
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79557147436459,
+          31.264172268763154
+        ]
+      },
+      "properties": {
+        "Id": 158,
+        "neighborho": "\u05d3",
+        "street": "\u05e8\u05d5\u05e1\u05d9",
+        "HouseNumbe": "2",
+        "name": "",
+        "OtherName": "\u05d4\u05d9\u05e9\u05d5\u05e2\u05d4",
+        "lon": 34.79557147436459,
+        "lat": 31.264172268763154
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.796244584128324,
+          31.26379804757156
+        ]
+      },
+      "properties": {
+        "Id": 159,
+        "neighborho": "\u05d3",
+        "street": "\u05d0\u05dc\u05db\u05e1\u05e0\u05d3\u05e8 \u05d9",
+        "HouseNumbe": "16",
+        "name": "",
+        "OtherName": "",
+        "lon": 34.796244584128324,
+        "lat": 31.26379804757156
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79476349884104,
+          31.26385314268801
+        ]
+      },
+      "properties": {
+        "Id": 160,
+        "neighborho": "\u05d3",
+        "street": "\u05d0\u05dc\u05db\u05e1\u05e0\u05d3\u05e8 \u05d9",
+        "HouseNumbe": "22",
+        "name": "",
+        "OtherName": "",
+        "lon": 34.79476349884104,
+        "lat": 31.26385314268801
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79442047019368,
+          31.262858629010424
+        ]
+      },
+      "properties": {
+        "Id": 161,
+        "neighborho": "\u05d3",
+        "street": "\u05d0\u05d1\u05e8\u05d4\u05dd \u05d0\u05d1\u05d9",
+        "HouseNumbe": "4",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05d0\u05d1\u05e8\u05d4\u05dd \u05d0\u05d1\u05d9\u05e0\u05d5- \u05d1\u05e0\u05d5\u05d9",
+        "OtherName": "\u05e7\u05d3\u05d5\u05e9\u05d9 \u05d0\u05d5\u05e9\u05d1\u05d9\u05e5",
+        "lon": 34.79442047019368,
+        "lat": 31.262858629010424
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79502787969498,
+          31.262127530680566
+        ]
+      },
+      "properties": {
+        "Id": 162,
+        "neighborho": "\u05d3",
+        "street": "\u05d9\u05e2\u05e7\u05d1 \u05d0\u05d1\u05d9\u05e0",
+        "HouseNumbe": "14",
+        "name": "",
+        "OtherName": "\u05d0\u05d4\u05d1\u05ea \u05ea\u05d5\u05e8\u05d4",
+        "lon": 34.79502787969498,
+        "lat": 31.262127530680566
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79651867660335,
+          31.260423334693154
+        ]
+      },
+      "properties": {
+        "Id": 163,
+        "neighborho": "\u05d3",
+        "street": "\u05e9\u05dc\u05de\u05d4 \u05d4\u05de\u05dc\u05da",
+        "HouseNumbe": "10",
+        "name": "\u05de\u05e7\u05dc\u05d8",
+        "OtherName": "",
+        "lon": 34.79651867660335,
+        "lat": 31.260423334693154
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.795650540493476,
+          31.26114547996064
+        ]
+      },
+      "properties": {
+        "Id": 164,
+        "neighborho": "\u05d3",
+        "street": "\u05d4\u05e7\u05e0\u05d9\u05d6\u05d9",
+        "HouseNumbe": "11",
+        "name": "",
+        "OtherName": "\u05d0\u05d4\u05d1\u05d4 \u05d5\u05d0\u05d7\u05d5\u05d5\u05d4",
+        "lon": 34.795650540493476,
+        "lat": 31.26114547996064
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.795270076251974,
+          31.261107583675837
+        ]
+      },
+      "properties": {
+        "Id": 165,
+        "neighborho": "\u05d3",
+        "street": "\u05d9\u05e6\u05d7\u05e7 \u05d0\u05d1\u05d9\u05e0",
+        "HouseNumbe": "5",
+        "name": "\u05de\u05e7\u05dc\u05d8",
+        "OtherName": "",
+        "lon": 34.795270076251974,
+        "lat": 31.261107583675837
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.799909951865644,
+          31.270856559640734
+        ]
+      },
+      "properties": {
+        "Id": 208,
+        "neighborho": "\u05d3",
+        "street": "\u05e9\u05d9\u05e4\u05e8",
+        "HouseNumbe": "14",
+        "name": "",
+        "OtherName": "\u05d1\u05d9\u05ea \u05d9\u05e2\u05e7\u05d1",
+        "lon": 34.799909951865644,
+        "lat": 31.270856559640734
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.785993495779735,
+          31.272706887263578
+        ]
+      },
+      "properties": {
+        "Id": 218,
+        "neighborho": "\u05d3",
+        "street": "\u05de\u05e8\u05db\u05d6 \u05e7\u05dc\u05d9\u05d8",
+        "HouseNumbe": "0",
+        "name": "",
+        "OtherName": "",
+        "lon": 34.785993495779735,
+        "lat": 31.272706887263578
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.786203035388404,
+          31.27311503385242
+        ]
+      },
+      "properties": {
+        "Id": 219,
+        "neighborho": "\u05d3",
+        "street": "\u05de\u05e8\u05db\u05d6 \u05e7\u05dc\u05d9\u05d8",
+        "HouseNumbe": "0",
+        "name": "",
+        "OtherName": "",
+        "lon": 34.786203035388404,
+        "lat": 31.27311503385242
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.78580984885591,
+          31.272697810425164
+        ]
+      },
+      "properties": {
+        "Id": 220,
+        "neighborho": "\u05d3",
+        "street": "\u05de\u05e8\u05db\u05d6 \u05e7\u05dc\u05d9\u05d8",
+        "HouseNumbe": "0",
+        "name": "",
+        "OtherName": "",
+        "lon": 34.78580984885591,
+        "lat": 31.272697810425164
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.78389625482536,
+          31.27261955520843
+        ]
+      },
+      "properties": {
+        "Id": 221,
+        "neighborho": "\u05d3",
+        "street": "\u05de\u05e8\u05db\u05d6 \u05e7\u05dc\u05d9\u05d8",
+        "HouseNumbe": "0",
+        "name": "",
+        "OtherName": "\u05d1\u05d9\u05ea \u05d7\u05d5\u05dc\u05d9\u05dd \u05e4\u05e1\u05d9",
+        "lon": 34.78389625482536,
+        "lat": 31.27261955520843
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.77178654980081,
+          31.230634535579608
+        ]
+      },
+      "properties": {
+        "Id": 149,
+        "neighborho": "\u05e0\u05d5\u05d5\u05d4 \u05d6\u05d0\u05d1",
+        "street": "\u05d1\u05d6",
+        "HouseNumbe": "26",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea+ \u05d1\u05d9\u05ea \u05de\u05d3\u05e8\u05e9 \u05de\u05e7\u05d3\u05e9 \u05de\u05dc\u05da-\u05e0\u05d5\u05d5\u05d4 \u05d6\u05d0\u05d1",
+        "OtherName": "",
+        "lon": 34.77178654980081,
+        "lat": 31.230634535579608
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.768135937838906,
+          31.236921655558373
+        ]
+      },
+      "properties": {
+        "Id": 171,
+        "neighborho": "\u05e0\u05d5\u05d5\u05d4 \u05d6\u05d0\u05d1",
+        "street": "\u05d2\u05e8\u05d5\u05e1\u05de\u05df",
+        "HouseNumbe": "22",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05de\u05d2' 302",
+        "OtherName": "",
+        "lon": 34.768135937838906,
+        "lat": 31.236921655558373
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.770261518636865,
+          31.23709773024089
+        ]
+      },
+      "properties": {
+        "Id": 184,
+        "neighborho": "\u05e0\u05d5\u05d5\u05d4 \u05d6\u05d0\u05d1",
+        "street": "\u05e0\u05d9\u05d1",
+        "HouseNumbe": "2",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05e6\u05d9\u05d5\u05df \u05d5\u05d9\u05d4\u05d5\u05d3\u05d4",
+        "OtherName": "\u05de\u05e0\u05d7\u05ea \u05d9\u05d4\u05d5\u05d3\u05d4",
+        "lon": 34.770261518636865,
+        "lat": 31.23709773024089
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.779909055600186,
+          31.238255332374024
+        ]
+      },
+      "properties": {
+        "Id": 185,
+        "neighborho": "\u05e0\u05d5\u05d5\u05d4 \u05d6\u05d0\u05d1",
+        "street": "\u05e7\u05d9\u05e4\u05e0\u05d9\u05e1",
+        "HouseNumbe": "1",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05d1\u05e0\u05d9 \u05e9\u05dc\u05de\u05d4",
+        "OtherName": "\u05d1\u05e0\u05d9 \u05e9\u05dc\u05de\u05d4",
+        "lon": 34.779909055600186,
+        "lat": 31.238255332374024
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.77534983321742,
+          31.24192644771647
+        ]
+      },
+      "properties": {
+        "Id": 186,
+        "neighborho": "\u05e0\u05d5\u05d5\u05d4 \u05d6\u05d0\u05d1",
+        "street": "\u05d0\u05e9\u05d1\u05dc",
+        "HouseNumbe": "17",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05de\u05e0\u05d7\u05dd \u05e6\u05d9\u05d5\u05df-\u05e0\u05d9\u05e6\u05df \u05d7\u05dc\u05e7",
+        "OtherName": "",
+        "lon": 34.77534983321742,
+        "lat": 31.24192644771647
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7760281770788,
+          31.239351442490516
+        ]
+      },
+      "properties": {
+        "Id": 187,
+        "neighborho": "\u05e0\u05d5\u05d5\u05d4 \u05d6\u05d0\u05d1",
+        "street": "\u05d0\u05d1\u05d9\u05d2\u05d3\u05d5\u05e8 \u05d4",
+        "HouseNumbe": "10",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05d7\u05e1\u05d9\u05ea\u05d9 \u05d1\u05da",
+        "OtherName": "",
+        "lon": 34.7760281770788,
+        "lat": 31.239351442490516
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.76448748137144,
+          31.238539622743875
+        ]
+      },
+      "properties": {
+        "Id": 205,
+        "neighborho": "\u05e0\u05d5\u05d5\u05d4 \u05d6\u05d0\u05d1",
+        "street": "\u05de\u05e7\u05d5\u05e8 \u05d7\u05d9\u05d9\u05dd",
+        "HouseNumbe": "3",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea- \u05e4\u05e0\u05d5\u05d9- \u05e9\u05db' \u05e0\u05d5\u05d5\u05d4 \u05d6\u05d0\u05d1",
+        "OtherName": "",
+        "lon": 34.76448748137144,
+        "lat": 31.238539622743875
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.762520808782476,
+          31.23846185985871
+        ]
+      },
+      "properties": {
+        "Id": 206,
+        "neighborho": "\u05e0\u05d5\u05d5\u05d4 \u05d6\u05d0\u05d1",
+        "street": "\u05e1\u05d5\u05d3 \u05d4\u05e9\u05d1\u05d5\u05e2",
+        "HouseNumbe": "2",
+        "name": "",
+        "OtherName": "\u05d7\u05e1\u05d3 \u05dc\u05d0\u05d1\u05e8\u05d4\u05dd",
+        "lon": 34.762520808782476,
+        "lat": 31.23846185985871
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.763036334621866,
+          31.235343250377742
+        ]
+      },
+      "properties": {
+        "Id": 248,
+        "neighborho": "\u05e0\u05d5\u05d5\u05d4 \u05d6\u05d0\u05d1",
+        "street": "\u05d4\u05ea\u05d5\u05e8\u05d4 \u05d4\u05d2\u05d5",
+        "HouseNumbe": "3",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05e0\u05d0\u05d5\u05ea \u05d0\u05d1\u05e8\u05d4\u05dd",
+        "OtherName": "",
+        "lon": 34.763036334621866,
+        "lat": 31.235343250377742
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.775469957399096,
+          31.221435809394972
+        ]
+      },
+      "properties": {
+        "Id": 2,
+        "neighborho": "\u05e0\u05d7\u05dc \u05d1\u05e7\u05e2",
+        "street": "\u05d7\u05d6\u05de\u05d4",
+        "HouseNumbe": "13",
+        "name": "\u05de\u05e7\u05dc\u05d8",
+        "OtherName": "",
+        "lon": 34.775469957399096,
+        "lat": 31.221435809394972
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.78084702388794,
+          31.224510586813388
+        ]
+      },
+      "properties": {
+        "Id": 207,
+        "neighborho": "\u05e0\u05d7\u05dc \u05d1\u05e7\u05e2",
+        "street": "\u05e6\u05d1\u05d9\u05d4 \u05d5\u05d9\u05e6\u05d7",
+        "HouseNumbe": "45",
+        "name": "\u05de\u05e7\u05dc\u05d8",
+        "OtherName": "",
+        "lon": 34.78084702388794,
+        "lat": 31.224510586813388
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79330330659218,
+          31.232252020930922
+        ]
+      },
+      "properties": {
+        "Id": 188,
+        "neighborho": "\u05e0\u05d5\u05d5\u05d4 \u05e0\u05d5\u05d9",
+        "street": "\u05e9\u05d9\u05d6\u05e3",
+        "HouseNumbe": "2",
+        "name": "",
+        "OtherName": "\u05d1\u05d9\u05ea \u05d0\u05d1\u05e8\u05d4\u05dd",
+        "lon": 34.79330330659218,
+        "lat": 31.232252020930922
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7933381845365,
+          31.231926220112964
+        ]
+      },
+      "properties": {
+        "Id": 189,
+        "neighborho": "\u05e0\u05d5\u05d5\u05d4 \u05e0\u05d5\u05d9",
+        "street": "\u05e9\u05d9\u05d6\u05e3",
+        "HouseNumbe": "1",
+        "name": "",
+        "OtherName": "\u05de\u05d5\u05e2\u05e6\u05d4 \u05d3\u05ea\u05d9\u05ea",
+        "lon": 34.7933381845365,
+        "lat": 31.231926220112964
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79352726941749,
+          31.231363699575105
+        ]
+      },
+      "properties": {
+        "Id": 190,
+        "neighborho": "\u05e0\u05d5\u05d5\u05d4 \u05e0\u05d5\u05d9",
+        "street": "\u05d9\u05e1\u05de\u05d9\u05df",
+        "HouseNumbe": "11",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05dc\u05e2\u05d5\u05dc\u05d9 \u05d0\u05d9\u05e8\u05d0\u05df",
+        "OtherName": "",
+        "lon": 34.79352726941749,
+        "lat": 31.231363699575105
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.785800590612816,
+          31.22980409036488
+        ]
+      },
+      "properties": {
+        "Id": 247,
+        "neighborho": "\u05e0\u05d5\u05d5\u05d4 \u05e0\u05d5\u05d9",
+        "street": "\u05d0\u05d8\u05d3",
+        "HouseNumbe": "56",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05e9\u05d1\u05ea \u05d0\u05d7\u05d9\u05dd- \u05e0\u05d5\u05d5\u05d4 \u05e0\u05d5\u05d9",
+        "OtherName": "\u05e9\u05d1\u05ea \u05d0\u05d7\u05d9\u05dd",
+        "lon": 34.785800590612816,
+        "lat": 31.22980409036488
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.78496665516628,
+          31.23081953620229
+        ]
+      },
+      "properties": {
+        "Id": 255,
+        "neighborho": "\u05e0\u05d5\u05d5\u05d4 \u05e0\u05d5\u05d9",
+        "street": "\u05d0\u05e4\u05e8\u05e1\u05de\u05d5\u05df",
+        "HouseNumbe": "11",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea-\u05de\u05e8\u05d3\u05db\u05d9 \u05d4\u05d9\u05d4\u05d5\u05d3\u05d9-\u05e0\u05d5\u05d4 \u05e0\u05d5\u05d9",
+        "OtherName": "",
+        "lon": 34.78496665516628,
+        "lat": 31.23081953620229
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.792768874648765,
+          31.24010211689974
+        ]
+      },
+      "properties": {
+        "Id": 229,
+        "neighborho": "\u05e2\u05d9\u05e8 \u05e2\u05ea\u05d9\u05e7\u05d4",
+        "street": "\u05d9\u05d0\u05d9\u05e8",
+        "HouseNumbe": "10",
+        "name": "",
+        "OtherName": "\u05d1\u05d9\u05ea \u05d9\u05d5\u05e1\u05e3",
+        "lon": 34.792768874648765,
+        "lat": 31.24010211689974
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79075208457739,
+          31.241970705303267
+        ]
+      },
+      "properties": {
+        "Id": 230,
+        "neighborho": "\u05e2\u05d9\u05e8 \u05e2\u05ea\u05d9\u05e7\u05d4",
+        "street": "\u05d2\u05e8\u05e9\u05d5\u05df",
+        "HouseNumbe": "37",
+        "name": "",
+        "OtherName": "",
+        "lon": 34.79075208457739,
+        "lat": 31.241970705303267
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.78613040731948,
+          31.239742594772007
+        ]
+      },
+      "properties": {
+        "Id": 231,
+        "neighborho": "\u05e2\u05d9\u05e8 \u05e2\u05ea\u05d9\u05e7\u05d4",
+        "street": "\u05d4\u05d0\u05d1\u05d5\u05ea",
+        "HouseNumbe": "59",
+        "name": "",
+        "OtherName": " \u05de\u05e2\u05d9\u05d9\u05df",
+        "lon": 34.78613040731948,
+        "lat": 31.239742594772007
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.785495933654424,
+          31.24077731413741
+        ]
+      },
+      "properties": {
+        "Id": 232,
+        "neighborho": "\u05e2\u05d9\u05e8 \u05e2\u05ea\u05d9\u05e7\u05d4",
+        "street": "\u05d4\u05d0\u05d1\u05d5\u05ea",
+        "HouseNumbe": "78",
+        "name": "",
+        "OtherName": "",
+        "lon": 34.785495933654424,
+        "lat": 31.24077731413741
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.78555127423197,
+          31.240835919864953
+        ]
+      },
+      "properties": {
+        "Id": 233,
+        "neighborho": "\u05e2\u05d9\u05e8 \u05e2\u05ea\u05d9\u05e7\u05d4",
+        "street": "\u05d4\u05d0\u05d1\u05d5\u05ea",
+        "HouseNumbe": "78",
+        "name": "",
+        "OtherName": "",
+        "lon": 34.78555127423197,
+        "lat": 31.240835919864953
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.785342078986005,
+          31.240799876336254
+        ]
+      },
+      "properties": {
+        "Id": 234,
+        "neighborho": "\u05e2\u05d9\u05e8 \u05e2\u05ea\u05d9\u05e7\u05d4",
+        "street": "\u05d4\u05d0\u05d1\u05d5\u05ea",
+        "HouseNumbe": "80",
+        "name": "",
+        "OtherName": "",
+        "lon": 34.785342078986005,
+        "lat": 31.240799876336254
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.78877477390848,
+          31.239661730983702
+        ]
+      },
+      "properties": {
+        "Id": 235,
+        "neighborho": "\u05e2\u05d9\u05e8 \u05e2\u05ea\u05d9\u05e7\u05d4",
+        "street": "\u05d4\u05d4\u05e1\u05ea\u05d3\u05e8\u05d5\u05ea",
+        "HouseNumbe": "37",
+        "name": "",
+        "OtherName": "\u05d4\u05e4\u05d5\u05e2\u05dc \u05d4\u05de\u05d6\u05e8\u05d7\u05d9",
+        "lon": 34.78877477390848,
+        "lat": 31.239661730983702
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79250287621179,
+          31.242049040147176
+        ]
+      },
+      "properties": {
+        "Id": 236,
+        "neighborho": "\u05e2\u05d9\u05e8 \u05e2\u05ea\u05d9\u05e7\u05d4",
+        "street": "\u05d4\u05d7\u05dc\u05d5\u05e5",
+        "HouseNumbe": "130",
+        "name": "",
+        "OtherName": "\u05dc\u05d2\u05e8\u05d9\u05d1\u05d4",
+        "lon": 34.79250287621179,
+        "lat": 31.242049040147176
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7870002108595,
+          31.23631161216125
+        ]
+      },
+      "properties": {
+        "Id": 237,
+        "neighborho": "\u05e2\u05d9\u05e8 \u05e2\u05ea\u05d9\u05e7\u05d4",
+        "street": "\u05d4\u05d7\u05dc\u05d5\u05e5",
+        "HouseNumbe": "8",
+        "name": "",
+        "OtherName": "",
+        "lon": 34.7870002108595,
+        "lat": 31.23631161216125
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79007460312159,
+          31.242243617878245
+        ]
+      },
+      "properties": {
+        "Id": 238,
+        "neighborho": "\u05e2\u05d9\u05e8 \u05e2\u05ea\u05d9\u05e7\u05d4",
+        "street": "\u05d2\u05e8\u05e9\u05d5\u05df",
+        "HouseNumbe": "43",
+        "name": "",
+        "OtherName": "",
+        "lon": 34.79007460312159,
+        "lat": 31.242243617878245
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.78539888594275,
+          31.240457530324356
+        ]
+      },
+      "properties": {
+        "Id": 239,
+        "neighborho": "\u05e2\u05d9\u05e8 \u05e2\u05ea\u05d9\u05e7\u05d4",
+        "street": "\u05d4\u05d0\u05d1\u05d5\u05ea",
+        "HouseNumbe": "69",
+        "name": "\u05d1\u05d9\u05ea \u05d4\u05db\u05e0\u05e1\u05ea \u05d4\u05de\u05e8\u05db\u05d6\u05d9",
+        "OtherName": "",
+        "lon": 34.78539888594275,
+        "lat": 31.240457530324356
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.78564420193791,
+          31.24027691656108
+        ]
+      },
+      "properties": {
+        "Id": 240,
+        "neighborho": "\u05e2\u05d9\u05e8 \u05e2\u05ea\u05d9\u05e7\u05d4",
+        "street": "\u05d4\u05d0\u05d1\u05d5\u05ea",
+        "HouseNumbe": "67",
+        "name": "\u05d0\u05d5\u05e8\u05d7 \u05d7\u05d9\u05d9\u05dd",
+        "OtherName": "\u05d0\u05d5\u05e8\u05d7 \u05d7\u05d9\u05d9\u05dd",
+        "lon": 34.78564420193791,
+        "lat": 31.24027691656108
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79112639325176,
+          31.240007761712185
+        ]
+      },
+      "properties": {
+        "Id": 241,
+        "neighborho": "\u05e2\u05d9\u05e8 \u05e2\u05ea\u05d9\u05e7\u05d4",
+        "street": "\u05d4\u05d3\u05e1\u05d4",
+        "HouseNumbe": "37",
+        "name": "",
+        "OtherName": "\u05e1\u05d5\u05db\u05ea \u05e9\u05dc\u05d5\u05dd",
+        "lon": 34.79112639325176,
+        "lat": 31.240007761712185
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.78527742102919,
+          31.2396589334682
+        ]
+      },
+      "properties": {
+        "Id": 242,
+        "neighborho": "\u05e2\u05d9\u05e8 \u05e2\u05ea\u05d9\u05e7\u05d4",
+        "street": "\u05e0\u05d2\u05d1\u05d4",
+        "HouseNumbe": "23",
+        "name": "",
+        "OtherName": "",
+        "lon": 34.78527742102919,
+        "lat": 31.2396589334682
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7873782091234,
+          31.237266987765246
+        ]
+      },
+      "properties": {
+        "Id": 243,
+        "neighborho": "\u05e2\u05d9\u05e8 \u05e2\u05ea\u05d9\u05e7\u05d4",
+        "street": "\u05e1\u05de\u05d9\u05dc\u05e0\u05e1\u05e7\u05d9",
+        "HouseNumbe": "27",
+        "name": "",
+        "OtherName": "\u05e2\u05d5\u05dc\u05d9 \u05ea\u05d5\u05e8\u05db\u05d9\u05d4",
+        "lon": 34.7873782091234,
+        "lat": 31.237266987765246
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.78146672004447,
+          31.23696617064325
+        ]
+      },
+      "properties": {
+        "Id": 244,
+        "neighborho": "\u05e2\u05d9\u05e8 \u05e2\u05ea\u05d9\u05e7\u05d4",
+        "street": "\u05dc\u05d5\u05d9",
+        "HouseNumbe": "1",
+        "name": "",
+        "OtherName": "",
+        "lon": 34.78146672004447,
+        "lat": 31.23696617064325
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.78451036962362,
+          31.237120640426685
+        ]
+      },
+      "properties": {
+        "Id": 245,
+        "neighborho": "\u05e2\u05d9\u05e8 \u05e2\u05ea\u05d9\u05e7\u05d4",
+        "street": "\u05d4\u05d4\u05d2\u05e0\u05d4",
+        "HouseNumbe": "10",
+        "name": "",
+        "OtherName": "\u05d7\u05d1\u05e8\u05d5\u05df",
+        "lon": 34.78451036962362,
+        "lat": 31.237120640426685
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79244297516271,
+          31.241712950546894
+        ]
+      },
+      "properties": {
+        "Id": 246,
+        "neighborho": "\u05e2\u05d9\u05e8 \u05e2\u05ea\u05d9\u05e7\u05d4",
+        "street": "\u05e8\u05de\u05d1\"\u05dd",
+        "HouseNumbe": "15",
+        "name": "",
+        "OtherName": "\u05d1\u05d9\u05ea \u05d0\u05e4\u05e8\u05d9\u05dd",
+        "lon": 34.79244297516271,
+        "lat": 31.241712950546894
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79741046965784,
+          31.22490535770964
+        ]
+      },
+      "properties": {
+        "Id": 3,
+        "neighborho": "\u05de\u05d7\u05e0\u05d4 \u05e0\u05ea\u05df",
+        "street": "",
+        "HouseNumbe": "0",
+        "name": "",
+        "OtherName": "\u05de\u05d7\u05e0\u05d4 \u05e0\u05ea\u05df",
+        "lon": 34.79741046965784,
+        "lat": 31.22490535770964
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.797141897828155,
+          31.280363645400815
+        ]
+      },
+      "properties": {
+        "Id": 258,
+        "neighborho": "\u05e8\u05de\u05d5\u05ea \u05d4\u05e8\u05db\u05e1",
+        "street": "\u05e0\u05ea\u05df \u05e8\u05d5\u05d8\u05e0\u05e9",
+        "HouseNumbe": "3",
+        "name": "\u05d9\u05d2\u05d3\u05d9\u05dc \u05ea\u05d5\u05e8\u05d4 \u05d4\u05e7\u05e6\u05d0\u05d4",
+        "OtherName": "",
+        "lon": 34.797141897828155,
+        "lat": 31.280363645400815
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.80718994973963,
+          31.28314068744486
+        ]
+      },
+      "properties": {
+        "Id": 0,
+        "neighborho": "\u05e8\u05de\u05d5\u05ea \u05d4\u05e8\u05db\u05e1",
+        "street": "\u05e8\u05d7\u05d1\u05e2\u05dd \u05d6\u05d0\u05d1",
+        "HouseNumbe": "4",
+        "name": "\u05d7\u05d1\"\u05d3 \u05d1\u05d4\u05dc\u05d9\u05da",
+        "OtherName": "",
+        "lon": 34.80718994973963,
+        "lat": 31.28314068744486
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.806969611723936,
+          31.273689699150392
+        ]
+      },
+      "properties": {
+        "Id": 0,
+        "neighborho": "\u05e8\u05de\u05d5\u05ea",
+        "street": "\u05d1\u05dc\u05d5\u05da \u05e8\u05d5\u05d3\u05d5",
+        "HouseNumbe": "45",
+        "name": "\u05de\u05e7\u05dc\u05d8",
+        "OtherName": "",
+        "lon": 34.806969611723936,
+        "lat": 31.273689699150392
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.80617300213324,
+          31.270964444064695
+        ]
+      },
+      "properties": {
+        "Id": 0,
+        "neighborho": "\u05e8\u05de\u05d5\u05ea",
+        "street": "\u05d9\u05dc\u05d9\u05df \u05d3\u05d5\u05d3",
+        "HouseNumbe": "43",
+        "name": "\u05e7\u05d5\u05dc \u05d1\u05e8\u05de\u05d4 \u05de\u05e7\u05dc\u05d8",
+        "OtherName": "",
+        "lon": 34.80617300213324,
+        "lat": 31.270964444064695
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79986445070895,
+          31.281812342370927
+        ]
+      },
+      "properties": {
+        "Id": 0,
+        "neighborho": "\u05e8\u05de\u05d5\u05ea \u05d4\u05e8\u05db\u05e1",
+        "street": "\u05d2\u05e8\u05d9\u05e0\u05e4\u05dc\u05d3",
+        "HouseNumbe": "",
+        "name": "\u05d4\u05d0\u05e8\"\u05d9 \u05d4\u05e7\u05d3\u05d5\u05e9",
+        "OtherName": "",
+        "lon": 34.79986445070895,
+        "lat": 31.281812342370927
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.80235896034485,
+          31.287507523363416
+        ]
+      },
+      "properties": {
+        "Id": 0,
+        "neighborho": "\u05e8\u05de\u05d5\u05ea \u05d4\u05e8\u05db\u05e1",
+        "street": "\u05d0\u05e9\u05db\u05d5\u05dc\u05d9\u05ea",
+        "HouseNumbe": "",
+        "name": "\u05e9\u05dc\u05d5\u05dd \u05d9\u05e2\u05e7\u05d1",
+        "OtherName": "\u05e9\u05dc\u05d5\u05dd \u05d9\u05e2\u05e7\u05d1",
+        "lon": 34.80235896034485,
+        "lat": 31.287507523363416
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          Infinity,
+          Infinity
+        ]
+      },
+      "properties": {
+        "Id": 0,
+        "neighborho": "\u05d1",
+        "street": "\u05e9\u05d8\u05e8\u05d5\u05e7",
+        "HouseNumbe": "26",
+        "name": "\u05e9\u05e2\u05e8\u05d9 \u05e0\u05d9\u05e1\u05d9\u05dd \u05d1\u05d4\u05dc\u05d9\u05da",
+        "OtherName": "",
+        "lon": Infinity,
+        "lat": Infinity
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7719212462929,
+          31.2329827504091
+        ]
+      },
+      "properties": {
+        "Id": 0,
+        "neighborho": "\u05e0\u05d5\u05d5\u05d4 \u05d6\u05d0\u05d1",
+        "street": "",
+        "HouseNumbe": "",
+        "name": "\u05e2\u05d8\u05e8\u05ea \u05de\u05e1\u05e2\u05d5\u05d3",
+        "OtherName": "",
+        "lon": 34.7719212462929,
+        "lat": 31.2329827504091
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.76603435506432,
+          31.236569599156304
+        ]
+      },
+      "properties": {
+        "Id": 0,
+        "neighborho": "\u05e0\u05d5\u05d5\u05d4 \u05d6\u05d0\u05d1",
+        "street": "",
+        "HouseNumbe": "",
+        "name": "",
+        "OtherName": "",
+        "lon": 34.76603435506432,
+        "lat": 31.236569599156304
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.74984997970325,
+          31.267121139618176
+        ]
+      },
+      "properties": {
+        "Id": 0,
+        "neighborho": "\u05db\u05dc\u05e0\u05d9\u05d5\u05ea",
+        "street": "\u05de\u05d0\u05e8\u05d9 \u05e7\u05d9\u05e8\u05d9",
+        "HouseNumbe": "",
+        "name": "",
+        "OtherName": "",
+        "lon": 34.74984997970325,
+        "lat": 31.267121139618176
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.765305784271675,
+          31.23151581330303
+        ]
+      },
+      "properties": {
+        "Id": 0,
+        "neighborho": "\u05e0\u05d5\u05d5\u05d4 \u05d6\u05d0\u05d1",
+        "street": "\u05d0\u05e4\u05e8\u05d9\u05dd \u05dc\u05e8\u05d5",
+        "HouseNumbe": "116",
+        "name": "\u05de\u05de\u05d6\u05e8\u05d7 \u05e9\u05de\u05e9",
+        "OtherName": "\u05de\u05de\u05d6\u05e8\u05d7 \u05e9\u05de\u05e9",
+        "lon": 34.765305784271675,
+        "lat": 31.23151581330303
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.81646262157726,
+          31.22979287143546
+        ]
+      },
+      "properties": {
+        "Id": 0,
+        "neighborho": "\u05d4\u05e4\u05d0\u05e8\u05e7",
+        "street": "\u05e0\u05d7\u05dc \u05d3\u05dc\u05d9\u05d5\u05ea",
+        "HouseNumbe": "",
+        "name": "",
+        "OtherName": "",
+        "lon": 34.81646262157726,
+        "lat": 31.22979287143546
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.753146422614584,
+          31.258573721811345
+        ]
+      },
+      "properties": {
+        "Id": 0,
+        "neighborho": "\u05e1\u05d9\u05d2\u05dc\u05d9\u05d5\u05ea",
+        "street": "\u05de\u05e8\u05d5\u05d5\u05d4",
+        "HouseNumbe": "16",
+        "name": "\u05e1\u05d9\u05d2\u05dc\u05d9\u05d5\u05ea",
+        "OtherName": "",
+        "lon": 34.753146422614584,
+        "lat": 31.258573721811345
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.818591362163964,
+          31.228663655277312
+        ]
+      },
+      "properties": {
+        "Id": 0,
+        "neighborho": "\u05d4\u05e4\u05d0\u05e8\u05e7",
+        "street": "\u05e0\u05d7\u05dc \u05d7\u05d1\u05e8",
+        "HouseNumbe": "6",
+        "name": "\u05d1\u05d9\u05ea \u05db\u05e0\u05e1\u05ea \u05e9\u05db\u05d5\u05e0\u05ea \u05d4\u05e4\u05d0\u05e8\u05e7",
+        "OtherName": "",
+        "lon": 34.818591362163964,
+        "lat": 31.228663655277312
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.75399344890845,
+          31.259374200666024
+        ]
+      },
+      "properties": {
+        "Id": 0,
+        "neighborho": "\u05e1\u05d9\u05d2\u05dc\u05d9\u05d5\u05ea",
+        "street": "",
+        "HouseNumbe": "",
+        "name": "\u05e1\u05d9\u05d2\u05dc\u05d9\u05d5\u05ea",
+        "OtherName": "",
+        "lon": 34.75399344890845,
+        "lat": 31.259374200666024
+      }
+    }
+  ]
+}

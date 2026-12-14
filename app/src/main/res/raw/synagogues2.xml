@@ -1,0 +1,3243 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<root>
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">1</Id>
+	<neighborho type="str">רמות</neighborho>
+	<street type="str">הר תבור</street>
+	<HouseNumbe type="str">6</HouseNumbe>
+	<name type="str">בית כנסת רמות הר חברון</name>
+	<OtherName type="str"/>
+	<lat type="str">31.27670994371279</lat>
+	<lon type="str">34.81121341920268</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">4</Id>
+	<neighborho type="str">רמות</neighborho>
+	<street type="str">הר רמון</street>
+	<HouseNumbe type="str">74</HouseNumbe>
+	<name type="str">בית כנסת רמות אור- בנוי</name>
+	<OtherName type="str">רמות אור</OtherName>
+	<lat type="str">31.277171055510156</lat>
+	<lon type="str">34.80741999211068</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">7</Id>
+	<neighborho type="str">רמות</neighborho>
+	<street type="str">גבריאל</street>
+	<HouseNumbe type="str">10</HouseNumbe>
+	<name type="str">זוהר הרקיע  מקלט</name>
+	<OtherName type="str"/>
+	<lat type="str">31.27567844921577</lat>
+	<lon type="str">34.80264382677888</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">101</Id>
+	<neighborho type="str">רמות</neighborho>
+	<street type="str">ילין</street>
+	<HouseNumbe type="str">36</HouseNumbe>
+	<name type="str">בית כנסת רמות אל- בנוי</name>
+	<OtherName type="str"/>
+	<lat type="str">31.27305948974591</lat>
+	<lon type="str">34.80530040418876</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">102</Id>
+	<neighborho type="str">רמות</neighborho>
+	<street type="str">זרחין</street>
+	<HouseNumbe type="str">5</HouseNumbe>
+	<name type="str">מרכז תורני רוחני "אמרי יוסף"</name>
+	<OtherName type="str"/>
+	<lat type="str">31.2738548500129</lat>
+	<lon type="str">34.80503734193474</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">103</Id>
+	<neighborho type="str">רמות</neighborho>
+	<street type="str">אביגד</street>
+	<HouseNumbe type="str">5</HouseNumbe>
+	<name type="str">בית כנסת רינת מרים- שכ' רמות</name>
+	<OtherName type="str">רינת מרים</OtherName>
+	<lat type="str">31.27524314974634</lat>
+	<lon type="str">34.80080719773752</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">104</Id>
+	<neighborho type="str">רמות</neighborho>
+	<street type="str">גינצבורג</street>
+	<HouseNumbe type="str">15</HouseNumbe>
+	<name type="str">מקלט</name>
+	<OtherName type="str">אפיקי תימן</OtherName>
+	<lat type="str">31.2744116952396</lat>
+	<lon type="str">34.806432814224465</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">105</Id>
+	<neighborho type="str">רמות</neighborho>
+	<street type="str">דה שליט</street>
+	<HouseNumbe type="str">40</HouseNumbe>
+	<name type="str">בית כנסת תפילת חנה</name>
+	<OtherName type="str">תפילת חנה</OtherName>
+	<lat type="str">31.273112248094325</lat>
+	<lon type="str">34.8073284543735</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">106</Id>
+	<neighborho type="str">רמות הרכס</neighborho>
+	<street type="str">פריבס</street>
+	<HouseNumbe type="str">4</HouseNumbe>
+	<name type="str">בית כנסת "מרום אל"</name>
+	<OtherName type="str">מרום אל</OtherName>
+	<lat type="str">31.27929646020297</lat>
+	<lon type="str">34.800115176778014</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">107</Id>
+	<neighborho type="str">רמות הרכס</neighborho>
+	<street type="str">פריבס</street>
+	<HouseNumbe type="str">4</HouseNumbe>
+	<name type="str">בית כנסת "רמות שלמה"</name>
+	<OtherName type="str">רמות שלמה</OtherName>
+	<lat type="str">31.279457671028826</lat>
+	<lon type="str">34.80036710058455</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">210</Id>
+	<neighborho type="str">רמות הרכס</neighborho>
+	<street type="str">הנגבי</street>
+	<HouseNumbe type="str">6</HouseNumbe>
+	<name type="str">בית כנסת קול רינה וישועה</name>
+	<OtherName type="str"/>
+	<lat type="str">31.284186721362126</lat>
+	<lon type="str">34.80472966980338</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">249</Id>
+	<neighborho type="str">רמות</neighborho>
+	<street type="str">זמיר</street>
+	<HouseNumbe type="str">74</HouseNumbe>
+	<name type="str">בית כנסת שערי אדגר</name>
+	<OtherName type="str">רמות בנימין י</OtherName>
+	<lat type="str">31.272704479418653</lat>
+	<lon type="str">34.816276916329834</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">250</Id>
+	<neighborho type="str">רמות</neighborho>
+	<street type="str">המרד</street>
+	<HouseNumbe type="str">77</HouseNumbe>
+	<name type="str">מרכז תורני "ברית שלום"-שכ' רמות</name>
+	<OtherName type="str"/>
+	<lat type="str">31.274707649647606</lat>
+	<lon type="str">34.815918554963815</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">251</Id>
+	<neighborho type="str">רמות</neighborho>
+	<street type="str">אמיר</street>
+	<HouseNumbe type="str">30</HouseNumbe>
+	<name type="str">בית כנסת אור יהל</name>
+	<OtherName type="str"/>
+	<lat type="str">31.275670019255745</lat>
+	<lon type="str">34.824104506798086</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">252</Id>
+	<neighborho type="str">רמות</neighborho>
+	<street type="str">נטר</street>
+	<HouseNumbe type="str">4</HouseNumbe>
+	<name type="str">בית כנסת חיבת רחל</name>
+	<OtherName type="str"/>
+	<lat type="str">31.27278668940573</lat>
+	<lon type="str">34.825111173252274</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">253</Id>
+	<neighborho type="str">רמות</neighborho>
+	<street type="str">מרש</street>
+	<HouseNumbe type="str">18</HouseNumbe>
+	<name type="str">בית כנסת רמות שלום</name>
+	<OtherName type="str">רמות השלום</OtherName>
+	<lat type="str">31.267300313790777</lat>
+	<lon type="str">34.81023007023973</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">254</Id>
+	<neighborho type="str">רמות הרכס</neighborho>
+	<street type="str">שושנה</street>
+	<HouseNumbe type="str">1</HouseNumbe>
+	<name type="str">בית כנסת- אח ורע</name>
+	<OtherName type="str"/>
+	<lat type="str">31.283581817639796</lat>
+	<lon type="str">34.79716639710396</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">63</Id>
+	<neighborho type="str">א</neighborho>
+	<street type="str">שפירא</street>
+	<HouseNumbe type="str">9</HouseNumbe>
+	<name type="str">בית חב"ד</name>
+	<OtherName type="str">בית חב"ד המרכז</OtherName>
+	<lat type="str">31.249285635577543</lat>
+	<lon type="str">34.79458601090169</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">64</Id>
+	<neighborho type="str">א</neighborho>
+	<street type="str">מונטיפיור</street>
+	<HouseNumbe type="str">7</HouseNumbe>
+	<name type="str">מקלט</name>
+	<OtherName type="str"/>
+	<lat type="str">31.24883500853116</lat>
+	<lon type="str">34.79593042540803</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">65</Id>
+	<neighborho type="str">א</neighborho>
+	<street type="str">שפירא</street>
+	<HouseNumbe type="str">6</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str"/>
+	<lat type="str">31.248642880455627</lat>
+	<lon type="str">34.79460952098833</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">66</Id>
+	<neighborho type="str">א</neighborho>
+	<street type="str">מונטיפיור</street>
+	<HouseNumbe type="str">5</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">הכוכב</OtherName>
+	<lat type="str">31.248694771727724</lat>
+	<lon type="str">34.79641967356542</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">67</Id>
+	<neighborho type="str">א</neighborho>
+	<street type="str">שבזי</street>
+	<HouseNumbe type="str">5</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">האבות</OtherName>
+	<lat type="str">31.2486101299734</lat>
+	<lon type="str">34.795778219715054</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">68</Id>
+	<neighborho type="str">א</neighborho>
+	<street type="str">שבזי</street>
+	<HouseNumbe type="str">7</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">תימני</OtherName>
+	<lat type="str">31.24850607775979</lat>
+	<lon type="str">34.79595181859991</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">69</Id>
+	<neighborho type="str">א</neighborho>
+	<street type="str">שבזי</street>
+	<HouseNumbe type="str">17</HouseNumbe>
+	<name type="str">ישיבת נתיב השבים- שכ' א'</name>
+	<OtherName type="str">נתיב השבים</OtherName>
+	<lat type="str">31.24834944879583</lat>
+	<lon type="str">34.79702957758919</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">70</Id>
+	<neighborho type="str">א</neighborho>
+	<street type="str">שבזי</street>
+	<HouseNumbe type="str">9</HouseNumbe>
+	<name type="str">בית כנסת עולי לוב</name>
+	<OtherName type="str">עולי לוב</OtherName>
+	<lat type="str">31.248410380600205</lat>
+	<lon type="str">34.79613196327662</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">71</Id>
+	<neighborho type="str">א</neighborho>
+	<street type="str">שבזי</street>
+	<HouseNumbe type="str">11</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">שבזי</OtherName>
+	<lat type="str">31.24837103096916</lat>
+	<lon type="str">34.7962721594744</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">72</Id>
+	<neighborho type="str">א</neighborho>
+	<street type="str">שבזי</street>
+	<HouseNumbe type="str">13</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">עולי פרס</OtherName>
+	<lat type="str">31.24826870294094</lat>
+	<lon type="str">34.79643992160165</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">91</Id>
+	<neighborho type="str">א</neighborho>
+	<street type="str">בר אילן</street>
+	<HouseNumbe type="str">4</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">אליהו הנביא</OtherName>
+	<lat type="str">31.246320477270295</lat>
+	<lon type="str">34.79398546921298</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">92</Id>
+	<neighborho type="str">א</neighborho>
+	<street type="str">בר אילן</street>
+	<HouseNumbe type="str">6</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">בר יוסף</OtherName>
+	<lat type="str">31.246050483348526</lat>
+	<lon type="str">34.79386922293499</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">93</Id>
+	<neighborho type="str">א</neighborho>
+	<street type="str">מנדלי מוכ</street>
+	<HouseNumbe type="str">9</HouseNumbe>
+	<name type="str">בית כנסת "בית ישראל"</name>
+	<OtherName type="str">בית ישראל</OtherName>
+	<lat type="str">31.247190926750577</lat>
+	<lon type="str">34.7928053275784</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">94</Id>
+	<neighborho type="str">א</neighborho>
+	<street type="str">סוקולוב</street>
+	<HouseNumbe type="str">15</HouseNumbe>
+	<name type="str">בית כנסת בן ציון  (מקווה)</name>
+	<OtherName type="str"/>
+	<lat type="str">31.246409838115433</lat>
+	<lon type="str">34.79002815281577</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">197</Id>
+	<neighborho type="str">א</neighborho>
+	<street type="str">תל חי</street>
+	<HouseNumbe type="str">16</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str"/>
+	<lat type="str">31.251615528855968</lat>
+	<lon type="str">34.789004594236005</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">198</Id>
+	<neighborho type="str">א</neighborho>
+	<street type="str">בזל</street>
+	<HouseNumbe type="str">51</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">בית אברהם</OtherName>
+	<lat type="str">31.250930144122627</lat>
+	<lon type="str">34.788395537280294</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">203</Id>
+	<neighborho type="str">א</neighborho>
+	<street type="str">הכותל המע</street>
+	<HouseNumbe type="str">41</HouseNumbe>
+	<name type="str">בית כנסת שבטי ישראל</name>
+	<OtherName type="str"/>
+	<lat type="str">31.247928594917788</lat>
+	<lon type="str">34.784822228821014</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">224</Id>
+	<neighborho type="str">א</neighborho>
+	<street type="str">בזל</street>
+	<HouseNumbe type="str">28</HouseNumbe>
+	<name type="str">מקלט</name>
+	<OtherName type="str"/>
+	<lat type="str">31.249299993318896</lat>
+	<lon type="str">34.787286871642735</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">225</Id>
+	<neighborho type="str">א</neighborho>
+	<street type="str">הכותל המע</street>
+	<HouseNumbe type="str">10</HouseNumbe>
+	<name type="str">מקלט</name>
+	<OtherName type="str">שערי בנימין</OtherName>
+	<lat type="str">31.247778530507695</lat>
+	<lon type="str">34.78751622008917</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">226</Id>
+	<neighborho type="str">א</neighborho>
+	<street type="str">ורבורג</street>
+	<HouseNumbe type="str">7</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str"> ישורון</OtherName>
+	<lat type="str">31.249865908040224</lat>
+	<lon type="str">34.785471533682355</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">227</Id>
+	<neighborho type="str">א</neighborho>
+	<street type="str">ורבורג</street>
+	<HouseNumbe type="str">7</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">בית תפארת משה</OtherName>
+	<lat type="str">31.24948857926984</lat>
+	<lon type="str">34.78533678444637</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">228</Id>
+	<neighborho type="str">א</neighborho>
+	<street type="str">תל חי</street>
+	<HouseNumbe type="str">6</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">מאה ואחד</OtherName>
+	<lat type="str">31.25154197832051</lat>
+	<lon type="str">34.79037951845575</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">256</Id>
+	<neighborho type="str">א</neighborho>
+	<street type="str">קפלן</street>
+	<HouseNumbe type="str">6</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">סטרומה</OtherName>
+	<lat type="str">31.248867544330796</lat>
+	<lon type="str">34.791500128253105</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">51</Id>
+	<neighborho type="str">ט</neighborho>
+	<street type="str">אגרנט</street>
+	<HouseNumbe type="str">2</HouseNumbe>
+	<name type="str">בית כנסת שערי ניסים</name>
+	<OtherName type="str"/>
+	<lat type="str">31.24699450656084</lat>
+	<lon type="str">34.762042159224926</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">53</Id>
+	<neighborho type="str">ט</neighborho>
+	<street type="str">הגאונים</street>
+	<HouseNumbe type="str">17</HouseNumbe>
+	<name type="str">בית כנסת- בית יוסף</name>
+	<OtherName type="str"/>
+	<lat type="str">31.25238482033708</lat>
+	<lon type="str">34.760597119198025</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">110</Id>
+	<neighborho type="str">ט</neighborho>
+	<street type="str">שומרון</street>
+	<HouseNumbe type="str">58</HouseNumbe>
+	<name type="str">בית שלמה- בנוי</name>
+	<OtherName type="str">בית שלמה</OtherName>
+	<lat type="str">31.246589480281106</lat>
+	<lon type="str">34.765095672174176</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">111</Id>
+	<neighborho type="str">ט</neighborho>
+	<street type="str">גורן</street>
+	<HouseNumbe type="str">59</HouseNumbe>
+	<name type="str">בית כנסת</name>
+	<OtherName type="str"/>
+	<lat type="str">31.245844208446098</lat>
+	<lon type="str">34.76481414760646</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">112</Id>
+	<neighborho type="str">ט</neighborho>
+	<street type="str">עכו</street>
+	<HouseNumbe type="str">63</HouseNumbe>
+	<name type="str">בית כנסת תפארת וקדושה</name>
+	<OtherName type="str">בית יאיר מזוז</OtherName>
+	<lat type="str">31.251721902442732</lat>
+	<lon type="str">34.76740838422866</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">168</Id>
+	<neighborho type="str">ט</neighborho>
+	<street type="str">ירושלים</street>
+	<HouseNumbe type="str">38</HouseNumbe>
+	<name type="str">בית כנסת מולדת</name>
+	<OtherName type="str"/>
+	<lat type="str">31.24659013389722</lat>
+	<lon type="str">34.77715350201845</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">169</Id>
+	<neighborho type="str">ט</neighborho>
+	<street type="str">ירושלים</street>
+	<HouseNumbe type="str">72</HouseNumbe>
+	<name type="str">בית כנסת אשל אברהם - וגן ילדים</name>
+	<OtherName type="str"/>
+	<lat type="str">31.24777136357287</lat>
+	<lon type="str">34.77152227618133</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">170</Id>
+	<neighborho type="str">ט</neighborho>
+	<street type="str">ירושלים</street>
+	<HouseNumbe type="str">68</HouseNumbe>
+	<name type="str">בית כנסת עוז ותעצומת</name>
+	<OtherName type="str"/>
+	<lat type="str">31.24680717715615</lat>
+	<lon type="str">34.77296108895572</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">183</Id>
+	<neighborho type="str">ט</neighborho>
+	<street type="str">ירושלים</street>
+	<HouseNumbe type="str">37</HouseNumbe>
+	<name type="str">בית כנסת אריאל</name>
+	<OtherName type="str">אריאל</OtherName>
+	<lat type="str">31.244705438787786</lat>
+	<lon type="str">34.77636125511081</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">191</Id>
+	<neighborho type="str">ט</neighborho>
+	<street type="str">ירושלים</street>
+	<HouseNumbe type="str">2</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">נאות ספיר</OtherName>
+	<lat type="str">31.245522018387383</lat>
+	<lon type="str">34.78225770812244</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">39</Id>
+	<neighborho type="str">ה</neighborho>
+	<street type="str">חרדון</street>
+	<HouseNumbe type="str">19</HouseNumbe>
+	<name type="str">בית כנסת על עדתי</name>
+	<OtherName type="str">על עדתי הכיפה</OtherName>
+	<lat type="str">31.249609320368364</lat>
+	<lon type="str">34.77805630449065</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">49</Id>
+	<neighborho type="str">ה</neighborho>
+	<street type="str">טבנקין</street>
+	<HouseNumbe type="str">13</HouseNumbe>
+	<name type="str">בית כנסת מעיין</name>
+	<OtherName type="str">נחלת יוסף ומר</OtherName>
+	<lat type="str">31.25431499646238</lat>
+	<lon type="str">34.77415308598634</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">50</Id>
+	<neighborho type="str">ה</neighborho>
+	<street type="str">הגלבוע</street>
+	<HouseNumbe type="str">1</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str"/>
+	<lat type="str">31.25214351026826</lat>
+	<lon type="str">34.77321823509305</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">192</Id>
+	<neighborho type="str">ה</neighborho>
+	<street type="str">סטרומה</street>
+	<HouseNumbe type="str">41</HouseNumbe>
+	<name type="str">מקווה טהרה</name>
+	<OtherName type="str"/>
+	<lat type="str">31.255624207403496</lat>
+	<lon type="str">34.77748538908822</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">193</Id>
+	<neighborho type="str">ה</neighborho>
+	<street type="str">העליה</street>
+	<HouseNumbe type="str">47</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">תורה וחיים</OtherName>
+	<lat type="str">31.255208553644945</lat>
+	<lon type="str">34.779294368693755</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">194</Id>
+	<neighborho type="str">ה</neighborho>
+	<street type="str">סטרומה</street>
+	<HouseNumbe type="str">23</HouseNumbe>
+	<name type="str">בית כנסת מגן חסידים</name>
+	<OtherName type="str">מגן חסידים</OtherName>
+	<lat type="str">31.25373966753566</lat>
+	<lon type="str">34.7781410940963</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">195</Id>
+	<neighborho type="str">ה</neighborho>
+	<street type="str">העליה</street>
+	<HouseNumbe type="str">22</HouseNumbe>
+	<name type="str">בית כנסת חיים שלום</name>
+	<OtherName type="str"/>
+	<lat type="str">31.25363443865747</lat>
+	<lon type="str">34.782213521486376</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">196</Id>
+	<neighborho type="str">ה</neighborho>
+	<street type="str">קפריסין</street>
+	<HouseNumbe type="str">3</HouseNumbe>
+	<name type="str">בי"כ לעדה האשכנזית</name>
+	<OtherName type="str">יגל יעקב ישמח</OtherName>
+	<lat type="str">31.25346523497583</lat>
+	<lon type="str">34.781267063144206</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">199</Id>
+	<neighborho type="str">ה</neighborho>
+	<street type="str">שאר ישוב</street>
+	<HouseNumbe type="str">4</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str"/>
+	<lat type="str">31.252507331157318</lat>
+	<lon type="str">34.781734781035965</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">200</Id>
+	<neighborho type="str">ה</neighborho>
+	<street type="str">שאר ישוב</street>
+	<HouseNumbe type="str">5</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str"/>
+	<lat type="str">31.25246388174575</lat>
+	<lon type="str">34.78208159906505</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">204</Id>
+	<neighborho type="str">ה</neighborho>
+	<street type="str">יציאת ארו</street>
+	<HouseNumbe type="str">5</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">ר' שמעון בר יו</OtherName>
+	<lat type="str">31.25344372434194</lat>
+	<lon type="str">34.78296211268796</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">14</Id>
+	<neighborho type="str">ו</neighborho>
+	<street type="str">מבצע נחשו</street>
+	<HouseNumbe type="str">46</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">לב מלכים</OtherName>
+	<lat type="str">31.259969924206832</lat>
+	<lon type="str">34.786713214145955</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">34</Id>
+	<neighborho type="str">ו</neighborho>
+	<street type="str">מבצע עובד</street>
+	<HouseNumbe type="str">45</HouseNumbe>
+	<name type="str">בית כנסת אוהל יעקב</name>
+	<OtherName type="str"/>
+	<lat type="str">31.260742496715217</lat>
+	<lon type="str">34.77417942178178</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">35</Id>
+	<neighborho type="str">ו</neighborho>
+	<street type="str">מבצע עובד</street>
+	<HouseNumbe type="str">31</HouseNumbe>
+	<name type="str">בית כנסת לעולי גרוזיה</name>
+	<OtherName type="str"/>
+	<lat type="str">31.259614540526186</lat>
+	<lon type="str">34.77682500248346</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">36</Id>
+	<neighborho type="str">ו</neighborho>
+	<street type="str">מבצע עובד</street>
+	<HouseNumbe type="str">25</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">המרכזי מצדה</OtherName>
+	<lat type="str">31.259303655431502</lat>
+	<lon type="str">34.77666121380365</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">98</Id>
+	<neighborho type="str">ו</neighborho>
+	<street type="str">חשין</street>
+	<HouseNumbe type="str">13</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">אורות הזוהר</OtherName>
+	<lat type="str">31.26921637876776</lat>
+	<lon type="str">34.77486626768711</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">100</Id>
+	<neighborho type="str">ו</neighborho>
+	<street type="str">ח"ן</street>
+	<HouseNumbe type="str">19</HouseNumbe>
+	<name type="str">בי"כ תורה וחסד- שכ' ו'</name>
+	<OtherName type="str"/>
+	<lat type="str">31.265837495192088</lat>
+	<lon type="str">34.77644610703443</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">138</Id>
+	<neighborho type="str">ו</neighborho>
+	<street type="str">בוגלה</street>
+	<HouseNumbe type="str">10</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str"/>
+	<lat type="str">31.261553443464056</lat>
+	<lon type="str">34.77264669116847</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">139</Id>
+	<neighborho type="str">ו</neighborho>
+	<street type="str">מבצע עובד</street>
+	<HouseNumbe type="str">53</HouseNumbe>
+	<name type="str">בית מדרש לעולי אתיופיה "ראו בנים"</name>
+	<OtherName type="str"/>
+	<lat type="str">31.261614663146894</lat>
+	<lon type="str">34.773551510292826</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">166</Id>
+	<neighborho type="str">ו</neighborho>
+	<street type="str">שטיין</street>
+	<HouseNumbe type="str">24</HouseNumbe>
+	<name type="str">מקלט</name>
+	<OtherName type="str"/>
+	<lat type="str">31.26578447671916</lat>
+	<lon type="str">34.77007038330946</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">172</Id>
+	<neighborho type="str">ו</neighborho>
+	<street type="str">יהואש</street>
+	<HouseNumbe type="str">28</HouseNumbe>
+	<name type="str">בית כנסת  נתיבות שלום- שכ 'ו'</name>
+	<OtherName type="str">נתיבות השלום</OtherName>
+	<lat type="str">31.26249123923213</lat>
+	<lon type="str">34.78393285396068</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">173</Id>
+	<neighborho type="str">ו</neighborho>
+	<street type="str">אבנר</street>
+	<HouseNumbe type="str">6</HouseNumbe>
+	<name type="str">בית כנסת שלום הגליל</name>
+	<OtherName type="str">קווקזי</OtherName>
+	<lat type="str">31.26036042514664</lat>
+	<lon type="str">34.77772432612678</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">174</Id>
+	<neighborho type="str">ו</neighborho>
+	<street type="str">אבנר</street>
+	<HouseNumbe type="str">6</HouseNumbe>
+	<name type="str">בית כנסת לעדה הקווקזית</name>
+	<OtherName type="str">עולי גרוזיה</OtherName>
+	<lat type="str">31.260379984218925</lat>
+	<lon type="str">34.777502531587096</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">175</Id>
+	<neighborho type="str">ו</neighborho>
+	<street type="str">אג"ן</street>
+	<HouseNumbe type="str">4</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str"/>
+	<lat type="str">31.268173947812123</lat>
+	<lon type="str">34.77774033618387</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">176</Id>
+	<neighborho type="str">ו</neighborho>
+	<street type="str">ח"ן</street>
+	<HouseNumbe type="str">2</HouseNumbe>
+	<name type="str">שערי ניסים</name>
+	<OtherName type="str">שערי ניסים</OtherName>
+	<lat type="str">31.26677814131329</lat>
+	<lon type="str">34.77679341157898</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">177</Id>
+	<neighborho type="str">ו</neighborho>
+	<street type="str">ח"ן</street>
+	<HouseNumbe type="str">2</HouseNumbe>
+	<name type="str">בית כנסת אוהל מועד</name>
+	<OtherName type="str"/>
+	<lat type="str">31.26629851598441</lat>
+	<lon type="str">34.77664287208021</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">178</Id>
+	<neighborho type="str">ו</neighborho>
+	<street type="str">דורי</street>
+	<HouseNumbe type="str">29</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">בית אליהו</OtherName>
+	<lat type="str">31.265646865594903</lat>
+	<lon type="str">34.77992917489994</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">179</Id>
+	<neighborho type="str">ו</neighborho>
+	<street type="str">מבצע ברוש</street>
+	<HouseNumbe type="str">4</HouseNumbe>
+	<name type="str">בית כנסת תפארת ישראל</name>
+	<OtherName type="str">תפארת ישראל</OtherName>
+	<lat type="str">31.266342167693253</lat>
+	<lon type="str">34.78370569100489</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">180</Id>
+	<neighborho type="str">ו</neighborho>
+	<street type="str">מקלף</street>
+	<HouseNumbe type="str">7</HouseNumbe>
+	<name type="str">בית כנסת מגרשים</name>
+	<OtherName type="str"/>
+	<lat type="str">31.266170514247893</lat>
+	<lon type="str">34.783998452809634</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">181</Id>
+	<neighborho type="str">ו</neighborho>
+	<street type="str">טולדנו</street>
+	<HouseNumbe type="str">3</HouseNumbe>
+	<name type="str">בית כנסת, מרכז תורני בית יוסף</name>
+	<OtherName type="str"/>
+	<lat type="str">31.26756266532982</lat>
+	<lon type="str">34.778817292132864</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">182</Id>
+	<neighborho type="str">ו</neighborho>
+	<street type="str">הרב פרנק</street>
+	<HouseNumbe type="str">9</HouseNumbe>
+	<name type="str">בית כנסת איש תם-שכ' ו'</name>
+	<OtherName type="str">תפילת אבות</OtherName>
+	<lat type="str">31.26742882703066</lat>
+	<lon type="str">34.7813929902823</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">222</Id>
+	<neighborho type="str">ו</neighborho>
+	<street type="str">דורי</street>
+	<HouseNumbe type="str">2</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">בית יונה בית א</OtherName>
+	<lat type="str">31.268092437213518</lat>
+	<lon type="str">34.78420055400758</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">48</Id>
+	<neighborho type="str">יא</neighborho>
+	<street type="str">החיד"א</street>
+	<HouseNumbe type="str">55</HouseNumbe>
+	<name type="str">בית כנסת שבט אחים</name>
+	<OtherName type="str">שבת אחים</OtherName>
+	<lat type="str">31.25363237077497</lat>
+	<lon type="str">34.76845729650052</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">132</Id>
+	<neighborho type="str">יא</neighborho>
+	<street type="str">זלמן ארן</street>
+	<HouseNumbe type="str">20</HouseNumbe>
+	<name type="str">בית כנסת עמותת רש"ל- בנוי</name>
+	<OtherName type="str"/>
+	<lat type="str">31.25516607817636</lat>
+	<lon type="str">34.76160270176661</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">133</Id>
+	<neighborho type="str">יא</neighborho>
+	<street type="str">הרא"ש</street>
+	<HouseNumbe type="str">9</HouseNumbe>
+	<name type="str">שמש</name>
+	<OtherName type="str"/>
+	<lat type="str">31.25915831131484</lat>
+	<lon type="str">34.77363590662866</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">134</Id>
+	<neighborho type="str">יא</neighborho>
+	<street type="str">רמ"א</street>
+	<HouseNumbe type="str">133</HouseNumbe>
+	<name type="str">בית כנסת  חסד ליעקב</name>
+	<OtherName type="str">חסד ליעקב</OtherName>
+	<lat type="str">31.258541269182604</lat>
+	<lon type="str">34.77069731826898</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">135</Id>
+	<neighborho type="str">יא</neighborho>
+	<street type="str">הרא"ש</street>
+	<HouseNumbe type="str">8</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">בית אבות</OtherName>
+	<lat type="str">31.259063405947025</lat>
+	<lon type="str">34.77286045282426</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">136</Id>
+	<neighborho type="str">יא</neighborho>
+	<street type="str">השל"ה</street>
+	<HouseNumbe type="str">16</HouseNumbe>
+	<name type="str">בית כנסת חב"ד</name>
+	<OtherName type="str"/>
+	<lat type="str">31.257293358764446</lat>
+	<lon type="str">34.76926919083597</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">137</Id>
+	<neighborho type="str">יא</neighborho>
+	<street type="str">עוזיאל</street>
+	<HouseNumbe type="str">26</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">בית אהרון</OtherName>
+	<lat type="str">31.25523270620896</lat>
+	<lon type="str">34.77027191317076</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">140</Id>
+	<neighborho type="str">יא</neighborho>
+	<street type="str">יערי</street>
+	<HouseNumbe type="str">52</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">תהילה לדוד</OtherName>
+	<lat type="str">31.257734563070134</lat>
+	<lon type="str">34.76424848485823</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">141</Id>
+	<neighborho type="str">יא</neighborho>
+	<street type="str">מויאל</street>
+	<HouseNumbe type="str">4</HouseNumbe>
+	<name type="str">ישיבה בארות יצחק</name>
+	<OtherName type="str"/>
+	<lat type="str">31.262900668208335</lat>
+	<lon type="str">34.76954114397998</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">142</Id>
+	<neighborho type="str">יא</neighborho>
+	<street type="str">ציזלינג</street>
+	<HouseNumbe type="str">1</HouseNumbe>
+	<name type="str">בית כנסת "מרדכי היהודי"- שכ' יא'</name>
+	<OtherName type="str"/>
+	<lat type="str">31.25901845176226</lat>
+	<lon type="str">34.764243108000215</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">143</Id>
+	<neighborho type="str">יא</neighborho>
+	<street type="str">חזני</street>
+	<HouseNumbe type="str">2</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">בית מרדכי</OtherName>
+	<lat type="str">31.26028284925896</lat>
+	<lon type="str">34.77088410283422</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">144</Id>
+	<neighborho type="str">יא</neighborho>
+	<street type="str">הרצוג</street>
+	<HouseNumbe type="str">38</HouseNumbe>
+	<name type="str">בית כנסת אורח חיים</name>
+	<OtherName type="str">אורח חיים</OtherName>
+	<lat type="str">31.260392877617278</lat>
+	<lon type="str">34.76721734262528</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">145</Id>
+	<neighborho type="str">יא</neighborho>
+	<street type="str">נמיר</street>
+	<HouseNumbe type="str">3</HouseNumbe>
+	<name type="str">ביכ מועצת הכהנים של יהודי אתיופיה</name>
+	<OtherName type="str"/>
+	<lat type="str">31.259048065193912</lat>
+	<lon type="str">34.767492706851925</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">146</Id>
+	<neighborho type="str">יא</neighborho>
+	<street type="str">רוקח</street>
+	<HouseNumbe type="str">30</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">שבטי ישראל</OtherName>
+	<lat type="str">31.262555101518984</lat>
+	<lon type="str">34.7677544002071</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">147</Id>
+	<neighborho type="str">יא</neighborho>
+	<street type="str">שיטרית</street>
+	<HouseNumbe type="str">63</HouseNumbe>
+	<name type="str">בית כנסת כסא מצליח</name>
+	<OtherName type="str">כסא מצליח</OtherName>
+	<lat type="str">31.256278756439734</lat>
+	<lon type="str">34.760784119427065</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">148</Id>
+	<neighborho type="str">יא</neighborho>
+	<street type="str">פנקס</street>
+	<HouseNumbe type="str">3</HouseNumbe>
+	<name type="str">בית כנסת שבטי ישראל + מקווה</name>
+	<OtherName type="str"/>
+	<lat type="str">31.254538302009152</lat>
+	<lon type="str">34.76482718112379</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">257</Id>
+	<neighborho type="str">עמק שרה</neighborho>
+	<street type="str">ירדן</street>
+	<HouseNumbe type="str">37</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">חוצות להב בתו</OtherName>
+	<lat type="str">31.224953567028102</lat>
+	<lon type="str">34.82040462543948</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">95</Id>
+	<neighborho type="str">מרכז אזרחי</neighborho>
+	<street type="str">סולד</street>
+	<HouseNumbe type="str">4</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">מלון לאונרדו</OtherName>
+	<lat type="str">31.247531424641185</lat>
+	<lon type="str">34.80114561298545</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">96</Id>
+	<neighborho type="str">מרכז אזרחי</neighborho>
+	<street type="str">התקוה</street>
+	<HouseNumbe type="str">4</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">קרית הממשלה</OtherName>
+	<lat type="str">31.245349077425185</lat>
+	<lon type="str">34.7997027081476</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">97</Id>
+	<neighborho type="str">מרכז אזרחי</neighborho>
+	<street type="str">קרויצר</street>
+	<HouseNumbe type="str">4</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">בית היאס אוני</OtherName>
+	<lat type="str">31.246824163443375</lat>
+	<lon type="str">34.801612744519254</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">16</Id>
+	<neighborho type="str">ב</neighborho>
+	<street type="str">מצדה</street>
+	<HouseNumbe type="str">95</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">כנסת ישראל -בי</OtherName>
+	<lat type="str">31.257786563442412</lat>
+	<lon type="str">34.78054717476047</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">17</Id>
+	<neighborho type="str">ב</neighborho>
+	<street type="str">בני אור</street>
+	<HouseNumbe type="str">43</HouseNumbe>
+	<name type="str">בית כנסת בית בנימין</name>
+	<OtherName type="str">בית בנימין</OtherName>
+	<lat type="str">31.257392939949625</lat>
+	<lon type="str">34.781528997925705</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">122</Id>
+	<neighborho type="str">ב</neighborho>
+	<street type="str">סעדיה גאו</street>
+	<HouseNumbe type="str">12</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">נצח ישראל</OtherName>
+	<lat type="str">31.257096676304098</lat>
+	<lon type="str">34.789754773893684</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">123</Id>
+	<neighborho type="str">ב</neighborho>
+	<street type="str">הוברמן</street>
+	<HouseNumbe type="str">24</HouseNumbe>
+	<name type="str">מקלט</name>
+	<OtherName type="str"/>
+	<lat type="str">31.253963198118246</lat>
+	<lon type="str">34.79001653295127</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">124</Id>
+	<neighborho type="str">ב</neighborho>
+	<street type="str">הוברמן</street>
+	<HouseNumbe type="str">24</HouseNumbe>
+	<name type="str">בית כנסת ומקווה קול יהודה</name>
+	<OtherName type="str"/>
+	<lat type="str">31.2540716193011</lat>
+	<lon type="str">34.790420652743336</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">125</Id>
+	<neighborho type="str">ב</neighborho>
+	<street type="str">הוברמן</street>
+	<HouseNumbe type="str">24</HouseNumbe>
+	<name type="str">בית כנסת תורה וחיים</name>
+	<OtherName type="str">תורה וחיים</OtherName>
+	<lat type="str">31.254147275765828</lat>
+	<lon type="str">34.79013460265185</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">126</Id>
+	<neighborho type="str">ב</neighborho>
+	<street type="str">שטרוק</street>
+	<HouseNumbe type="str">5</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">אהל יעקב</OtherName>
+	<lat type="str">31.253474658367026</lat>
+	<lon type="str">34.78924223791154</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">201</Id>
+	<neighborho type="str">ב</neighborho>
+	<street type="str">בני אור</street>
+	<HouseNumbe type="str">19</HouseNumbe>
+	<name type="str">ביה"כ היכל קדושי ישראל</name>
+	<OtherName type="str">היכל קדושי יש</OtherName>
+	<lat type="str">31.25805719875475</lat>
+	<lon type="str">34.785487123054665</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">202</Id>
+	<neighborho type="str">ב</neighborho>
+	<street type="str">בני אור</street>
+	<HouseNumbe type="str">1</HouseNumbe>
+	<name type="str">יסודות</name>
+	<OtherName type="str">יסודות מאיר</OtherName>
+	<lat type="str">31.25800578863407</lat>
+	<lon type="str">34.788181098530686</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">211</Id>
+	<neighborho type="str">ב</neighborho>
+	<street type="str">אבן גבירו</street>
+	<HouseNumbe type="str">11</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">סיני</OtherName>
+	<lat type="str">31.25746796693766</lat>
+	<lon type="str">34.795832585461554</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">212</Id>
+	<neighborho type="str">ב</neighborho>
+	<street type="str">אסף הרופא</street>
+	<HouseNumbe type="str">9</HouseNumbe>
+	<name type="str">בית כנסת בית אל</name>
+	<OtherName type="str">בית אל</OtherName>
+	<lat type="str">31.256121000124494</lat>
+	<lon type="str">34.793417695249886</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">213</Id>
+	<neighborho type="str">ב</neighborho>
+	<street type="str">רמח"ל</street>
+	<HouseNumbe type="str">8</HouseNumbe>
+	<name type="str">מקלט</name>
+	<OtherName type="str"/>
+	<lat type="str">31.256423748437587</lat>
+	<lon type="str">34.791327307781145</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">214</Id>
+	<neighborho type="str">ב</neighborho>
+	<street type="str">דובנוב</street>
+	<HouseNumbe type="str">9</HouseNumbe>
+	<name type="str">מקלט</name>
+	<OtherName type="str"/>
+	<lat type="str">31.256504122067884</lat>
+	<lon type="str">34.79383863507533</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">215</Id>
+	<neighborho type="str">ב</neighborho>
+	<street type="str">טשרנחובסק</street>
+	<HouseNumbe type="str">7</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">ישראל הצעיר</OtherName>
+	<lat type="str">31.256558079516335</lat>
+	<lon type="str">34.7945480756939</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">216</Id>
+	<neighborho type="str">ב</neighborho>
+	<street type="str">גרץ</street>
+	<HouseNumbe type="str">7</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">כולל בית יצחק</OtherName>
+	<lat type="str">31.257073544178777</lat>
+	<lon type="str">34.79486288691001</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">54</Id>
+	<neighborho type="str">ג</neighborho>
+	<street type="str">ז'בוטינסק</street>
+	<HouseNumbe type="str">28</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">צעירי חזון עו</OtherName>
+	<lat type="str">31.249260640901454</lat>
+	<lon type="str">34.80953802215127</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">55</Id>
+	<neighborho type="str">ג</neighborho>
+	<street type="str">ז'בוטינסק</street>
+	<HouseNumbe type="str">2</HouseNumbe>
+	<name type="str">מקלט</name>
+	<OtherName type="str"/>
+	<lat type="str">31.247698032258526</lat>
+	<lon type="str">34.80711016776748</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">56</Id>
+	<neighborho type="str">ג</neighborho>
+	<street type="str">חיבת ציון</street>
+	<HouseNumbe type="str">14</HouseNumbe>
+	<name type="str">בית כנסת אהבת ישראל</name>
+	<OtherName type="str">אהבת ישראל</OtherName>
+	<lat type="str">31.2524135320747</lat>
+	<lon type="str">34.80993906157255</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">57</Id>
+	<neighborho type="str">ג</neighborho>
+	<street type="str">הנדיב</street>
+	<HouseNumbe type="str">13</HouseNumbe>
+	<name type="str">בית שמואל</name>
+	<OtherName type="str">בית שמואל</OtherName>
+	<lat type="str">31.253996531478577</lat>
+	<lon type="str">34.8115842884332</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">58</Id>
+	<neighborho type="str">ג</neighborho>
+	<street type="str">חיבת ציון</street>
+	<HouseNumbe type="str">38</HouseNumbe>
+	<name type="str">בית כנסת שבת אחים</name>
+	<OtherName type="str">שבת אחים</OtherName>
+	<lat type="str">31.253059298586642</lat>
+	<lon type="str">34.811429930779504</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">59</Id>
+	<neighborho type="str">ג</neighborho>
+	<street type="str">חיבת ציון</street>
+	<HouseNumbe type="str">36</HouseNumbe>
+	<name type="str">מקלט</name>
+	<OtherName type="str"/>
+	<lat type="str">31.252850145149605</lat>
+	<lon type="str">34.81139429762155</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">60</Id>
+	<neighborho type="str">ג</neighborho>
+	<street type="str">קלישר</street>
+	<HouseNumbe type="str">38</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">בית יעקב</OtherName>
+	<lat type="str">31.254561149790714</lat>
+	<lon type="str">34.81082132799328</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">61</Id>
+	<neighborho type="str">ג</neighborho>
+	<street type="str">קלישר</street>
+	<HouseNumbe type="str">42</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">אהל אברהם</OtherName>
+	<lat type="str">31.25430321074099</lat>
+	<lon type="str">34.81074015627487</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">73</Id>
+	<neighborho type="str">ג</neighborho>
+	<street type="str">גוש עציון</street>
+	<HouseNumbe type="str">33</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str"/>
+	<lat type="str">31.25549351353489</lat>
+	<lon type="str">34.80707526026152</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">74</Id>
+	<neighborho type="str">ג</neighborho>
+	<street type="str">גוש עציון</street>
+	<HouseNumbe type="str">22</HouseNumbe>
+	<name type="str">מקלט</name>
+	<OtherName type="str">הגשר לגם</OtherName>
+	<lat type="str">31.255505981099738</lat>
+	<lon type="str">34.807952669600255</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">75</Id>
+	<neighborho type="str">ג</neighborho>
+	<street type="str">וינגייט</street>
+	<HouseNumbe type="str">31</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">מגן דוד לעולי</OtherName>
+	<lat type="str">31.255179834966846</lat>
+	<lon type="str">34.80678278668677</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">76</Id>
+	<neighborho type="str">ג</neighborho>
+	<street type="str">השלום</street>
+	<HouseNumbe type="str">83</HouseNumbe>
+	<name type="str">מקלט - בית כנסת אהבת חסד</name>
+	<OtherName type="str">אהבת חסד</OtherName>
+	<lat type="str">31.25360239398321</lat>
+	<lon type="str">34.809456514988355</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">77</Id>
+	<neighborho type="str">ג</neighborho>
+	<street type="str">גוש עציון</street>
+	<HouseNumbe type="str">13</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">חזון עובדיה ב</OtherName>
+	<lat type="str">31.253359562534072</lat>
+	<lon type="str">34.80770579916742</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">78</Id>
+	<neighborho type="str">ג</neighborho>
+	<street type="str">גוש עציון</street>
+	<HouseNumbe type="str">44</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">תורת משה</OtherName>
+	<lat type="str">31.258446262471868</lat>
+	<lon type="str">34.808198227607114</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">79</Id>
+	<neighborho type="str">ג</neighborho>
+	<street type="str">וינגייט</street>
+	<HouseNumbe type="str">34</HouseNumbe>
+	<name type="str">בית כנסת</name>
+	<OtherName type="str">שער שמיים</OtherName>
+	<lat type="str">31.256264004275117</lat>
+	<lon type="str">34.806574829814245</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">80</Id>
+	<neighborho type="str">ג</neighborho>
+	<street type="str">השלום</street>
+	<HouseNumbe type="str">20</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str"/>
+	<lat type="str">31.25209635189651</lat>
+	<lon type="str">34.80260685720349</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">81</Id>
+	<neighborho type="str">ג</neighborho>
+	<street type="str">הלפרין</street>
+	<HouseNumbe type="str">4</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">בית אל</OtherName>
+	<lat type="str">31.25145866001086</lat>
+	<lon type="str">34.8040329319213</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">82</Id>
+	<neighborho type="str">ג</neighborho>
+	<street type="str">הכ"ג</street>
+	<HouseNumbe type="str">18</HouseNumbe>
+	<name type="str">מקלט</name>
+	<OtherName type="str"/>
+	<lat type="str">31.25013098002521</lat>
+	<lon type="str">34.805070860281695</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">83</Id>
+	<neighborho type="str">ג</neighborho>
+	<street type="str">בסקין</street>
+	<HouseNumbe type="str">8</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str"/>
+	<lat type="str">31.250523528456167</lat>
+	<lon type="str">34.804732590857135</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">84</Id>
+	<neighborho type="str">ג</neighborho>
+	<street type="str">הכ"ג</street>
+	<HouseNumbe type="str">4</HouseNumbe>
+	<name type="str">בית כנסת "בית אל"</name>
+	<OtherName type="str">בית אל</OtherName>
+	<lat type="str">31.250382532339355</lat>
+	<lon type="str">34.80322180687451</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">85</Id>
+	<neighborho type="str">ג</neighborho>
+	<street type="str">יד ושם</street>
+	<HouseNumbe type="str">29</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">רבי יהושע ללו</OtherName>
+	<lat type="str">31.249615309269824</lat>
+	<lon type="str">34.80238097885351</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">86</Id>
+	<neighborho type="str">ג</neighborho>
+	<street type="str">וינגייט</street>
+	<HouseNumbe type="str">41</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">לזכר חללי צהל</OtherName>
+	<lat type="str">31.25448412476151</lat>
+	<lon type="str">34.804077083452526</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">87</Id>
+	<neighborho type="str">ג</neighborho>
+	<street type="str">גולומב</street>
+	<HouseNumbe type="str">20</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">בית חי</OtherName>
+	<lat type="str">31.254391590358654</lat>
+	<lon type="str">34.80269600110442</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">88</Id>
+	<neighborho type="str">ג</neighborho>
+	<street type="str">חומה ומגד</street>
+	<HouseNumbe type="str">13</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">עץ חיים</OtherName>
+	<lat type="str">31.25417534555774</lat>
+	<lon type="str">34.80366012118256</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">89</Id>
+	<neighborho type="str">ג</neighborho>
+	<street type="str">ארלוזורוב</street>
+	<HouseNumbe type="str">3</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">ויקהל משה</OtherName>
+	<lat type="str">31.252471026496632</lat>
+	<lon type="str">34.80727875825162</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">90</Id>
+	<neighborho type="str">ג</neighborho>
+	<street type="str">גולומב</street>
+	<HouseNumbe type="str">41</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str"/>
+	<lat type="str">31.255367136108354</lat>
+	<lon type="str">34.80316491608665</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">150</Id>
+	<neighborho type="str">ג</neighborho>
+	<street type="str">ניל"י</street>
+	<HouseNumbe type="str">3</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str"/>
+	<lat type="str">31.25913605742963</lat>
+	<lon type="str">34.80980365859771</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">152</Id>
+	<neighborho type="str">ג</neighborho>
+	<street type="str">רזיאל</street>
+	<HouseNumbe type="str">4</HouseNumbe>
+	<name type="str">בית כנסת "אור שלום"</name>
+	<OtherName type="str">אור שלום</OtherName>
+	<lat type="str">31.25777542010907</lat>
+	<lon type="str">34.810501486233015</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">153</Id>
+	<neighborho type="str">ג</neighborho>
+	<street type="str">חנה סנש</street>
+	<HouseNumbe type="str">12</HouseNumbe>
+	<name type="str">בית כנסת זכור לאברהם</name>
+	<OtherName type="str"/>
+	<lat type="str">31.257094631060674</lat>
+	<lon type="str">34.810286135068516</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">217</Id>
+	<neighborho type="str">ג</neighborho>
+	<street type="str">דוד בן גור</street>
+	<HouseNumbe type="str">2</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">בית חולים סור</OtherName>
+	<lat type="str">31.258539199663044</lat>
+	<lon type="str">34.79981117838466</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">223</Id>
+	<neighborho type="str">ג</neighborho>
+	<street type="str">וינגייט</street>
+	<HouseNumbe type="str">65</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">מקיף ב</OtherName>
+	<lat type="str">31.254966675129996</lat>
+	<lon type="str">34.80076508246847</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">5</Id>
+	<neighborho type="str">נווה מנחם</neighborho>
+	<street type="str">לישנסקי</street>
+	<HouseNumbe type="str">11</HouseNumbe>
+	<name type="str">בית כנסת יקירי באר-שבע</name>
+	<OtherName type="str"/>
+	<lat type="str">31.26668652976209</lat>
+	<lon type="str">34.75892374875567</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">40</Id>
+	<neighborho type="str">נווה מנחם</neighborho>
+	<street type="str">אסתר המלכ</street>
+	<HouseNumbe type="str">1</HouseNumbe>
+	<name type="str">מקלט</name>
+	<OtherName type="str"/>
+	<lat type="str">31.268106156305777</lat>
+	<lon type="str">34.76439489440204</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">41</Id>
+	<neighborho type="str">נווה מנחם</neighborho>
+	<street type="str">נעמי</street>
+	<HouseNumbe type="str">2</HouseNumbe>
+	<name type="str">מקלט</name>
+	<OtherName type="str">רינת רחל</OtherName>
+	<lat type="str">31.26931325988247</lat>
+	<lon type="str">34.76480440341321</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">52</Id>
+	<neighborho type="str">נווה מנחם</neighborho>
+	<street type="str">אנדה עמיר</street>
+	<HouseNumbe type="str">15</HouseNumbe>
+	<name type="str">בית כנסת חסידי רבי דוד ומשה</name>
+	<OtherName type="str"/>
+	<lat type="str">31.27073648733504</lat>
+	<lon type="str">34.767340162874476</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">108</Id>
+	<neighborho type="str">נווה מנחם</neighborho>
+	<street type="str">אהרונסון</street>
+	<HouseNumbe type="str">10</HouseNumbe>
+	<name type="str">בית כנסת בית אל לעולי הודו</name>
+	<OtherName type="str">בית אל עולי הו</OtherName>
+	<lat type="str">31.266367410729224</lat>
+	<lon type="str">34.76181839843871</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">108</Id>
+	<neighborho type="str">נווה מנחם</neighborho>
+	<street type="str">אהרונסון</street>
+	<HouseNumbe type="str">10</HouseNumbe>
+	<name type="str">מקווה- פנוי</name>
+	<OtherName type="str">בית אל עולי הו</OtherName>
+	<lat type="str">31.266367410729224</lat>
+	<lon type="str">34.76181839843871</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">109</Id>
+	<neighborho type="str">נווה מנחם</neighborho>
+	<street type="str">אלרואי</street>
+	<HouseNumbe type="str">1</HouseNumbe>
+	<name type="str">מקלט</name>
+	<OtherName type="str">יוסף חיים</OtherName>
+	<lat type="str">31.264439561491564</lat>
+	<lon type="str">34.764311491589325</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">131</Id>
+	<neighborho type="str">נווה מנחם</neighborho>
+	<street type="str">שיבא</street>
+	<HouseNumbe type="str">4</HouseNumbe>
+	<name type="str">בית כנסת  חוני המעגל - בנוי</name>
+	<OtherName type="str">חוני המעגל</OtherName>
+	<lat type="str">31.260683100016777</lat>
+	<lon type="str">34.75906664525626</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">167</Id>
+	<neighborho type="str">נווה מנחם</neighborho>
+	<street type="str">אבידוב</street>
+	<HouseNumbe type="str">9</HouseNumbe>
+	<name type="str">מקלט</name>
+	<OtherName type="str">חסדי דוד ומשה</OtherName>
+	<lat type="str">31.269811518513603</lat>
+	<lon type="str">34.770889259082125</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">209</Id>
+	<neighborho type="str">נווה מנחם</neighborho>
+	<street type="str">רודנסקי</street>
+	<HouseNumbe type="str">128</HouseNumbe>
+	<name type="str">מקלט</name>
+	<OtherName type="str"/>
+	<lat type="str">31.271164538802722</lat>
+	<lon type="str">34.767479029070365</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">6</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">סנהדרין</street>
+	<HouseNumbe type="str">130</HouseNumbe>
+	<name type="str">עמודים</name>
+	<OtherName type="str">שערי רחמים</OtherName>
+	<lat type="str">31.270215128835467</lat>
+	<lon type="str">34.78841395949156</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">8</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">אבטליון</street>
+	<HouseNumbe type="str">28</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str"/>
+	<lat type="str">31.272108497707976</lat>
+	<lon type="str">34.795741238730315</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">9</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">אבטליון</street>
+	<HouseNumbe type="str">28</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">תקומת ישראל</OtherName>
+	<lat type="str">31.272020837900463</lat>
+	<lon type="str">34.79603590948363</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">10</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">גבאי</street>
+	<HouseNumbe type="str">14</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">עולי בוכרה</OtherName>
+	<lat type="str">31.2717826198203</lat>
+	<lon type="str">34.79432728620396</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">11</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">גבאי</street>
+	<HouseNumbe type="str">1</HouseNumbe>
+	<name type="str">בית כנסת ברית שלום</name>
+	<OtherName type="str">ברית שלום</OtherName>
+	<lat type="str">31.271843059542768</lat>
+	<lon type="str">34.79574850460482</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">12</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">גבאי</street>
+	<HouseNumbe type="str">15</HouseNumbe>
+	<name type="str">בית כנסת אהל משה</name>
+	<OtherName type="str">אהל משה ומצלי</OtherName>
+	<lat type="str">31.271533511168254</lat>
+	<lon type="str">34.79467543821888</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">13</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">גבאי</street>
+	<HouseNumbe type="str">33</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">חללי צה"ל</OtherName>
+	<lat type="str">31.271033839354033</lat>
+	<lon type="str">34.79332288771994</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">15</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">המכתשים</street>
+	<HouseNumbe type="str">40</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">תפארת ישראל</OtherName>
+	<lat type="str">31.269471539664977</lat>
+	<lon type="str">34.79551736270583</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">18</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">סוכות</street>
+	<HouseNumbe type="str">8</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">אור מאיר חי</OtherName>
+	<lat type="str">31.26863088793404</lat>
+	<lon type="str">34.79652795692093</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">19</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">אברהם אבי</street>
+	<HouseNumbe type="str">48</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">שערי רחמים</OtherName>
+	<lat type="str">31.26845026252052</lat>
+	<lon type="str">34.793605205420164</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">20</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">כיכר רחבי</street>
+	<HouseNumbe type="str">2</HouseNumbe>
+	<name type="str">בית כנסת "מרדכי הצדיק"</name>
+	<OtherName type="str">מרדכי הצדיק</OtherName>
+	<lat type="str">31.268556065224963</lat>
+	<lon type="str">34.79675764451572</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">21</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">כיכר רחבי</street>
+	<HouseNumbe type="str">2</HouseNumbe>
+	<name type="str">מקלט</name>
+	<OtherName type="str">עזרא הסופר</OtherName>
+	<lat type="str">31.26831528671002</lat>
+	<lon type="str">34.79674189644236</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">22</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">המכתשים</street>
+	<HouseNumbe type="str">1</HouseNumbe>
+	<name type="str">דליה- גן ילדים לשעבר</name>
+	<OtherName type="str">אור אבנר</OtherName>
+	<lat type="str">31.26823154803775</lat>
+	<lon type="str">34.79462209520674</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">23</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">פארן</street>
+	<HouseNumbe type="str">7</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">הרב דוד כהן הס</OtherName>
+	<lat type="str">31.267451978222528</lat>
+	<lon type="str">34.794122382240836</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">24</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">פארן</street>
+	<HouseNumbe type="str">10</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">מגן דוד</OtherName>
+	<lat type="str">31.267203299625436</lat>
+	<lon type="str">34.794325076811575</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">25</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">יוטבתה</street>
+	<HouseNumbe type="str">3</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str"/>
+	<lat type="str">31.26712590906546</lat>
+	<lon type="str">34.795510831849136</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">26</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">אברהם אבי</street>
+	<HouseNumbe type="str">40</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str"/>
+	<lat type="str">31.26710122917735</lat>
+	<lon type="str">34.79374760988153</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">27</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">פארן</street>
+	<HouseNumbe type="str">10</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">אהבת ישראל</OtherName>
+	<lat type="str">31.26693176275636</lat>
+	<lon type="str">34.794200376823895</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">28</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">הנבטים</street>
+	<HouseNumbe type="str">8</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">הדיגת</OtherName>
+	<lat type="str">31.266364359420216</lat>
+	<lon type="str">34.796592259675876</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">29</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">הורקנוס</street>
+	<HouseNumbe type="str">39</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">בית יוסף</OtherName>
+	<lat type="str">31.266323579853715</lat>
+	<lon type="str">34.795144061878126</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">30</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">הנבטים</street>
+	<HouseNumbe type="str">2</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">מנחת יעקב</OtherName>
+	<lat type="str">31.265280202011056</lat>
+	<lon type="str">34.796105357073785</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">31</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">אברהם אבי</street>
+	<HouseNumbe type="str">28</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str"/>
+	<lat type="str">31.26533503988164</lat>
+	<lon type="str">34.79389698694874</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">32</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">הורקנוס</street>
+	<HouseNumbe type="str">17</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">ברכת כוהנים</OtherName>
+	<lat type="str">31.2653209293135</lat>
+	<lon type="str">34.79443743755805</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">33</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">הורקנוס</street>
+	<HouseNumbe type="str">21</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">ע"ש רבי חי טיי</OtherName>
+	<lat type="str">31.265327417325327</lat>
+	<lon type="str">34.79455357783969</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">37</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">רינגנבלום</street>
+	<HouseNumbe type="str">53</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">מחזיקי הדת</OtherName>
+	<lat type="str">31.268829346375142</lat>
+	<lon type="str">34.79854959814311</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">38</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">רגר</street>
+	<HouseNumbe type="str">140</HouseNumbe>
+	<name type="str">היכלי שלמה</name>
+	<OtherName type="str">היכל שלמה</OtherName>
+	<lat type="str">31.268102718952658</lat>
+	<lon type="str">34.79872791822369</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">42</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">סנהדרין</street>
+	<HouseNumbe type="str">80</HouseNumbe>
+	<name type="str">בית כנסת בית יצחק- שכונה ד'</name>
+	<OtherName type="str">שערי שלום</OtherName>
+	<lat type="str">31.270989724577028</lat>
+	<lon type="str">34.790744029372526</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">43</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">שפרינצק</street>
+	<HouseNumbe type="str">13</HouseNumbe>
+	<name type="str">בית כנסת ד' צפון</name>
+	<OtherName type="str">זכור לאברהם</OtherName>
+	<lat type="str">31.27070374149656</lat>
+	<lon type="str">34.79270024316784</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">44</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">הקנאים</street>
+	<HouseNumbe type="str">32</HouseNumbe>
+	<name type="str">מקלט</name>
+	<OtherName type="str"/>
+	<lat type="str">31.269142099974655</lat>
+	<lon type="str">34.79287254424204</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">45</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">רש"י</street>
+	<HouseNumbe type="str">118</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">עוסקי תורה</OtherName>
+	<lat type="str">31.268622834985912</lat>
+	<lon type="str">34.789204162411245</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">46</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">רש"י</street>
+	<HouseNumbe type="str">11</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">אהבת שלום</OtherName>
+	<lat type="str">31.268603155404076</lat>
+	<lon type="str">34.78883719176779</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">47</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">האיסיים</street>
+	<HouseNumbe type="str">20</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">מלאך רפאל</OtherName>
+	<lat type="str">31.267659092053865</lat>
+	<lon type="str">34.79182572254716</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">113</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">אליהו הנב</street>
+	<HouseNumbe type="str">21</HouseNumbe>
+	<name type="str">ציפורן</name>
+	<OtherName type="str"/>
+	<lat type="str">31.266653522676947</lat>
+	<lon type="str">34.79255974439777</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">114</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">אליהו הנב</street>
+	<HouseNumbe type="str">19</HouseNumbe>
+	<name type="str">בית כנסת רבי אליעזר- שכ' ד'</name>
+	<OtherName type="str">רבי אלעזר</OtherName>
+	<lat type="str">31.266540020696997</lat>
+	<lon type="str">34.79222177204962</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">115</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">דוד המלך</street>
+	<HouseNumbe type="str">8</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str"/>
+	<lat type="str">31.26450608356905</lat>
+	<lon type="str">34.79181196378833</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">116</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">אלעזר בן י</street>
+	<HouseNumbe type="str">31</HouseNumbe>
+	<name type="str">מקלט</name>
+	<OtherName type="str"/>
+	<lat type="str">31.262368791630266</lat>
+	<lon type="str">34.790454988065584</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">117</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">רבי עקיבא</street>
+	<HouseNumbe type="str">74</HouseNumbe>
+	<name type="str">בית כנסת</name>
+	<OtherName type="str"/>
+	<lat type="str">31.2618591761987</lat>
+	<lon type="str">34.79059204719086</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">118</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">בר גיורא</street>
+	<HouseNumbe type="str">18</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str"/>
+	<lat type="str">31.261337886580026</lat>
+	<lon type="str">34.791463770713136</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">119</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">בר גיורא</street>
+	<HouseNumbe type="str">9</HouseNumbe>
+	<name type="str">חרצית</name>
+	<OtherName type="str">אלי כהן</OtherName>
+	<lat type="str">31.260830626594338</lat>
+	<lon type="str">34.79301807549717</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">120</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">רבי טרפון</street>
+	<HouseNumbe type="str">6</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">שבט אחים</OtherName>
+	<lat type="str">31.259794700678437</lat>
+	<lon type="str">34.79328763491807</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">121</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">רבי עקיבא</street>
+	<HouseNumbe type="str">20</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">מעיינות</OtherName>
+	<lat type="str">31.259317249204905</lat>
+	<lon type="str">34.792923171510274</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">127</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">רבי עקיבא</street>
+	<HouseNumbe type="str">13</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">משה שלום</OtherName>
+	<lat type="str">31.259019073254827</lat>
+	<lon type="str">34.79258651682347</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">128</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">אבן עזרא</street>
+	<HouseNumbe type="str">32</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">מעיין חיים - ג</OtherName>
+	<lat type="str">31.270592635019923</lat>
+	<lon type="str">34.78526425891364</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">129</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">התלמוד</street>
+	<HouseNumbe type="str">62</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">אחדות ישראל</OtherName>
+	<lat type="str">31.26952498504416</lat>
+	<lon type="str">34.78529726273143</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">130</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">סנהדרין</street>
+	<HouseNumbe type="str">164</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">יד לאחים</OtherName>
+	<lat type="str">31.2686559920204</lat>
+	<lon type="str">34.78582003838188</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">154</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">בן מתתיהו</street>
+	<HouseNumbe type="str">2</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">בית אליהו</OtherName>
+	<lat type="str">31.266580733808667</lat>
+	<lon type="str">34.801145252018024</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">155</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">שמחה אסף</street>
+	<HouseNumbe type="str">33</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">אביר יעקב</OtherName>
+	<lat type="str">31.26579471753704</lat>
+	<lon type="str">34.802927438924655</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">156</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">רוסי</street>
+	<HouseNumbe type="str">5</HouseNumbe>
+	<name type="str">מקלט</name>
+	<OtherName type="str"/>
+	<lat type="str">31.264617195033765</lat>
+	<lon type="str">34.79504627354987</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">157</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">הורקנוס</street>
+	<HouseNumbe type="str">16</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str"/>
+	<lat type="str">31.26466654419242</lat>
+	<lon type="str">34.79524757927034</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">158</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">רוסי</street>
+	<HouseNumbe type="str">2</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">הישועה</OtherName>
+	<lat type="str">31.264172268763154</lat>
+	<lon type="str">34.79557147436459</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">159</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">אלכסנדר י</street>
+	<HouseNumbe type="str">16</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str"/>
+	<lat type="str">31.26379804757156</lat>
+	<lon type="str">34.796244584128324</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">160</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">אלכסנדר י</street>
+	<HouseNumbe type="str">22</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str"/>
+	<lat type="str">31.26385314268801</lat>
+	<lon type="str">34.79476349884104</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">161</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">אברהם אבי</street>
+	<HouseNumbe type="str">4</HouseNumbe>
+	<name type="str">בית כנסת אברהם אבינו- בנוי</name>
+	<OtherName type="str">קדושי אושביץ</OtherName>
+	<lat type="str">31.262858629010424</lat>
+	<lon type="str">34.79442047019368</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">162</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">יעקב אבינ</street>
+	<HouseNumbe type="str">14</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">אהבת תורה</OtherName>
+	<lat type="str">31.262127530680566</lat>
+	<lon type="str">34.79502787969498</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">163</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">שלמה המלך</street>
+	<HouseNumbe type="str">10</HouseNumbe>
+	<name type="str">מקלט</name>
+	<OtherName type="str"/>
+	<lat type="str">31.260423334693154</lat>
+	<lon type="str">34.79651867660335</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">164</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">הקניזי</street>
+	<HouseNumbe type="str">11</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">אהבה ואחווה</OtherName>
+	<lat type="str">31.26114547996064</lat>
+	<lon type="str">34.795650540493476</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">165</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">יצחק אבינ</street>
+	<HouseNumbe type="str">5</HouseNumbe>
+	<name type="str">מקלט</name>
+	<OtherName type="str"/>
+	<lat type="str">31.261107583675837</lat>
+	<lon type="str">34.795270076251974</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">208</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">שיפר</street>
+	<HouseNumbe type="str">14</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">בית יעקב</OtherName>
+	<lat type="str">31.270856559640734</lat>
+	<lon type="str">34.799909951865644</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">218</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">מרכז קליט</street>
+	<HouseNumbe type="str">0</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str"/>
+	<lat type="str">31.272706887263578</lat>
+	<lon type="str">34.785993495779735</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">219</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">מרכז קליט</street>
+	<HouseNumbe type="str">0</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str"/>
+	<lat type="str">31.27311503385242</lat>
+	<lon type="str">34.786203035388404</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">220</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">מרכז קליט</street>
+	<HouseNumbe type="str">0</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str"/>
+	<lat type="str">31.272697810425164</lat>
+	<lon type="str">34.78580984885591</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">221</Id>
+	<neighborho type="str">ד</neighborho>
+	<street type="str">מרכז קליט</street>
+	<HouseNumbe type="str">0</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">בית חולים פסי</OtherName>
+	<lat type="str">31.27261955520843</lat>
+	<lon type="str">34.78389625482536</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">149</Id>
+	<neighborho type="str">נווה זאב</neighborho>
+	<street type="str">בז</street>
+	<HouseNumbe type="str">26</HouseNumbe>
+	<name type="str">בית כנסת+ בית מדרש מקדש מלך-נווה זאב</name>
+	<OtherName type="str"/>
+	<lat type="str">31.230634535579608</lat>
+	<lon type="str">34.77178654980081</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">171</Id>
+	<neighborho type="str">נווה זאב</neighborho>
+	<street type="str">גרוסמן</street>
+	<HouseNumbe type="str">22</HouseNumbe>
+	<name type="str">בית כנסת מג' 302</name>
+	<OtherName type="str"/>
+	<lat type="str">31.236921655558373</lat>
+	<lon type="str">34.768135937838906</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">184</Id>
+	<neighborho type="str">נווה זאב</neighborho>
+	<street type="str">ניב</street>
+	<HouseNumbe type="str">2</HouseNumbe>
+	<name type="str">בית כנסת ציון ויהודה</name>
+	<OtherName type="str">מנחת יהודה</OtherName>
+	<lat type="str">31.23709773024089</lat>
+	<lon type="str">34.770261518636865</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">185</Id>
+	<neighborho type="str">נווה זאב</neighborho>
+	<street type="str">קיפניס</street>
+	<HouseNumbe type="str">1</HouseNumbe>
+	<name type="str">בית כנסת בני שלמה</name>
+	<OtherName type="str">בני שלמה</OtherName>
+	<lat type="str">31.238255332374024</lat>
+	<lon type="str">34.779909055600186</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">186</Id>
+	<neighborho type="str">נווה זאב</neighborho>
+	<street type="str">אשבל</street>
+	<HouseNumbe type="str">17</HouseNumbe>
+	<name type="str">בית כנסת מנחם ציון-ניצן חלק</name>
+	<OtherName type="str"/>
+	<lat type="str">31.24192644771647</lat>
+	<lon type="str">34.77534983321742</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">187</Id>
+	<neighborho type="str">נווה זאב</neighborho>
+	<street type="str">אביגדור ה</street>
+	<HouseNumbe type="str">10</HouseNumbe>
+	<name type="str">בית כנסת חסיתי בך</name>
+	<OtherName type="str"/>
+	<lat type="str">31.239351442490516</lat>
+	<lon type="str">34.7760281770788</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">205</Id>
+	<neighborho type="str">נווה זאב</neighborho>
+	<street type="str">מקור חיים</street>
+	<HouseNumbe type="str">3</HouseNumbe>
+	<name type="str">בית כנסת- פנוי- שכ' נווה זאב</name>
+	<OtherName type="str"/>
+	<lat type="str">31.238539622743875</lat>
+	<lon type="str">34.76448748137144</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">206</Id>
+	<neighborho type="str">נווה זאב</neighborho>
+	<street type="str">סוד השבוע</street>
+	<HouseNumbe type="str">2</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">חסד לאברהם</OtherName>
+	<lat type="str">31.23846185985871</lat>
+	<lon type="str">34.762520808782476</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">248</Id>
+	<neighborho type="str">נווה זאב</neighborho>
+	<street type="str">התורה הגו</street>
+	<HouseNumbe type="str">3</HouseNumbe>
+	<name type="str">בית כנסת נאות אברהם</name>
+	<OtherName type="str"/>
+	<lat type="str">31.235343250377742</lat>
+	<lon type="str">34.763036334621866</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">2</Id>
+	<neighborho type="str">נחל בקע</neighborho>
+	<street type="str">חזמה</street>
+	<HouseNumbe type="str">13</HouseNumbe>
+	<name type="str">מקלט</name>
+	<OtherName type="str"/>
+	<lat type="str">31.221435809394972</lat>
+	<lon type="str">34.775469957399096</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">207</Id>
+	<neighborho type="str">נחל בקע</neighborho>
+	<street type="str">צביה ויצח</street>
+	<HouseNumbe type="str">45</HouseNumbe>
+	<name type="str">מקלט</name>
+	<OtherName type="str"/>
+	<lat type="str">31.224510586813388</lat>
+	<lon type="str">34.78084702388794</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">188</Id>
+	<neighborho type="str">נווה נוי</neighborho>
+	<street type="str">שיזף</street>
+	<HouseNumbe type="str">2</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">בית אברהם</OtherName>
+	<lat type="str">31.232252020930922</lat>
+	<lon type="str">34.79330330659218</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">189</Id>
+	<neighborho type="str">נווה נוי</neighborho>
+	<street type="str">שיזף</street>
+	<HouseNumbe type="str">1</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">מועצה דתית</OtherName>
+	<lat type="str">31.231926220112964</lat>
+	<lon type="str">34.7933381845365</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">190</Id>
+	<neighborho type="str">נווה נוי</neighborho>
+	<street type="str">יסמין</street>
+	<HouseNumbe type="str">11</HouseNumbe>
+	<name type="str">בית כנסת לעולי איראן</name>
+	<OtherName type="str"/>
+	<lat type="str">31.231363699575105</lat>
+	<lon type="str">34.79352726941749</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">247</Id>
+	<neighborho type="str">נווה נוי</neighborho>
+	<street type="str">אטד</street>
+	<HouseNumbe type="str">56</HouseNumbe>
+	<name type="str">בית כנסת שבת אחים- נווה נוי</name>
+	<OtherName type="str">שבת אחים</OtherName>
+	<lat type="str">31.22980409036488</lat>
+	<lon type="str">34.785800590612816</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">255</Id>
+	<neighborho type="str">נווה נוי</neighborho>
+	<street type="str">אפרסמון</street>
+	<HouseNumbe type="str">11</HouseNumbe>
+	<name type="str">בית כנסת-מרדכי היהודי-נוה נוי</name>
+	<OtherName type="str"/>
+	<lat type="str">31.23081953620229</lat>
+	<lon type="str">34.78496665516628</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">229</Id>
+	<neighborho type="str">עיר עתיקה</neighborho>
+	<street type="str">יאיר</street>
+	<HouseNumbe type="str">10</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">בית יוסף</OtherName>
+	<lat type="str">31.24010211689974</lat>
+	<lon type="str">34.792768874648765</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">230</Id>
+	<neighborho type="str">עיר עתיקה</neighborho>
+	<street type="str">גרשון</street>
+	<HouseNumbe type="str">37</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str"/>
+	<lat type="str">31.241970705303267</lat>
+	<lon type="str">34.79075208457739</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">231</Id>
+	<neighborho type="str">עיר עתיקה</neighborho>
+	<street type="str">האבות</street>
+	<HouseNumbe type="str">59</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str"> מעיין</OtherName>
+	<lat type="str">31.239742594772007</lat>
+	<lon type="str">34.78613040731948</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">232</Id>
+	<neighborho type="str">עיר עתיקה</neighborho>
+	<street type="str">האבות</street>
+	<HouseNumbe type="str">78</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str"/>
+	<lat type="str">31.24077731413741</lat>
+	<lon type="str">34.785495933654424</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">233</Id>
+	<neighborho type="str">עיר עתיקה</neighborho>
+	<street type="str">האבות</street>
+	<HouseNumbe type="str">78</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str"/>
+	<lat type="str">31.240835919864953</lat>
+	<lon type="str">34.78555127423197</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">234</Id>
+	<neighborho type="str">עיר עתיקה</neighborho>
+	<street type="str">האבות</street>
+	<HouseNumbe type="str">80</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str"/>
+	<lat type="str">31.240799876336254</lat>
+	<lon type="str">34.785342078986005</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">235</Id>
+	<neighborho type="str">עיר עתיקה</neighborho>
+	<street type="str">ההסתדרות</street>
+	<HouseNumbe type="str">37</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">הפועל המזרחי</OtherName>
+	<lat type="str">31.239661730983702</lat>
+	<lon type="str">34.78877477390848</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">236</Id>
+	<neighborho type="str">עיר עתיקה</neighborho>
+	<street type="str">החלוץ</street>
+	<HouseNumbe type="str">130</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">לגריבה</OtherName>
+	<lat type="str">31.242049040147176</lat>
+	<lon type="str">34.79250287621179</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">237</Id>
+	<neighborho type="str">עיר עתיקה</neighborho>
+	<street type="str">החלוץ</street>
+	<HouseNumbe type="str">8</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str"/>
+	<lat type="str">31.23631161216125</lat>
+	<lon type="str">34.7870002108595</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">238</Id>
+	<neighborho type="str">עיר עתיקה</neighborho>
+	<street type="str">גרשון</street>
+	<HouseNumbe type="str">43</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str"/>
+	<lat type="str">31.242243617878245</lat>
+	<lon type="str">34.79007460312159</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">239</Id>
+	<neighborho type="str">עיר עתיקה</neighborho>
+	<street type="str">האבות</street>
+	<HouseNumbe type="str">69</HouseNumbe>
+	<name type="str">בית הכנסת המרכזי</name>
+	<OtherName type="str"/>
+	<lat type="str">31.240457530324356</lat>
+	<lon type="str">34.78539888594275</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">240</Id>
+	<neighborho type="str">עיר עתיקה</neighborho>
+	<street type="str">האבות</street>
+	<HouseNumbe type="str">67</HouseNumbe>
+	<name type="str">אורח חיים</name>
+	<OtherName type="str">אורח חיים</OtherName>
+	<lat type="str">31.24027691656108</lat>
+	<lon type="str">34.78564420193791</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">241</Id>
+	<neighborho type="str">עיר עתיקה</neighborho>
+	<street type="str">הדסה</street>
+	<HouseNumbe type="str">37</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">סוכת שלום</OtherName>
+	<lat type="str">31.240007761712185</lat>
+	<lon type="str">34.79112639325176</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">242</Id>
+	<neighborho type="str">עיר עתיקה</neighborho>
+	<street type="str">נגבה</street>
+	<HouseNumbe type="str">23</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str"/>
+	<lat type="str">31.2396589334682</lat>
+	<lon type="str">34.78527742102919</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">243</Id>
+	<neighborho type="str">עיר עתיקה</neighborho>
+	<street type="str">סמילנסקי</street>
+	<HouseNumbe type="str">27</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">עולי תורכיה</OtherName>
+	<lat type="str">31.237266987765246</lat>
+	<lon type="str">34.7873782091234</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">244</Id>
+	<neighborho type="str">עיר עתיקה</neighborho>
+	<street type="str">לוי</street>
+	<HouseNumbe type="str">1</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str"/>
+	<lat type="str">31.23696617064325</lat>
+	<lon type="str">34.78146672004447</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">245</Id>
+	<neighborho type="str">עיר עתיקה</neighborho>
+	<street type="str">ההגנה</street>
+	<HouseNumbe type="str">10</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">חברון</OtherName>
+	<lat type="str">31.237120640426685</lat>
+	<lon type="str">34.78451036962362</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">246</Id>
+	<neighborho type="str">עיר עתיקה</neighborho>
+	<street type="str">רמב"ם</street>
+	<HouseNumbe type="str">15</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">בית אפרים</OtherName>
+	<lat type="str">31.241712950546894</lat>
+	<lon type="str">34.79244297516271</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">3</Id>
+	<neighborho type="str">מחנה נתן</neighborho>
+	<street type="str"/>
+	<HouseNumbe type="str">0</HouseNumbe>
+	<name type="str"/>
+	<OtherName type="str">מחנה נתן</OtherName>
+	<lat type="str">31.22490535770964</lat>
+	<lon type="str">34.79741046965784</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">258</Id>
+	<neighborho type="str">רמות הרכס</neighborho>
+	<street type="str">נתן רוטנש</street>
+	<HouseNumbe type="str">3</HouseNumbe>
+	<name type="str">יגדיל תורה הקצאה</name>
+	<OtherName type="str"/>
+	<lat type="str">31.280363645400815</lat>
+	<lon type="str">34.797141897828155</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">0</Id>
+	<neighborho type="str">רמות הרכס</neighborho>
+	<street type="str">רחבעם זאב</street>
+	<HouseNumbe type="str">4</HouseNumbe>
+	<name type="str">חב"ד בהליך</name>
+	<OtherName type="str"/>
+	<lat type="str">31.28314068744486</lat>
+	<lon type="str">34.80718994973963</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">0</Id>
+	<neighborho type="str">רמות</neighborho>
+	<street type="str">בלוך רודו</street>
+	<HouseNumbe type="str">45</HouseNumbe>
+	<name type="str">מקלט</name>
+	<OtherName type="str"/>
+	<lat type="str">31.273689699150392</lat>
+	<lon type="str">34.806969611723936</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">0</Id>
+	<neighborho type="str">רמות</neighborho>
+	<street type="str">ילין דוד</street>
+	<HouseNumbe type="str">43</HouseNumbe>
+	<name type="str">קול ברמה מקלט</name>
+	<OtherName type="str"/>
+	<lat type="str">31.270964444064695</lat>
+	<lon type="str">34.80617300213324</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">0</Id>
+	<neighborho type="str">רמות הרכס</neighborho>
+	<street type="str">גרינפלד</street>
+	<HouseNumbe type="str"/>
+	<name type="str">האר"י הקדוש</name>
+	<OtherName type="str"/>
+	<lat type="str">31.281812342370927</lat>
+	<lon type="str">34.79986445070895</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">0</Id>
+	<neighborho type="str">רמות הרכס</neighborho>
+	<street type="str">אשכולית</street>
+	<HouseNumbe type="str"/>
+	<name type="str">שלום יעקב</name>
+	<OtherName type="str">שלום יעקב</OtherName>
+	<lat type="str">31.287507523363416</lat>
+	<lon type="str">34.80235896034485</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">0</Id>
+	<neighborho type="str">ב</neighborho>
+	<street type="str">שטרוק</street>
+	<HouseNumbe type="str">26</HouseNumbe>
+	<name type="str">שערי ניסים בהליך</name>
+	<OtherName type="str"/>
+	<lat type="str">inf</lat>
+	<lon type="str">inf</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">0</Id>
+	<neighborho type="str">נווה זאב</neighborho>
+	<street type="str"/>
+	<HouseNumbe type="str"/>
+	<name type="str">עטרת מסעוד</name>
+	<OtherName type="str"/>
+	<lat type="str">31.2329827504091</lat>
+	<lon type="str">34.7719212462929</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">0</Id>
+	<neighborho type="str">נווה זאב</neighborho>
+	<street type="str"/>
+	<HouseNumbe type="str"/>
+	<name type="str"/>
+	<OtherName type="str"/>
+	<lat type="str">31.236569599156304</lat>
+	<lon type="str">34.76603435506432</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">0</Id>
+	<neighborho type="str">כלניות</neighborho>
+	<street type="str">מארי קירי</street>
+	<HouseNumbe type="str"/>
+	<name type="str"/>
+	<OtherName type="str"/>
+	<lat type="str">31.267121139618176</lat>
+	<lon type="str">34.74984997970325</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">0</Id>
+	<neighborho type="str">נווה זאב</neighborho>
+	<street type="str">אפרים לרו</street>
+	<HouseNumbe type="str">116</HouseNumbe>
+	<name type="str">ממזרח שמש</name>
+	<OtherName type="str">ממזרח שמש</OtherName>
+	<lat type="str">31.23151581330303</lat>
+	<lon type="str">34.765305784271675</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">0</Id>
+	<neighborho type="str">הפארק</neighborho>
+	<street type="str">נחל דליות</street>
+	<HouseNumbe type="str"/>
+	<name type="str"/>
+	<OtherName type="str"/>
+	<lat type="str">31.22979287143546</lat>
+	<lon type="str">34.81646262157726</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">0</Id>
+	<neighborho type="str">סיגליות</neighborho>
+	<street type="str">מרווה</street>
+	<HouseNumbe type="str">16</HouseNumbe>
+	<name type="str">סיגליות</name>
+	<OtherName type="str"/>
+	<lat type="str">31.258573721811345</lat>
+	<lon type="str">34.753146422614584</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">0</Id>
+	<neighborho type="str">הפארק</neighborho>
+	<street type="str">נחל חבר</street>
+	<HouseNumbe type="str">6</HouseNumbe>
+	<name type="str">בית כנסת שכונת הפארק</name>
+	<OtherName type="str"/>
+	<lat type="str">31.228663655277312</lat>
+	<lon type="str">34.818591362163964</lon>
+</item>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+	<Id type="str">0</Id>
+	<neighborho type="str">סיגליות</neighborho>
+	<street type="str"/>
+	<HouseNumbe type="str"/>
+	<name type="str">סיגליות</name>
+	<OtherName type="str"/>
+	<lat type="str">31.259374200666024</lat>
+	<lon type="str">34.75399344890845</lon>
+</item>
+
+</root>

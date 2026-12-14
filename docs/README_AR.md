@@ -7,161 +7,101 @@
 JSON_XML_Collection  
 **المؤلف(ون):**  
 زئيف فرايمان (Zeev Fraiman)  
-**التاريخ:**  
-مايو 2024  
+**آخر تحديث:**  
+ديسمبر 2026  
 **اللغة:**  
-Java  
+Java 11  
 **بيئة التطوير:**  
 Android Studio  
-**إصدار أندرويد (minSdk / targetSdk):**  
-26 / 33  
+**إصدار أندرويد (minSdk / compileSdk / targetSdk):**  
+26 / 37 / 37  
 
 ---
 
 ## 🎯 هدف المشروع
 *   **ما المشكلة التي يحلها التطبيق؟**  
-    يوضح طرقًا مختلفة لجلب وتحليل (Parsing) وعرض البيانات عن بُعد بتنسيقات JSON و XML داخل بيئة أندرويد.
+    يوضح طرقًا عملية لجلب وقراءة وتنظيف وتحليل (Parsing) وعرض البيانات **عبر الشبكة** و**محليًا دون اتصال (`res/raw`)** بتنسيقات **JSON و XML و GeoJSON** على نظام أندرويد.
 *   **لماذا هذه المهمة مهمة؟**  
-    تعد الشبكات وتحليل البيانات من المهارات الأساسية لأي مطور أندرويد. يساعد توفير أمثلة تنفيذ متعددة (AsyncTask, Threads, Executors) في فهم تطور المعالجة في الخلفية في أندرويد.
+    يتطلب التعامل مع واجهات برمجة التطبيقات الحقيقية وملفات البيانات البلدية الكبيرة تنفيذًا غير حاجب في الخلفية (`ExecutorService`)، وقراءة متدفقة موفرة للذاكرة (`JsonReader`)، ومعالجة التصدير غير القياسي (ترويسات XML مكررة وقيم `Infinity` غير محاطة بعلامات اقتباس)، وواجهات تفاعلية حديثة.
 *   **الجمهور المستهدف:**  
-    طلاب تطوير أندرويد والمطورون الذين يبحثون عن مراجع لتنفيذ تحليل البيانات.
+    طلاب تطوير أندرويد والمطورون الباحثون عن أمثلة مرجعية واضحة بلغة Java لتحليل JSON و XML و GeoJSON.
 
 ---
 
 ## 📌 متطلبات التطبيق
 ### المتطلبات الوظيفية
-*   جلب بيانات المطارات من JSON API.
-*   جلب بيانات أعضاء البرلمان الأوروبي من XML API.
-*   عرض البيانات في ListViews.
-*   توضيح تحليل JSON داخل Fragment.
-*   توضيح استخدام `ExecutorService` للمهام الخلفية.
+*   **المطارات (JSON عن بُعد):** جلب بيانات المطارات من `api.travelpayouts.com`، عرضها في `ListView`، نافذة تفاصيل وفتح الموقع في تطبيق الخرائط.
+*   **أعضاء البرلمان الأوروبي (XML عن بُعد):** جلب قائمة XML مع ترويسة `Accept: application/xml`، التحليل باستخدام `XmlPullParser` وفتح الملف الشخصي الرسمي عبر Chrome Custom Tabs.
+*   **فئات الفيزياء داخل Fragment (JSON عن بُعد):** تحميل `categories.json` داخل `JSON_Fragment`، عرض الوصف والترجمة الألمانية، ولوحة قابلة للطي لعرض نص JSON الخام.
+*   **الثوابت الفيزيائية (JSON عن بُعد):** تحليل `constants.json` عبر `ExecutorService` مع محول مخصص (`ViewHolder`) يدعم الرموز السفلية والعلوية بـ HTML (`c₀`, `Gₙ`).
+*   **خريطة بئر السبع دون اتصال (JSON محلي كبير):** قراءة متدفقة لملفي `res/raw/roads.json` (129,098 نقطة) و`res/raw/trees.json` (59,571 نقطة) عبر `JsonReader`، خريطة GIS ثنائية الأبعاد (`CityMapView`) مع التكبير والسحب وتصفية الأحياء والبحث الحي مع التظليل والتركيز التلقائي ومعرفة أقرب شجرة بالضغط المطول.
+*   **الكنس في بئر السبع (JSON / XML / GeoJSON محليًا):** التبديل المباشر بين ثلاثة محللات لنفس الـ 270 سجلًا (`JSONArray` و`XmlPullParser` مع تنظيف الترويسات المكررة و`JsonReader.setLenient(true)` لـ GeoJSON)، تصفية فورية للقائمة، ولوحة سفلية (`BottomSheetDialog`) تُغلق بالنقر عليها وتعرض التفاصيل وخريطة مصغرة دون اتصال (`SynagogueMiniMapView`) وزرًا لفتح Google Maps.
+
 ### المتطلبات غير الوظيفية
-*   **الأداء:** يجب ألا تحجب المهام الخلفية خيط واجهة المستخدم (UI thread).
-*   **سهولة الاستخدام:** تنقل بسيط من القائمة الرئيسية.
-*   **الموثوقية:** معالجة الاستثناءات الأساسية للشبكة.
+*   **الأداء:** جميع عمليات الشبكة وتحليل الملفات الكبيرة تتم في الخلفية عبر `ExecutorService`، وتُخزن بيانات الخرائط في مصفوفات بدائية (`float[]`, `short[]`) مع تخزين مؤقت في `Bitmap`.
+*   **سلامة دورة الحياة:** التحقق من `!isFinishing() && !isDestroyed()` و`Fragment.isAdded()` وتحرير الموارد في `onDestroy()`.
+*   **الموثوقية:** مهلات HTTP محددة (`15 ثانية`)، تصفية الإحداثيات غير المنتهية (`inf` / `Infinity`)، وبدائل آمنة عند غياب التطبيقات الخارجية.
 
 ---
 
 ## 🧠 الهيكل العام
 *   **النهج المختار:**  
-    محورية النشاط (Activity-Centric / MVC التقليدي)
-*   **لماذا تم اختيار هذا النهج؟**  
-    المشروع تعليمي ويركز على تطبيقات تقنية محددة بدلاً من منطق العمل المعقد، مما يجعل هياكل Activity/Fragment البسيطة أكثر قابلية للقراءة للتوضيح.
-*   **مكونات النظام الأساسية:**  
-    *   `MainActivity`: مركز التنقل.
-    *   `AirportsJSON`: تحليل JSON باستخدام `AsyncTask`.
-    *   `EU_parlament_members`: تحليل XML باستخدام `Thread`.
-    *   `ExecutorExample`: معالجة حديثة للمهام الخلفية باستخدام `ExecutorService`.
-    *   `JSON_Fragment`: استخدام الأجزاء (Fragments) لواجهة مستخدم نمطية.
+    Activity-Centric MVC مع محللات مستقلة ومكونات عرض مخصصة (`Custom View`).
+*   **مكونات النظام الأساسية (16 فئة):**
+    *   **التنقل:** `MainActivity`
+    *   **الشاشة 1 (JSON عن بُعد):** `AirportsJSON`, `Airport`
+    *   **الشاشة 2 (XML عن بُعد):** `EU_parlament_members`, `Member`
+    *   **الشاشة 3 (JSON داخل Fragment):** `JSON_in_fragment`, `JSON_Fragment`, `PhysicsCategory`
+    *   **الشاشة 4 (`ExecutorService` + `ViewHolder`):** `ExecutorExample`, `PhysicsConstant`
+    *   **الشاشة 5 (خريطة GIS دون اتصال):** `CityMapActivity`, `CityMapView`
+    *   **الشاشة 6 (JSON / XML / GeoJSON + BottomSheet):** `SynagoguesActivity`, `Synagogue`, `SynagogueParsers`, `SynagogueMiniMapView`
 
 ---
 
 ## 🧩 مخطط UML
-**تفاعل الفئات:**  
-`[MainActivity]` –> `[AirportsJSON]` / `[EU_parlament_members]` / `[JSON_in_fragment]` / `[ExecutorExample]`  
-`[JSON_in_fragment]` –> `[JSON_Fragment]`  
-`[AirportsJSON]` –> `[Airport (Model)]`  
-`[EU_parlament_members]` –> `[Member (Model)]`
+```text
+[MainActivity]
+ ├──> [AirportsJSON] ─────────> [Airport]
+ ├──> [EU_parlament_members] ─> [Member] + Chrome Custom Tabs
+ ├──> [JSON_in_fragment] ─────> [JSON_Fragment] ──> [PhysicsCategory]
+ ├──> [ExecutorExample] ──────> [PhysicsConstant]
+ ├──> [CityMapActivity] ──────> [CityMapView] (res/raw/roads.json, trees.json)
+ └──> [SynagoguesActivity] ───> [SynagogueParsers] ──> [Synagogue]
+                          └───> [SynagogueMiniMapView] (BottomSheetDialog + roads.json)
+```
 
 ---
 
 ## 🧩 وصف تفصيلي للفئات
-### 📌 الفئة: MainActivity
-*   **الدور:** نقطة الدخول وقائمة التنقل.
-*   **المسؤولية:** إنشاء قائمة ديناميكية للوصول إلى أمثلة مختلفة.
-*   **الطرق الرئيسية:**
-    *   `onCreate()`: إعداد التخطيط.
-    *   `initComponents()`: إنشاء الأزرار برمجياً بناءً على قائمة الفئات.
-*   **التفاعل:** يطلق جميع أنشطة العرض الأخرى.
-
-### 📌 الفئة: AirportsJSON
-*   **الدور:** يوضح استخدام `AsyncTask`.
-*   **المسؤولية:** تنزيل وتحليل بيانات المطارات.
-*   **الطرق الرئيسية:**
-    *   `fromNet (AsyncTask)`: يتعامل مع التنزيل في الخلفية وتحديثات واجهة المستخدم.
+يتوفر التوثيق التفصيلي لجميع الفئات الـ 16 في [`docs_classes/ar/`](../docs_classes/ar/):
+*   [`MainActivity`](../docs_classes/ar/MainActivity.md) — القائمة الرئيسية الديناميكية للشاشات الـ 6.
+*   [`AirportsJSON`](../docs_classes/ar/AirportsJSON.md) و[`Airport`](../docs_classes/ar/Airport.md) — جلب JSON عبر `ExecutorService` مع نافذة التفاصيل وفتح الخريطة.
+*   [`EU_parlament_members`](../docs_classes/ar/EU_parlament_members.md) و[`Member`](../docs_classes/ar/Member.md) — تحليل XML عبر `XmlPullParser` وفتح الملفات الشخصية في Chrome Custom Tabs.
+*   [`JSON_in_fragment`](../docs_classes/ar/JSON_in_fragment.md) و[`JSON_Fragment`](../docs_classes/ar/JSON_Fragment.md) و[`PhysicsCategory`](../docs_classes/ar/PhysicsCategory.md) — تحليل JSON داخل Fragment مع لوحة JSON الخام.
+*   [`ExecutorExample`](../docs_classes/ar/ExecutorExample.md) و[`PhysicsConstant`](../docs_classes/ar/PhysicsConstant.md) — محمل ثوابت الفيزياء مع محول `ViewHolder` وتنسيق HTML.
+*   [`CityMapActivity`](../docs_classes/ar/CityMapActivity.md) و[`CityMapView`](../docs_classes/ar/CityMapView.md) — قراءة `JsonReader` المتدفقة وخريطة GIS التفاعلية لبئر السبع مع البحث والتظليل.
+*   [`SynagoguesActivity`](../docs_classes/ar/SynagoguesActivity.md) و[`Synagogue`](../docs_classes/ar/Synagogue.md) و[`SynagogueParsers`](../docs_classes/ar/SynagogueParsers.md) و[`SynagogueMiniMapView`](../docs_classes/ar/SynagogueMiniMapView.md) — مقارنة ثلاثة محللات (JSON / XML / GeoJSON) ولوحة سفلية بخريطة مصغرة دون اتصال.
 
 ---
 
-## 🔄 سير عمل التطبيق
-1.  يفتح المستخدم `MainActivity`.
-2.  يختار المستخدم طريقة التحليل (مثلاً "AirportsJSON").
-3.  يبدأ التطبيق مهمة خلفية (Thread/AsyncTask/Executor).
-4.  يتم جلب البيانات من عنوان URL بعيد.
-5.  يتم تحليل البيانات إلى كائنات النموذج (Model).
-6.  يتم تحديث واجهة المستخدم باستخدام `ListView`.
-
----
-
-## 🎨 تحليل UI/UX
-*   **لماذا تم تصميم الواجهة بهذه الطريقة:**  
-    التركيز على الفائدة والوضوح. يضمن إنشاء الأزرار الديناميكي سهولة إضافة أمثلة جديدة.
-*   **المبادئ المستخدمة:**
-    *   **البساطة:** تصميم بسيط للتركيز على منطق الكود.
-    *   **المنطق:** نشاط واحد لكل مفهوم.
-*   **التحسينات:** تنفيذ RecyclerView بدلاً من ListView لأداء أفضل.
-
----
-
-## ⚙️ العمل مع الخيوط (Threading)
-*   **التقنيات المستخدمة:**
-    *   `Thread`
-    *   `AsyncTask`
-    *   `ExecutorService`
-*   **لماذا تم اختيارها:** لتوفير نظرة مقارنة على نماذج الخيوط المختلفة في أندرويد.
-*   **منع المشاكل:**
-    *   **ANR:** استخدام خيوط الخلفية لعمليات الشبكة.
-    *   **تسرب الذاكرة:** استخدام أساسي، يمكن تحسينه باستخدام مكونات Lifecycle-aware.
-
----
-
-## 💾 إدارة البيانات
-*   **التخزين:** يتم الاحتفاظ بالبيانات في الذاكرة (`ArrayList`).
-*   **السبب:** التخزين الدائم ليس الهدف الأساسي لهذا العرض؛ التركيز هو الجلب المباشر.
-*   **الصحة:** مضمونة من خلال التحقق من صحة محلل JSON/XML.
-
----
-
-## 🌐 العمل مع الشبكة
-*   **التنفيذ:** يستخدم `HttpURLConnection` و `URL.openStream()`.
-*   **معالجة الأخطاء:** كتل Try-catch لـ `IOException` و `MalformedURLException`.
-
----
-
-## 🔐 الأمان
-*   **البيانات الحساسة:** لا يوجد.
-*   **الحماية:** استخدام HTTPS لطلبات الشبكة.
-
----
-
-## 🧪 الاختبار
-*   **اختبارات الوحدة (Unit Tests):** هيكل JUnit الأساسي متاح في المشروع.
-*   **اختبارات واجهة المستخدم (UI Tests):** إعداد Espresso مدرج.
-
----
-
-## 🐞 معالجة الأخطاء
-*   **الأخطاء المتوقعة:** مهلة الشبكة، أخطاء التحليل، عناوين URL غير صالحة.
-*   **الاستجابة:** رسائل Toast وتسجيل Logcat.
+## ⚙️ الخيوط والبيانات والاختبارات
+*   **الخيوط:** `ExecutorService` مع `Handler(Looper.getMainLooper())` بدلاً من `AsyncTask` و`Thread.join()`.
+*   **الملفات المحلية (`res/raw`):** `roads.json`, `trees.json`, `synagogues1.json`, `synagogues2.xml`, `synagogues3.geojson`.
+*   **الاختبارات:** اختبارات وحدة (`SynagogueUnitTest`) واختبار على الجهاز (`SynagogueParsersInstrumentedTest`) للتحقق من تطابق الـ 270 سجلًا عبر التنسيقات الثلاثة.
 
 ---
 
 ## 📊 التقييم الذاتي للمشروع
 | المعيار | التقييم (1–10) |
 | :--- | :--- |
-| الهندسة المعمارية | 7 |
-| الكود | 8 |
-| UI/UX | 6 |
-| الموثوقية | 7 |
-| **المستوى العام** | **7.5** |
-
----
-
-## 🏁 الخلاصة
-*   **النجاحات:** دمج تقنيات تحليل متعددة بنجاح في مشروع واحد.
-*   **التحديات:** مزامنة خيوط الخلفية مع واجهة المستخدم.
-*   **المهارات المكتسبة:** تحليل XML/JSON، العمل مع الخيوط، العمل مع الأجزاء (Fragments).
+| الهندسة المعمارية | 9 |
+| الكود والخيوط | 9.5 |
+| واجهة المستخدم والتصور | 9 |
+| الموثوقية والاختبارات | 9 |
+| **المستوى العام** | **9.1** |
 
 ---
 
 ## 📎 الملاحق
 *   [كود المصدر](../app/src/main/java/zeev/fraiman/json_xml_collection/)
+*   [توثيق الفئات (AR)](../docs_classes/ar/)

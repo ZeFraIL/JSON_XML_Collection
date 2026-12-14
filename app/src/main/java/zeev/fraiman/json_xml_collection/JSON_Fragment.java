@@ -1,17 +1,25 @@
 package zeev.fraiman.json_xml_collection;
 
-import android.os.AsyncTask;
+import android.content.Context;
 import android.os.Bundle;
-
-import androidx.fragment.app.Fragment;
-
+import android.os.Handler;
+import android.os.Looper;
+import android.util.Log;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.ArrayAdapter;
+import android.widget.Button;
 import android.widget.ListView;
+import android.widget.ProgressBar;
+import android.widget.ScrollView;
 import android.widget.TextView;
 import android.widget.Toast;
+
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+import androidx.appcompat.app.AlertDialog;
+import androidx.fragment.app.Fragment;
 
 import org.json.JSONArray;
 import org.json.JSONException;
@@ -19,110 +27,182 @@ import org.json.JSONObject;
 
 import java.io.BufferedReader;
 import java.io.IOException;
-import java.io.InputStream;
 import java.io.InputStreamReader;
 import java.net.HttpURLConnection;
-import java.net.MalformedURLException;
 import java.net.URL;
+import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
+import java.util.List;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
 
 public class JSON_Fragment extends Fragment {
 
-    ListView lvAirports;
-    ArrayList<Airport> airports;
-    ArrayList<String> info;
-    ArrayAdapter<String> adapter;
-    String info_url;
-    String all="", temp;
-    Airport airport;
-    TextView tvAirports;
+    private static final String TAG = "JSON_Fragment";
+    private static final String INFO_URL = "https://raw.githubusercontent.com/Phylator/data/master/categories.json";
+    private static final int TIMEOUT_MS = 15_000;
 
+    private TextView tvRawJson;
+    private ScrollView svRawJson;
+    private ListView lvCategories;
+    private ProgressBar pbFragment;
+    private Button bToggleJson;
+    private ExecutorService executor;
+    private Handler mainHandler;
+    private boolean isRawJsonVisible = false;
+
+    @Nullable
     @Override
-    public View onCreateView(LayoutInflater inflater, ViewGroup container,
-                             Bundle savedInstanceState) {
-        // Inflate the layout for this fragment
+    public View onCreateView(@NonNull LayoutInflater inflater, @Nullable ViewGroup container,
+                             @Nullable Bundle savedInstanceState) {
         View view = inflater.inflate(R.layout.fragment_j_s_o_n_, container, false);
-        tvAirports = view.findViewById(R.id.tvAirports);
-        lvAirports = view.findViewById(R.id.lvAirports);
-        airports = new ArrayList<>();
-        info = new ArrayList<>();
-        //info_url = "https://api.travelpayouts.com/data/airports.json";
-        //info_url = "http://data.gov.il/dataset/synagogues-br7/synagogues.json";
-        info_url = "https://raw.githubusercontent.com/Phylator/data/master/categories.json";
-        new fromNet().execute(info_url);
+        tvRawJson = view.findViewById(R.id.tvAirports);
+        svRawJson = view.findViewById(R.id.svRawJson);
+        lvCategories = view.findViewById(R.id.lvAirports);
+        pbFragment = view.findViewById(R.id.pbFragment);
+        bToggleJson = view.findViewById(R.id.bToggleJson);
+        executor = Executors.newSingleThreadExecutor();
+        mainHandler = new Handler(Looper.getMainLooper());
+
+        bToggleJson.setOnClickListener(v -> toggleRawJson());
+        lvCategories.setOnItemClickListener((parent, itemView, position, id) -> {
+            Object item = parent.getItemAtPosition(position);
+            if (item instanceof PhysicsCategory) {
+                showCategoryDialog((PhysicsCategory) item);
+            }
+        });
+
+        loadData();
         return view;
     }
 
-    class fromNet extends AsyncTask<String, Void, String> {
+    private void toggleRawJson() {
+        isRawJsonVisible = !isRawJsonVisible;
+        svRawJson.setVisibility(isRawJsonVisible ? View.VISIBLE : View.GONE);
+        bToggleJson.setText(isRawJsonVisible ? R.string.btn_hide_raw_json : R.string.btn_show_raw_json);
+    }
 
-        String all="", temp;
-        int n=0;
-
-        @Override
-        protected void onPreExecute() {
-            super.onPreExecute();
+    private void showCategoryDialog(PhysicsCategory category) {
+        Context ctx = getContext();
+        if (!isAdded() || ctx == null) {
+            return;
         }
+        String description = category.getDescription().isEmpty()
+                ? getString(R.string.airport_unknown_value)
+                : category.getDescription();
+        String germanName = category.getGermanName().isEmpty()
+                ? getString(R.string.airport_unknown_value)
+                : category.getGermanName();
+        String germanDesc = category.getGermanDescription().isEmpty()
+                ? getString(R.string.airport_unknown_value)
+                : category.getGermanDescription();
 
-        @Override
-        protected String doInBackground(String... params) {
+        new AlertDialog.Builder(ctx)
+                .setTitle(category.getName())
+                .setMessage(getString(R.string.category_details_message, description, germanName, germanDesc))
+                .setPositiveButton(R.string.btn_close, null)
+                .show();
+    }
+
+    private void loadData() {
+        pbFragment.setVisibility(View.VISIBLE);
+        bToggleJson.setEnabled(false);
+
+        executor.execute(() -> {
             try {
-                URL url = new URL(params[0]);
-                HttpURLConnection connection= (HttpURLConnection) url.openConnection();
-                connection.connect();
-                InputStream is;
-                int status=connection.getResponseCode();
-                if (status==HttpURLConnection.HTTP_OK)  {
-                    is=connection.getInputStream();
-                    InputStreamReader isr=new InputStreamReader(is);
-                    BufferedReader br=new BufferedReader(isr);
-                    while ((temp=br.readLine())!=null) {
-                        n++;
-                        all += temp + "\n";
+                String jsonResponse = fetchUrlContent();
+                List<PhysicsCategory> categories = parseCategories(jsonResponse);
+                mainHandler.post(() -> {
+                    Context ctx = getContext();
+                    if (!isAdded() || ctx == null || tvRawJson == null || lvCategories == null) {
+                        return;
                     }
-                    br.close();
-                }
-
-            } catch (MalformedURLException e) {
-                all=e.toString();
-            } catch (IOException e) {
-                all=e.toString();
-            } catch (Exception e) {
-                all=e.toString();
+                    pbFragment.setVisibility(View.GONE);
+                    tvRawJson.setText(jsonResponse);
+                    bToggleJson.setEnabled(true);
+                    Toast.makeText(ctx, getString(R.string.msg_items_size, categories.size()), Toast.LENGTH_SHORT).show();
+                    ArrayAdapter<PhysicsCategory> adapter = new ArrayAdapter<>(
+                            ctx,
+                            android.R.layout.simple_list_item_1,
+                            categories
+                    );
+                    lvCategories.setAdapter(adapter);
+                });
+            } catch (IOException | JSONException e) {
+                Log.e(TAG, "Failed to load JSON data in fragment", e);
+                String errorMessage = e.getMessage() != null ? e.getMessage() : e.getClass().getSimpleName();
+                mainHandler.post(() -> {
+                    Context ctx = getContext();
+                    if (!isAdded() || ctx == null || pbFragment == null) {
+                        return;
+                    }
+                    pbFragment.setVisibility(View.GONE);
+                    Toast.makeText(ctx, getString(R.string.error_loading_data, errorMessage), Toast.LENGTH_LONG).show();
+                });
             }
-            return all;
-        }  //end of DoInBackground
+        });
+    }
 
-        @Override
-        protected void onPostExecute(String result) {
-            super.onPostExecute(result);
-            tvAirports.setText(result);
-            info=new ArrayList<>();
-            airports=new ArrayList<>();
-            try {
-                JSONArray jsonArray=new JSONArray(all);
-                String t1,t2,t3,t4;
-                for (int i = 0; i < jsonArray.length(); i++) {
-                    JSONObject arrayElement = jsonArray.getJSONObject(i);
-                    t1= arrayElement.getString("name") + "\n";
-                    /*
-                    t2= arrayElement.getString("time_zone") + "\n";
-                    t3=arrayElement.getJSONObject("coordinates").getString("lat");
-                    t4=arrayElement.getJSONObject("coordinates").getString("lon");
-                    airport=new Airport(t1,t2,t3,t4);
-                    airports.add(airport);
-                    */
-                    info.add(t1);
-                }
-            } catch (JSONException e) {
-                e.printStackTrace();
+    private String fetchUrlContent() throws IOException {
+        HttpURLConnection connection = null;
+        try {
+            URL url = new URL(INFO_URL);
+            connection = (HttpURLConnection) url.openConnection();
+            connection.setConnectTimeout(TIMEOUT_MS);
+            connection.setReadTimeout(TIMEOUT_MS);
+            connection.connect();
+
+            int status = connection.getResponseCode();
+            if (status != HttpURLConnection.HTTP_OK) {
+                throw new IOException("HTTP error code: " + status);
             }
-            Toast.makeText(getActivity(), "size="+info.size(), Toast.LENGTH_SHORT).show();
-            adapter=new ArrayAdapter<String>(getActivity(),
-                    android.R.layout.simple_expandable_list_item_1,
-                    info);
-            lvAirports.setAdapter(adapter);
 
+            StringBuilder sb = new StringBuilder();
+            try (BufferedReader br = new BufferedReader(
+                    new InputStreamReader(connection.getInputStream(), StandardCharsets.UTF_8))) {
+                String line;
+                while ((line = br.readLine()) != null) {
+                    sb.append(line).append('\n');
+                }
+            }
+            return sb.toString();
+        } finally {
+            if (connection != null) {
+                connection.disconnect();
+            }
         }
-    }  //end Async class
+    }
 
+    private List<PhysicsCategory> parseCategories(String json) throws JSONException {
+        JSONArray jsonArray = new JSONArray(json);
+        List<PhysicsCategory> categories = new ArrayList<>(jsonArray.length());
+        for (int i = 0; i < jsonArray.length(); i++) {
+            JSONObject element = jsonArray.optJSONObject(i);
+            if (element == null) {
+                continue;
+            }
+            String name = element.optString("name", "");
+            String description = element.optString("description", "");
+            JSONObject locals = element.optJSONObject("locals");
+            JSONObject de = locals != null ? locals.optJSONObject("de") : null;
+            String deName = de != null ? de.optString("name", "") : "";
+            String deDescription = de != null ? de.optString("description", "") : "";
+            categories.add(new PhysicsCategory(name, description, deName, deDescription));
+        }
+        return categories;
+    }
+
+    @Override
+    public void onDestroyView() {
+        super.onDestroyView();
+        if (executor != null) {
+            executor.shutdownNow();
+            executor = null;
+        }
+        tvRawJson = null;
+        svRawJson = null;
+        lvCategories = null;
+        pbFragment = null;
+        bToggleJson = null;
+    }
 }
